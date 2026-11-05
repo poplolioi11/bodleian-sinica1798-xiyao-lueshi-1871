@@ -1,0 +1,6 @@
+# 資料字典
+
+主本book.json的pages依104官方影像排序，unit ID含物理面與原初錄單位；角色、右／左側、精確字串保留。methods.physical_faces列197目標面的版式；source-pages.json提供原件、IIIF、來源hash與尺寸。unit-layout.json保留表格列欄、配對ID、空格及已量測座標；未知單字座標為null。source-parts.json／txt保存小字、微記與括合等平行部件，book.json及TEI declared-methods亦完整攜帶同資料；它們不應接成額外正文。gaiji.json以物理面＋id定位穩定標記，不把token長度當原字數。uncertainties.json是正文anchor字串位置；完整頁級疑讀、版面與歸屬未定另在source-regions.json。TEI是P5交換投影及JSON方法快照，未製作完整校勘app、ODD或Schematron。
+
+
+本包保留946筆初錄疑讀觀察於source-regions.json；uncertainties.json另有544筆正文標記字串的位置記錄，兩者互有對應、不是可相加的錯字或缺字數。早期未處理／未編碼觀察保存在明示historical_observation的歷史欄位；頂層record_status與current_status指向當前實存gaiji、來源部件及原有量測位置。已建立來源表示不等於讀字、原字數或精確碼位已解決。

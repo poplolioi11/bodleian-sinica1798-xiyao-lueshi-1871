@@ -1,0 +1,1914 @@
+編者導航與形狀說明；下列為同一來源部件的平行表示，不應接在正文後當成額外原文。
+
+〔part:f023-L/f023-L-part001; role:text〕
+原質木
+〔編者位置／形狀說明〕細註最上三個大字
+
+〔part:f023-L/f023-L-part002; role:circle〕
+○
+〔編者位置／形狀說明〕木下銻上可見一個小圈；其實際上附位置由裁片保留
+
+〔part:f023-L/f023-L-part003; role:text〕
+銻硝炭輕養輕養其
+〔編者位置／形狀說明〕圈下主字沿細欄向下；原印字形照暫讀，不解釋化學含義
+
+〔part:f023-L/f023-L-part006; role:circle〕
+○
+〔編者位置／形狀說明〕其字後炭字上方另有圈樣標記
+
+〔part:f023-L/f023-L-part007; role:text〕
+炭輕養卽葡強酸也
+〔編者位置／形狀說明〕第二組圈後可讀大字沿細欄向下
+
+〔part:f023-L/f023-L-micro-region-01; role:small-mark-region〕
+⟦g-f023L-micro-A-carbon⟧
+〔編者位置／形狀說明〕First bracket group, tiny mark cluster beside first carbon character; exact numeral/sign reading unknown
+
+〔part:f023-L/f023-L-micro-region-02; role:small-mark-region〕
+⟦g-f023L-micro-A-light⟧
+〔編者位置／形狀說明〕First bracket group, tiny lower-right marks beside first light character; exact character/mark boundary uncertain
+
+〔part:f023-L/f023-L-micro-region-03; role:small-mark-region〕
+⟦g-f023L-micro-A-oxygen⟧
+〔編者位置／形狀說明〕First bracket group, tiny lower-right mark cluster beside first oxygen character; exact numeral/mark reading unknown
+
+〔part:f023-L/f023-L-micro-region-04; role:small-mark-region〕
+⟦g-f023L-micro-B-outer⟧
+〔編者位置／形狀說明〕Two short horizontal strokes outside the top of second bracket; provisional resemblance to two, attribution/function unconfirmed
+
+〔part:f023-L/f023-L-micro-region-05; role:small-mark-region〕
+⟦g-f023L-micro-B-light-edge⟧
+〔編者位置／形狀說明〕Small stroke region beside second light character; may belong to main character or adjacent annotation, ownership undetermined
+
+〔part:f023-L/f023-L-micro-region-06; role:small-mark-region〕
+⟦g-f023L-micro-B-oxygen-edge⟧
+〔編者位置／形狀說明〕Small stroke region near second oxygen character and bracket termination; ownership undetermined
+
+〔part:f023-L/f023-L-micro-region-07; role:small-mark-region〕
+⟦g-f023L-micro-C-carbon⟧
+〔編者位置／形狀說明〕Third bracket group after the second circle; tiny marks beside carbon character, exact reading unknown
+
+〔part:f023-L/f023-L-micro-region-08; role:small-mark-region〕
+⟦g-f023L-micro-C-light⟧
+〔編者位置／形狀說明〕Third bracket group, small marks beside light character; main-character boundary uncertain
+
+〔part:f023-L/f023-L-micro-region-09; role:small-mark-region〕
+⟦g-f023L-micro-C-oxygen⟧
+〔編者位置／形狀說明〕Third bracket group, small marks beside oxygen character; exact reading unknown
+
+〔part:f023-L/f023-L-bracket-region-1; role:bracket〕
+⟦g-f023-L-part-f023-L-bracket-region-1⟧
+〔編者位置／形狀說明〕First right-side bracket spans the first carbon/light/oxygen group
+
+〔part:f023-L/f023-L-bracket-region-2; role:bracket〕
+⟦g-f023-L-part-f023-L-bracket-region-2⟧
+〔編者位置／形狀說明〕Second right-side bracket spans the following light/oxygen pair; exterior two-short-stroke region separate
+
+〔part:f023-L/f023-L-bracket-region-3; role:bracket〕
+⟦g-f023-L-part-f023-L-bracket-region-3⟧
+〔編者位置／形狀說明〕Third right-side bracket spans carbon/light/oxygen group after the second circle
+
+〔part:f026-R/f026-R-part001; role:text〕
+銻養炭輕養
+〔編者位置／形狀說明〕題首第一組大字
+
+〔part:f026-R/f026-R-part002; role:micro-numeral〕
+⟦g-f026-R-part-f026-R-part002⟧
+〔編者位置／形狀說明〕炭右可見兩短橫樣微字；輕養旁另有微小短筆；現以穩定來源區域標記表示，微字讀法、原字數與精確碼位仍未定。
+
+〔part:f026-R/f026-R-part003; role:bracket〕
+⟦g-f026-R-part-f026-R-part003⟧
+〔編者位置／形狀說明〕第一組右側直線跨過炭輕養，末端有短橫向內
+
+〔part:f026-R/f026-R-part004; role:text〕
+加輕養
+〔編者位置／形狀說明〕題內加字及下方第二組輕養
+
+〔part:f026-R/f026-R-part005; role:micro-numeral〕
+⟦g-f026-R-part-f026-R-part005⟧
+〔編者位置／形狀說明〕第二組輕養右旁有微小橫劃樣附字；現以穩定來源區域標記表示，微字讀法、原字數與精確碼位仍未定。
+
+〔part:f026-R/f026-R-part006; role:bracket〕
+⟦g-f026-R-part-f026-R-part006⟧
+〔編者位置／形狀說明〕第二組輕養右側有單獨長直筆，底部與下方括合線相接
+
+〔part:f026-R/f026-R-part007; role:bracket〕
+⟦g-f026-R-part-f026-R-part007⟧
+〔編者位置／形狀說明〕題首兩角斜短筆、題尾橫線及斜角形成包圍式樣
+
+〔part:f026-L/f026-L-part001; role:circle〕
+○
+〔編者位置／形狀說明〕金旁首字上方小圈，與字形是否結合未知
+
+〔part:f026-L/f026-L-part002; role:text〕
+銻養炭輕養
+〔編者位置／形狀說明〕主字由上至下；近形暫編不作現代化
+
+〔part:f026-L/f026-L-part003; role:micro-numeral〕
+⟦g-f026-L-part-f026-L-part003⟧
+〔編者位置／形狀說明〕炭及輕養右旁可見小字短橫、直畫；現以穩定來源區域標記表示，微字讀法、原字數與精確碼位仍未定。
+
+〔part:f026-L/f026-L-part004; role:bracket〕
+⟦g-f026-L-part-f026-L-part004⟧
+〔編者位置／形狀說明〕右側直線及末短橫將下部字括合；題尾有橫底與斜角
+
+〔part:f028-L/f028-L-part001; role:formula-column〕
+銻養一
+〔編者位置／形狀說明〕此物本下方小式樣的右列，上至下
+
+〔part:f028-L/f028-L-part002; role:formula-column〕
+炭養一
+〔編者位置／形狀說明〕小式樣中列，上至下
+
+〔part:f028-L/f028-L-part003; role:formula-column〕
+輕養⟦g-formula028-num⟧
+〔編者位置／形狀說明〕小式樣左列，上至下；底部未識字形為整體gaiji
+
+〔part:f028-L/f028-L-part004; role:brace〕
+⟦g-f028-L-part-f028-L-part004⟧
+〔編者位置／形狀說明〕三列上方有左右下垂及中央折起的括合筆形，保留其圖像
+
+〔part:f029-R/f029-R-part001; role:circle〕
+○
+〔編者位置／形狀說明〕題首金旁字上方一小圈
+
+〔part:f029-R/f029-R-part002; role:text〕
+銻養炭養
+〔編者位置／形狀說明〕由上至下四主字
+
+〔part:f029-R/f029-R-part003; role:micro-numeral〕
+⟦g-f029-R-part-f029-R-part003⟧
+〔編者位置／形狀說明〕養炭養右側細小二／三樣橫筆暫不強迫讀成數值，原像定位保留
+
+〔part:f029-R/f029-R-part004; role:bracket〕
+⟦g-f029-R-part-f029-R-part004⟧
+〔編者位置／形狀說明〕右側直線及短橫構成括合；題首斜角及題尾橫底另見
+
+〔part:f029-R/f029-R-part005; role:circle〕
+○
+〔編者位置／形狀說明〕最下養字下方另見小圈；先前線性字串°僅為近形
+
+〔part:f046-L/f046-L-part001; role:gaiji〕
+⟦g-f046-L-01⟧
+〔編者位置／形狀說明〕
+
+〔part:f046-L/f046-L-part002; role:stacked-small-characters〕
+二三丸
+〔編者位置／形狀說明〕
+
+〔part:f049-R/f049-R-part001; role:stacked-small-characters〕
+三四服
+〔編者位置／形狀說明〕
+
+〔part:f049-R/f049-R-part002; role:stacked-small-characters〕
+二三厘或五六厘
+〔編者位置／形狀說明〕
+
+〔part:f049-R/f049-R-part003; role:stacked-small-characters〕
+四五點鐘
+〔編者位置／形狀說明〕
+
+〔part:f049-L/f049-L-part001; role:stacked-small-characters〕
+三四次
+〔編者位置／形狀說明〕
+
+〔part:f049-L/f049-L-part002; role:stacked-small-characters〕
+二三厘每日三四服
+〔編者位置／形狀說明〕
+
+〔part:f050-R/f050-R-part001; role:formula-text〕
+鐵磺養
+〔編者位置／形狀說明〕
+
+〔part:f050-R/f050-R-part002; role:micro-numeral〕
+四
+〔編者位置／形狀說明〕
+
+〔part:f050-R/f050-R-part003; role:stacked-small-characters〕
+三四丸
+〔編者位置／形狀說明〕
+
+〔part:f051-R/f051-R-part001; role:stacked-small-characters〕
+三五滴
+〔編者位置／形狀說明〕
+
+〔part:f052-L/f052-L-part001; role:circle〕
+○
+〔編者位置／形狀說明〕
+
+〔part:f052-L/f052-L-part002; role:formula-text〕
+鐵磺養
+〔編者位置／形狀說明〕
+
+〔part:f052-L/f052-L-part003; role:micro-numeral〕
+四
+〔編者位置／形狀說明〕
+
+〔part:f052-L/f052-L-part004; role:circle〕
+○
+〔編者位置／形狀說明〕
+
+〔part:f052-L/f052-L-part005; role:bracket〕
+⟦g-f052-L-part-f052-L-part005⟧
+〔編者位置／形狀說明〕
+
+〔part:f052-L/f052-L-part006; role:stacked-small-characters〕
+二三
+〔編者位置／形狀說明〕
+
+〔part:f053-R/f053-R-part001; role:formula-text〕
+鐵磺養
+〔編者位置／形狀說明〕
+
+〔part:f053-R/f053-R-part002; role:micro-numeral〕
+四
+〔編者位置／形狀說明〕
+
+〔part:f053-L/f053-L-part001; role:micro-numeral〕
+四
+〔編者位置／形狀說明〕
+
+〔part:f053-L/f053-L-part002; role:source-mark〕
+⟦g-f053-L-mark01⟧
+〔編者位置／形狀說明〕
+
+〔part:f053-L/f053-L-part003; role:stacked-small-characters〕
+一二次
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0001; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0005; role:small-print-note-group〕
+此症西名糖尿
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0008; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0010; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0013; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0015; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0017; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0018; role:micro-number-at-character-side〕
+²
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0019; role:small-print-note-group〕
+半作粗末半作細末
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0020; role:small-print-note-group〕
+如無或別種香油亦可
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0021; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0022; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0023; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0024; role:small-circle-above-character〕
+○
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0025; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0026; role:micro-number-at-character-side〕
+²
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0027; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0028; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0029; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0030; role:heading-and-surrounding-source-marks〕
+香輕³淡水
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0031; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0032; role:micro-number-at-character-side〕
+²
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0033; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0034; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0035; role:fine-source-group〕
+香輕³淡水
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0036; role:fine-source-group〕
+半作粗末半作細末
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0037; role:fine-source-group〕
+○輕³
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0038; role:fine-source-group〕
+淡炭養²鹽
+〔編者位置／形狀說明〕
+
+〔part:f062-R/f062-R-sp0039; role:unassigned-edge-glyph-fragments〕
+⟦g-f062-R-part-f062-R-sp0039⟧
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0001; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0002; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0003; role:micro-number-at-character-side〕
+²
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0008; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0010; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0012; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0018; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0019; role:heading-and-surrounding-source-marks〕
+松節油
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0020; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0021; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0022; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0023; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0024; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0025; role:fine-source-group〕
+輕³淡炭養²
+〔編者位置／形狀說明〕
+
+〔part:f062-L/f062-L-sp0026; role:original-printed-folio〕
+五十六
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0001; role:small-print-note-group〕
+俗名⟦g-f063-R-note01⟧症
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0008; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0010; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0018; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0019; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0020; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0021; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0022; role:fine-source-group〕
+俗名⟦g-f063-R-note01⟧症
+〔編者位置／形狀說明〕
+
+〔part:f063-R/f063-R-sp0023; role:unassigned-edge-glyph-fragments〕
+⟦g-f063-R-part-f063-R-sp0023⟧
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0001; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0008; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0010; role:heading-and-surrounding-source-marks〕
+辣椒
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0018; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0019; role:small-print-note-group〕
+或加以少鹽
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0020; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0021; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0022; role:fine-source-group〕
+⟦g-f063-L-metal01⟧⟦g-f063-L-metal02⟧
+〔編者位置／形狀說明〕
+
+〔part:f063-L/f063-L-sp0023; role:original-printed-folio〕
+五十七
+〔編者位置／形狀說明〕
+
+〔part:f064-R/f064-R-sp0001; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-R/f064-R-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-R/f064-R-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-R/f064-R-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-R/f064-R-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-R/f064-R-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-R/f064-R-sp0007; role:unassigned-edge-glyph-fragments〕
+⟦g-f064-R-part-f064-R-sp0007⟧
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0001; role:heading-and-surrounding-source-marks〕
+論提神益睡之劑
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0008; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0010; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f064-L/f064-L-sp0018; role:original-printed-folio〕
+五十八
+〔編者位置／形狀說明〕
+
+〔part:f065-R/f065-R-sp0001; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-R/f065-R-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-R/f065-R-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-R/f065-R-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-R/f065-R-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-R/f065-R-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-R/f065-R-sp0007; role:unassigned-edge-glyph-fragments〕
+⟦g-f065-R-part-f065-R-sp0007⟧
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0001; role:heading-and-surrounding-source-marks〕
+鴉片
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0008; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0010; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0018; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0019; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0020; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0021; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0022; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0023; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0024; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0025; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0026; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0027; role:small-print-note-group〕
+以上出內科新證治中
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0028; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0029; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0030; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0031; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0032; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0033; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0034; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0035; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0036; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0037; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0038; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0039; role:fine-source-group〕
+以上出內科新證治中
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0040; role:micro-number-pair-group〕
+二三寸
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0041; role:micro-number-pair-group〕
+六七次
+〔編者位置／形狀說明〕
+
+〔part:f065-L/f065-L-sp0042; role:original-printed-folio〕
+五十九
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0001; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0008; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0010; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0018; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0019; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0020; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0021; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0022; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0023; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0024; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0025; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0026; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0027; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0028; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0029; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0030; role:micro-number-pair-group〕
+六七分
+〔編者位置／形狀說明〕
+
+〔part:f066-R/f066-R-sp0031; role:unassigned-edge-glyph-fragments〕
+⟦g-f066-R-part-f066-R-sp0031⟧
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0001; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0008; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0010; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0018; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0019; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0020; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0021; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0022; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0023; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0024; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0025; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0026; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0027; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0028; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0029; role:fine-source-group〕
+一二五至一七五
+〔編者位置／形狀說明〕
+
+〔part:f066-L/f066-L-sp0030; role:original-printed-folio〕
+六十
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0001; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0007; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0008; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0009; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0010; role:micro-number-at-character-side〕
+²
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0018; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0019; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0020; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0021; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0022; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0023; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0024; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0025; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0026; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0027; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0028; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0029; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0030; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0031; role:fine-source-group〕
+⟦g-f067-R-metal01⟧²養水
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0032; role:fine-source-group〕
+收牆
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0033; role:micro-number-pair-group〕
+三四刻則睡、越四五
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0034; role:micro-number-pair-group〕
+二三日
+〔編者位置／形狀說明〕
+
+〔part:f067-R/f067-R-sp0035; role:unassigned-edge-glyph-fragments〕
+⟦g-f067-R-part-f067-R-sp0035⟧
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0001; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0008; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0010; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0018; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0019; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0020; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0021; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f067-L/f067-L-sp0022; role:original-printed-folio〕
+六十一
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0001; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0006; role:small-print-note-group〕
+人身內腎各有一管直透膀胱乃溺道也、時或有小石碎於道中卽作痛
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0008; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0010; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0018; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0019; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0020; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0021; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0022; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0023; role:fine-source-group〕
+人身內腎各有一管直透膀胱乃溺道也、時或有小石碎於道中卽作痛
+〔編者位置／形狀說明〕
+
+〔part:f068-R/f068-R-sp0024; role:unassigned-edge-glyph-fragments〕
+⟦g-f068-R-part-f068-R-sp0024⟧
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0001; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0008; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0010; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0011; role:heading-and-surrounding-source-marks〕
+麼啡
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0014; role:micro-number-at-character-side〕
+³
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0018; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0019; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0020; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0021; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0022; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0023; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0024; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0025; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f068-L/f068-L-sp0026; role:original-printed-folio〕
+六十二
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0001; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0008; role:heading-and-surrounding-source-marks〕
+樟腦
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0010; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0018; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0019; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0020; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0021; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0022; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0023; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0024; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0025; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0026; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0027; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0028; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0029; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0030; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0031; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0032; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0033; role:fine-source-group〕
+銖
+〔編者位置／形狀說明〕
+
+〔part:f069-R/f069-R-sp0034; role:unassigned-edge-glyph-fragments〕
+⟦g-f069-R-part-f069-R-sp0034⟧
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0001; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0002; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0003; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0004; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0005; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0006; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0007; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0008; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0009; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0010; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0011; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0012; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0013; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0014; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0015; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0016; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0017; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0018; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0019; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0020; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0021; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0022; role:original-dot-or-slanted-stroke〕
+、
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0023; role:micro-number-pair-group〕
+二三次
+〔編者位置／形狀說明〕
+
+〔part:f069-L/f069-L-sp0024; role:original-printed-folio〕
+六十三
+〔編者位置／形狀說明〕
+
+〔part:f078-L/f078-L-folio-sourcepart; role:printed-folio-partial-region〕
+⟦g-f078-L-folio⟧
+〔編者位置／形狀說明〕邊緣只見多層橫畫的右部；左端切入原紙邊，無法核整體頁碼或原字數。
+
+〔part:f079-L/f079-L-folio-sourcepart; role:printed-folio-partial-region〕
+⟦g-f079-L-folio⟧
+〔編者位置／形狀說明〕邊緣可見長橫、短橫、折筆和細碎左側殘筆；不據頁序補數。
+
+〔part:f080-L/f080-L-folio-sourcepart; role:printed-folio-partial-region〕
+⟦g-f080-L-folio⟧
+〔編者位置／形狀說明〕邊緣見上橫、斜橫、下折鉤的右半字樣；完整頁記及字數未知。
+
+〔part:f081-L/f081-L-folio-sourcepart; role:printed-folio-partial-region〕
+⟦g-f081-L-folio⟧
+〔編者位置／形狀說明〕邊緣見相疊短橫與右伸折鉤，左側筆形細碎；不強讀完整頁數。
+
+〔part:f082-L/f082-L-folio-sourcepart; role:printed-folio-partial-region〕
+⟦g-f082-L-folio⟧
+〔編者位置／形狀說明〕邊緣見上橫、兩層橫、右下斜捺與點樣，左側有細碎筆；未確認整體數值。
+
+〔part:f083-L/f083-L-folio-sourcepart; role:printed-folio-partial-region〕
+⟦g-f083-L-folio⟧
+〔編者位置／形狀說明〕邊緣只見小橫、斜橫及下部細短筆，紙邊限制完整形狀。
+
+〔part:f084-L/f084-L-folio-sourcepart; role:printed-folio-partial-region〕
+⟦g-f084-L-folio⟧
+〔編者位置／形狀說明〕邊緣見橫與長捺形右半部，左側有細碎黑筆；不補頁序。
+
+〔part:f085-L/f085-L-folio-sourcepart; role:printed-folio-partial-region〕
+⟦g-f085-L-folio⟧
+〔編者位置／形狀說明〕邊緣見斜橫、橫折鉤和下彎筆的右半部，左側殘細筆；原完整字數未知。
+

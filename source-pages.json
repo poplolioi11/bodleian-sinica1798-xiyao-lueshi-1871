@@ -1,0 +1,1574 @@
+{
+  "dataset_id": "bodleian-sinica1798",
+  "manifest_url": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/e170f96f-116e-4d20-84f9-33d9eb0e7325.json",
+  "manifest_sha256": "2b4245ab9f8dee93a7ef4858fa9ebe050a0945861a037139bfa905522d6ebde1",
+  "retrieved_date": "2026-11-05",
+  "image_scope": "104 official source captures, 197 targeted physical faces; nine binding or non-target faces excluded; one target original-frame/blank-body face retained. Images and crops excluded.",
+  "images_redistributed": false,
+  "canvases": [
+    {
+      "page_id": "f001",
+      "index": 1,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/1a134dea-bc8a-45f9-8a94-524a3c088cae.json",
+      "official_label": "Upper cover",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/1a134dea-bc8a-45f9-8a94-524a3c088cae/full/3000,/0/default.jpg",
+      "image_sha256": "d1f2a891a4af7a07bebd70ee6362c281eaddb968f01c296d96da5a46b0810058",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": []
+    },
+    {
+      "page_id": "f002",
+      "index": 2,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/dc369a8f-a3df-4dc6-8eda-9351f6acbd50.json",
+      "official_label": "Inside upper cover and p. [1]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/dc369a8f-a3df-4dc6-8eda-9351f6acbd50/full/3000,/0/default.jpg",
+      "image_sha256": "0c9240f30c825411805a18c9bc171ba86ba4755f51e2fa198c25c169e92cf26e",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": []
+    },
+    {
+      "page_id": "f003",
+      "index": 3,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/19a06802-58c6-417a-88d9-9715974bd5bd.json",
+      "official_label": "pp. [2]-[3]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/19a06802-58c6-417a-88d9-9715974bd5bd/full/3000,/0/default.jpg",
+      "image_sha256": "043a22c1c1a67a701aba8e02fac5da1c277519215f6121d89c71afaa60a50d78",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f004",
+      "index": 4,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/bab01c80-dd13-473d-9f2a-314439cc7b1f.json",
+      "official_label": "pp. [4]-[5]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/bab01c80-dd13-473d-9f2a-314439cc7b1f/full/3000,/0/default.jpg",
+      "image_sha256": "cbc70fde947c52f6f9ead4015ecfabecff5f204912e0a0ff19b7e923c15eda43",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f005",
+      "index": 5,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/8ee525bd-8cd6-47e1-8e5f-dd2ca5beef2f.json",
+      "official_label": "pp. [6]-[7]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/8ee525bd-8cd6-47e1-8e5f-dd2ca5beef2f/full/3000,/0/default.jpg",
+      "image_sha256": "cb804b05fc8511b09bfeb9e01353ab0862a79c6cbf0489af40b43ca131599132",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f006",
+      "index": 6,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/b58e7440-d471-4e01-a85c-bdd3bf5cea09.json",
+      "official_label": "pp. [8]-[9]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/b58e7440-d471-4e01-a85c-bdd3bf5cea09/full/3000,/0/default.jpg",
+      "image_sha256": "ddc95b73df32865074d4745a29b52f63102f6213b04ff4af679f6cf9dd992d63",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f007",
+      "index": 7,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/01aed617-0598-4e57-a244-bc9dea23a347.json",
+      "official_label": "pp. [10]-[11]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/01aed617-0598-4e57-a244-bc9dea23a347/full/3000,/0/default.jpg",
+      "image_sha256": "172b676dc8c07607d9dc4e55548a5cf8f6623c4e8cf996b87ec012de08e56ffd",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f008",
+      "index": 8,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/c5889c41-9d34-45c0-9638-8b4eb46d4b1a.json",
+      "official_label": "pp. [12]-[13]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/c5889c41-9d34-45c0-9638-8b4eb46d4b1a/full/3000,/0/default.jpg",
+      "image_sha256": "cf14f917e2e62cc72a7764ea3c327ba534e0c55fb499b824867f69b13f1e0fcc",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f009",
+      "index": 9,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/96570cbc-af0c-4bb6-943e-17627d88e30e.json",
+      "official_label": "pp. [14]-[15]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/96570cbc-af0c-4bb6-943e-17627d88e30e/full/3000,/0/default.jpg",
+      "image_sha256": "bd7a6f25c2322ff2a12264dc17cff18c44f1866c6ddd83f943cc19e6ef81f491",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f010",
+      "index": 10,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/d9ea2606-077d-4767-b2ac-a80e53a14464.json",
+      "official_label": "pp. [16]-[17]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/d9ea2606-077d-4767-b2ac-a80e53a14464/full/3000,/0/default.jpg",
+      "image_sha256": "d2958b71f4443d90e916db564bb2f9f29666ed7781d88374dae686be6094b82a",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5375,
+      "manifest_height": 6222,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f011",
+      "index": 11,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/2ff447f6-5673-4e37-8993-0553791e924e.json",
+      "official_label": "pp. [18]-[19]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/2ff447f6-5673-4e37-8993-0553791e924e/full/3000,/0/default.jpg",
+      "image_sha256": "dce6d539014cd950247b25dc2f204f805def6ce05a366f7ecd5c5e23a116f39b",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f012",
+      "index": 12,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/b2e8c015-a261-4a6f-a1f2-33af5610ce92.json",
+      "official_label": "pp. [20]-[21]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/b2e8c015-a261-4a6f-a1f2-33af5610ce92/full/3000,/0/default.jpg",
+      "image_sha256": "fc64fb78eb20a4829c65d8cc55a7571bd5fe91c62b477fdf98fb6dbdfef7d6f0",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f013",
+      "index": 13,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/f6d1ea91-3852-427d-b9be-fee309e9b7f9.json",
+      "official_label": "pp. [22]-[23]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f6d1ea91-3852-427d-b9be-fee309e9b7f9/full/3000,/0/default.jpg",
+      "image_sha256": "b0f574fd60abe3fa0c7c118d27852ca712de292d27283d59cb52385fa227127b",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f014",
+      "index": 14,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/2dcbccfc-16c5-4c2b-9076-d6e738190e92.json",
+      "official_label": "pp. [24]-[25]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/2dcbccfc-16c5-4c2b-9076-d6e738190e92/full/3000,/0/default.jpg",
+      "image_sha256": "8c9b17cdaac7ab9c94ba7408c7f5bb668b42fedd5f20971acf763cf949d5f819",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f015",
+      "index": 15,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/aaa6fa49-3f69-4faa-b4a1-8593674e7f67.json",
+      "official_label": "pp. [26]-[27]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/aaa6fa49-3f69-4faa-b4a1-8593674e7f67/full/3000,/0/default.jpg",
+      "image_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f016",
+      "index": 16,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/161ef521-55ae-45d9-bbb6-e04084aa0a62.json",
+      "official_label": "pp. [28]-[29]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/161ef521-55ae-45d9-bbb6-e04084aa0a62/full/3000,/0/default.jpg",
+      "image_sha256": "463892f0b9b161785f9c00bb2266f38a8c41e7ce566fdeda454e6f98190281c4",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f017",
+      "index": 17,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/657ed84f-f436-4c40-a5bb-f591b9ce686e.json",
+      "official_label": "pp. [30]-[31]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/657ed84f-f436-4c40-a5bb-f591b9ce686e/full/3000,/0/default.jpg",
+      "image_sha256": "b4dd9d877c5d55696a806feb26ec3e47b5fbe14fa952c32fded8836209da7034",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f018",
+      "index": 18,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/db4a3bd7-f606-4394-bdb0-3ea2387672b7.json",
+      "official_label": "pp. [32]-[33]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/db4a3bd7-f606-4394-bdb0-3ea2387672b7/full/3000,/0/default.jpg",
+      "image_sha256": "7d16d5cb90fec1fad7f0cc6fb21cb96076f6f69f2c27ffc5954702f7a2b0a54e",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f019",
+      "index": 19,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/3c0dda51-22ad-4adf-be93-fc5eb29f00aa.json",
+      "official_label": "pp. [34]-[35]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/3c0dda51-22ad-4adf-be93-fc5eb29f00aa/full/3000,/0/default.jpg",
+      "image_sha256": "d6cafe2328ef58409e7033b24723a36e5c85d5dad0bf5fce5c983cf4406826ed",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f020",
+      "index": 20,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/50e9c436-e960-414b-8276-af8924b21c91.json",
+      "official_label": "pp. [36]-[37]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/50e9c436-e960-414b-8276-af8924b21c91/full/3000,/0/default.jpg",
+      "image_sha256": "761070ec0d3b4fb5c0519c0d05f19c565a4d509041fcd8be69c62aa3aeca2e63",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f021",
+      "index": 21,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/187a410c-230f-489d-920f-b1f2a3da6a03.json",
+      "official_label": "pp. [38]-[39]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/187a410c-230f-489d-920f-b1f2a3da6a03/full/3000,/0/default.jpg",
+      "image_sha256": "67234f8fe2435b5b0fe05c669df15278b4e8a39c6a320b9c64217d41e1162488",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f022",
+      "index": 22,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/2f3fbc38-dfd0-446e-a428-c61dfa831536.json",
+      "official_label": "pp. [40]-[41]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/2f3fbc38-dfd0-446e-a428-c61dfa831536/full/3000,/0/default.jpg",
+      "image_sha256": "18e4b108211e22f955cd8b9dcb8794f3ac89d907b51fc2e24b75a95169e24960",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f023",
+      "index": 23,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/10bcadca-aae4-42fb-bbd8-1a849d426354.json",
+      "official_label": "pp. [42]-[43]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/10bcadca-aae4-42fb-bbd8-1a849d426354/full/3000,/0/default.jpg",
+      "image_sha256": "e7d9185c795db4b9be329ad7b1c7238c7a7be9dcd8f8effc1ca0e2fca6ebd409",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f024",
+      "index": 24,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/f6203aca-5217-4062-b54c-db6c1946de42.json",
+      "official_label": "pp. [44]-[45]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f6203aca-5217-4062-b54c-db6c1946de42/full/3000,/0/default.jpg",
+      "image_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f025",
+      "index": 25,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/ccc3cde3-e3b3-4bbe-a328-ebe39f0bda84.json",
+      "official_label": "pp. [46]-[47]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/ccc3cde3-e3b3-4bbe-a328-ebe39f0bda84/full/3000,/0/default.jpg",
+      "image_sha256": "f00c040ae7a995f2ce06f5688f0e9cbd3d5118d189f509a158c71c40798c028e",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f026",
+      "index": 26,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/63fdf038-637c-4404-b5b0-1e1ef25efeed.json",
+      "official_label": "pp. [48]-[49]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/63fdf038-637c-4404-b5b0-1e1ef25efeed/full/3000,/0/default.jpg",
+      "image_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f027",
+      "index": 27,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/5b13211e-b358-4de7-a12e-68aff88ea9b4.json",
+      "official_label": "pp. [50]-[51]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/5b13211e-b358-4de7-a12e-68aff88ea9b4/full/3000,/0/default.jpg",
+      "image_sha256": "1bb34988934ff522fc7a09a7e67d56234b620ed114f1ea5338985bb509f25526",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f028",
+      "index": 28,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/6062ae63-d932-4e05-b36b-341faf59d555.json",
+      "official_label": "pp. [52]-[53]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/6062ae63-d932-4e05-b36b-341faf59d555/full/3000,/0/default.jpg",
+      "image_sha256": "e58ed1f306dc58fabec18e5e1281ef4c2a87a9a8a0af64382ce4775fae1e41d6",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f029",
+      "index": 29,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/e7eeae17-b5c0-420c-9a28-a30360ed294f.json",
+      "official_label": "pp. [54]-[55]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/e7eeae17-b5c0-420c-9a28-a30360ed294f/full/3000,/0/default.jpg",
+      "image_sha256": "83ba51587361666e95e5de200b74afef8e600307bdfebd38fb73e5fd1486c0ab",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f030",
+      "index": 30,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/0eb00e6f-4354-405b-9bd7-353c60fcd77c.json",
+      "official_label": "pp. [56]-[57]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/0eb00e6f-4354-405b-9bd7-353c60fcd77c/full/3000,/0/default.jpg",
+      "image_sha256": "8b5cb8de8a539ea4ea13a25cffe8eb05862634a70de760c350a5917749df0163",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f031",
+      "index": 31,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/17c7521c-ef88-4ade-a657-f642b21da602.json",
+      "official_label": "pp. [58]-[59]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/17c7521c-ef88-4ade-a657-f642b21da602/full/3000,/0/default.jpg",
+      "image_sha256": "32694816f11f49a2bcb1ba74402d90b6957f60479e88faead027fad71798c6ad",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f032",
+      "index": 32,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/a796e27c-2a09-4b5e-834f-085d3cf1ad65.json",
+      "official_label": "pp. [60]-[61]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/a796e27c-2a09-4b5e-834f-085d3cf1ad65/full/3000,/0/default.jpg",
+      "image_sha256": "d87a819c910edafd9d29f75e110745f9cbd2bb0c840b135f65e5691fb6f029ac",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f033",
+      "index": 33,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/695057e2-39f1-4280-bc1c-436de259a566.json",
+      "official_label": "pp. [62]-[63]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/695057e2-39f1-4280-bc1c-436de259a566/full/3000,/0/default.jpg",
+      "image_sha256": "49e9134fefc0de168ee886b647b706bd316bec759029218287c45b625f786cfa",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f034",
+      "index": 34,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/e72bd1e2-f2f0-41d8-85f0-ca1a7651c7f4.json",
+      "official_label": "pp. [64]-[65]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/e72bd1e2-f2f0-41d8-85f0-ca1a7651c7f4/full/3000,/0/default.jpg",
+      "image_sha256": "17b899391eed0961cbe303487302e16a82e13f66082776a9d9785851d6781992",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f035",
+      "index": 35,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/c17530e4-9886-4e15-8836-c2a02137cd18.json",
+      "official_label": "pp. [66]-[67]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/c17530e4-9886-4e15-8836-c2a02137cd18/full/3000,/0/default.jpg",
+      "image_sha256": "4a1dd12fad8776d5ea8f20dc274f27deb4587ca1c972cebc347cd72ebcbe3b3f",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f036",
+      "index": 36,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/86a32682-f895-4e4e-94a1-04261c3ba48f.json",
+      "official_label": "pp. [68]-[69]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/86a32682-f895-4e4e-94a1-04261c3ba48f/full/3000,/0/default.jpg",
+      "image_sha256": "685f55db2d7836bb2ef080765405107b3e5d0cbbb749b9b40dcd5f97497cc333",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f037",
+      "index": 37,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/b1fe1996-0e81-447c-9f16-7460f498a6ae.json",
+      "official_label": "pp. [70]-[71]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/b1fe1996-0e81-447c-9f16-7460f498a6ae/full/3000,/0/default.jpg",
+      "image_sha256": "7e4e83bafac03b4cd776f9c2025a297aa0102e309065eb2d9be78c53bc71e7cc",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f038",
+      "index": 38,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/14b95a77-3f72-42ca-9a4d-aee276d2c176.json",
+      "official_label": "pp. [72]-[73]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/14b95a77-3f72-42ca-9a4d-aee276d2c176/full/3000,/0/default.jpg",
+      "image_sha256": "c2fe81fa79be5e7238fb0faac81b0c2a8eb96ce50b22b178f1af063f3552226e",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f039",
+      "index": 39,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/69758cbf-89f2-4d54-81af-0ab55e153545.json",
+      "official_label": "pp. [74]-[75]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/69758cbf-89f2-4d54-81af-0ab55e153545/full/3000,/0/default.jpg",
+      "image_sha256": "3177ad498b760358e2393b8fbe435e34f20813e4c033c273803e3f791428df3c",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f040",
+      "index": 40,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/50738dfd-11ea-489d-b7e2-837aca18df4e.json",
+      "official_label": "pp. [76]-[77]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/50738dfd-11ea-489d-b7e2-837aca18df4e/full/3000,/0/default.jpg",
+      "image_sha256": "e74111f66b528dd19f2e77cfbf8d784b715b40564480a2e5c0998dfbc982e923",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f041",
+      "index": 41,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/078f3791-ed4f-4366-b396-b9ebbdfe0ac9.json",
+      "official_label": "pp. [78]-[79]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/078f3791-ed4f-4366-b396-b9ebbdfe0ac9/full/3000,/0/default.jpg",
+      "image_sha256": "d619e044a63760dded6db063bc6d40fe40e2244fb9593410a461733ae23593fd",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f042",
+      "index": 42,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/e46bc924-7028-4afe-8700-4d8918f0b33e.json",
+      "official_label": "pp. [80]-[81]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/e46bc924-7028-4afe-8700-4d8918f0b33e/full/3000,/0/default.jpg",
+      "image_sha256": "eff1b05682365b444fd9208936160c96d1d0dce4ca57afd5313e814f043392e5",
+      "width": 3000,
+      "height": 3472,
+      "manifest_width": 5392,
+      "manifest_height": 6241,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f043",
+      "index": 43,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/82b4a68c-2ee8-4763-93fa-97ecba01f016.json",
+      "official_label": "pp. [82]-[83]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/82b4a68c-2ee8-4763-93fa-97ecba01f016/full/3000,/0/default.jpg",
+      "image_sha256": "1287caa7608c5f5eaf3a7d36523bfff719b83d626356fdc8f619eb9f79c8dd8e",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f044",
+      "index": 44,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/5d80ea1f-03d7-403d-93e6-adf08ec1dc90.json",
+      "official_label": "pp. [84]-[85]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/5d80ea1f-03d7-403d-93e6-adf08ec1dc90/full/3000,/0/default.jpg",
+      "image_sha256": "e19e311c33032de491873ea4e5c5372d9e5678945703da39c75863b7f90db2a9",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f045",
+      "index": 45,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/2604d142-f560-48a6-b7d5-2154996c9f31.json",
+      "official_label": "pp. [86]-[87]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/2604d142-f560-48a6-b7d5-2154996c9f31/full/3000,/0/default.jpg",
+      "image_sha256": "1b2c06973f3a5e8c55d21f346cb06457362e9405daaaec47ca6cf7ff64aaff8c",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f046",
+      "index": 46,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/9be7e2e3-3ef9-4545-a2a8-ecfe3f7c9755.json",
+      "official_label": "pp. [88]-[89]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/9be7e2e3-3ef9-4545-a2a8-ecfe3f7c9755/full/3000,/0/default.jpg",
+      "image_sha256": "46ba1bf0491d98294378b6f6aa10b769e3e35b53438e121863ee9a6178651adf",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f047",
+      "index": 47,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/f948898c-6e07-4c80-8adb-225df58e5f4c.json",
+      "official_label": "pp. [90]-[91]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f948898c-6e07-4c80-8adb-225df58e5f4c/full/3000,/0/default.jpg",
+      "image_sha256": "464c5840a0729f10db1a3e6ddec320c88d015d32f520a9c3550de45fc64f0775",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f048",
+      "index": 48,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/965de837-d796-43fc-8458-fc238488c06e.json",
+      "official_label": "pp. [92]-[93]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/965de837-d796-43fc-8458-fc238488c06e/full/3000,/0/default.jpg",
+      "image_sha256": "e33ffd135ac9a8e88ddab0ef976172d3dbc0bb258c3633a7e0699de2602fd578",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f049",
+      "index": 49,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/b5648254-36dc-4079-b00f-b26484ac9145.json",
+      "official_label": "pp. [94]-[95]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/b5648254-36dc-4079-b00f-b26484ac9145/full/3000,/0/default.jpg",
+      "image_sha256": "b199ceb70c2652eda8ddec1d484c69cf8b069fbfeae4170673f8bde6e4527c2b",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f050",
+      "index": 50,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/35c89357-69a3-476a-b7d2-adb9d5ee40a1.json",
+      "official_label": "pp. [96]-[97]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35c89357-69a3-476a-b7d2-adb9d5ee40a1/full/3000,/0/default.jpg",
+      "image_sha256": "62ab54f69a633815793bca0e5d63683e597c5c04faf9d86be46ca85b4c6507e2",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f051",
+      "index": 51,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/c5a20040-d9a3-483c-b4f6-52024d962909.json",
+      "official_label": "pp. [98]-[99]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/c5a20040-d9a3-483c-b4f6-52024d962909/full/3000,/0/default.jpg",
+      "image_sha256": "08b5a202aed94b08941ecf9965041b033139b15a781a2120979877923dbd0dbd",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f052",
+      "index": 52,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/5f92888e-49d2-4bbf-8335-2b8ec344d4d6.json",
+      "official_label": "pp. [100]-[101]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/5f92888e-49d2-4bbf-8335-2b8ec344d4d6/full/3000,/0/default.jpg",
+      "image_sha256": "a371ea7cd47d391a07236411fff0b8cff76a64ba3ce3a8aec7af9a0e335950d4",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f053",
+      "index": 53,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/b3f097a4-4547-4b24-8cc4-75697b6b0d66.json",
+      "official_label": "pp. [102]-[103]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/b3f097a4-4547-4b24-8cc4-75697b6b0d66/full/3000,/0/default.jpg",
+      "image_sha256": "cfaf6ab1b9909d9af9b5f23040039c8b242f2da1d103c33ee62b264e8ebdfbf2",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f054",
+      "index": 54,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/ebfcf7d3-0174-492b-9bb7-c5d93729ff1a.json",
+      "official_label": "pp. [104]-[105]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/ebfcf7d3-0174-492b-9bb7-c5d93729ff1a/full/3000,/0/default.jpg",
+      "image_sha256": "a63f9cfdd6e0faca31959e630462ad172936dee8db31e28f17785b6efbbe3699",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f055",
+      "index": 55,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/69e904ed-de35-4385-b8e7-603948f60186.json",
+      "official_label": "pp. [106]-[107]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/69e904ed-de35-4385-b8e7-603948f60186/full/3000,/0/default.jpg",
+      "image_sha256": "29883abee262c7185c9239e8fd8e6698ca5401cff052be9aaf6e602463a263f1",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f056",
+      "index": 56,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/3b269c49-d14e-44be-aee6-e1ed78c25050.json",
+      "official_label": "pp. [108]-[109]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/3b269c49-d14e-44be-aee6-e1ed78c25050/full/3000,/0/default.jpg",
+      "image_sha256": "7353a2988d62d28e631c3a46610d64bede2c62b80d2d8511a7da1e38f6307abc",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f057",
+      "index": 57,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/45a0fc1c-466d-4f6f-975b-ec00f1de652c.json",
+      "official_label": "pp. [110]-[111]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/45a0fc1c-466d-4f6f-975b-ec00f1de652c/full/3000,/0/default.jpg",
+      "image_sha256": "e3efe522df8009498e0f9c8cb140d610204695f810e4b25a3b576460ab3ffa1d",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f058",
+      "index": 58,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/e08091e9-00ae-4a83-9a0d-2767b6ac9694.json",
+      "official_label": "pp. [112]-[113]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/e08091e9-00ae-4a83-9a0d-2767b6ac9694/full/3000,/0/default.jpg",
+      "image_sha256": "365884f901ef7af656eafa6f7dc550803e8a044afac2e97e7a11a3be565f4724",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f059",
+      "index": 59,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/d4b60bc9-1308-453f-86f4-7af9a6359b96.json",
+      "official_label": "pp. [114]-[115]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/d4b60bc9-1308-453f-86f4-7af9a6359b96/full/3000,/0/default.jpg",
+      "image_sha256": "5ad5ebf58d4856d658e8b15434ce41020314a550327ff4ed0721bb2827188a0b",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f060",
+      "index": 60,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/d1be67cd-7a77-4224-8e11-7fbc95ba82ba.json",
+      "official_label": "pp. [116]-[117]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/d1be67cd-7a77-4224-8e11-7fbc95ba82ba/full/3000,/0/default.jpg",
+      "image_sha256": "28911cc8841bd6a7eb16535ae3c16c050fb6e78fd03c26c65587407c0f1ae65b",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f061",
+      "index": 61,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/2a2662fb-7f15-4324-80f1-6b5661799dcc.json",
+      "official_label": "pp. [118]-[119]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/2a2662fb-7f15-4324-80f1-6b5661799dcc/full/3000,/0/default.jpg",
+      "image_sha256": "e1a88def559c810b06ccc59bb70aebba2ca49030387651365050d724fbe17da6",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f062",
+      "index": 62,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/2eec1729-b7ee-4e10-adb3-b96236e5e189.json",
+      "official_label": "pp. [120]-[121]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/2eec1729-b7ee-4e10-adb3-b96236e5e189/full/3000,/0/default.jpg",
+      "image_sha256": "c8df6e996be867b966a3c187e8a423cdcf5f6bf6a5206f8220001daaed1c4dff",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f063",
+      "index": 63,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/f2eba03c-9279-4044-beb7-ea46df91e1f0.json",
+      "official_label": "pp. [122]-[123]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f2eba03c-9279-4044-beb7-ea46df91e1f0/full/3000,/0/default.jpg",
+      "image_sha256": "fd2f539f179d8b37f54c5f365f865006ca45eb05de1b680ac00b4fe453e07fcb",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f064",
+      "index": 64,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/d70340b0-150e-4193-9180-342a4b797323.json",
+      "official_label": "pp. [124]-[125]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/d70340b0-150e-4193-9180-342a4b797323/full/3000,/0/default.jpg",
+      "image_sha256": "0c0d96749244f896d49717ae33ed7729ffed0bd6e0fd396a01959e3bd0bf1978",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f065",
+      "index": 65,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/a1682e43-0370-4699-b632-06ade60c66fa.json",
+      "official_label": "pp. [126]-[127]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/a1682e43-0370-4699-b632-06ade60c66fa/full/3000,/0/default.jpg",
+      "image_sha256": "352e8e758f040ad7ab1ec70112000a902799a2ab9726c20894fa3f1f16379f57",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f066",
+      "index": 66,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/b4ca1c0d-5d06-414b-bd77-80067643c666.json",
+      "official_label": "pp. [128]-[129]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/b4ca1c0d-5d06-414b-bd77-80067643c666/full/3000,/0/default.jpg",
+      "image_sha256": "d1e2cbe7c8bb3305d44ea46e951f77cb78012ce847888af4ae66e5aafd018ccf",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f067",
+      "index": 67,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/5a98fbe6-571f-43bd-90e8-171c1ebd3a8a.json",
+      "official_label": "pp. [130]-[131]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/5a98fbe6-571f-43bd-90e8-171c1ebd3a8a/full/3000,/0/default.jpg",
+      "image_sha256": "f1b2c17d078ecba3c452d36b0668d7bcf1001c67e4e67d91d1a3c97bab593eb9",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f068",
+      "index": 68,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/d369870a-2362-4d4e-bd8f-8f2a4bca386e.json",
+      "official_label": "pp. [132]-[133]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/d369870a-2362-4d4e-bd8f-8f2a4bca386e/full/3000,/0/default.jpg",
+      "image_sha256": "7be889e26a0fe5e08e734b9f792b5293e1084d5cdaaafd0dbd5ff816672aa7b0",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f069",
+      "index": 69,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/a28a3e97-e3d6-4648-8954-a6ce1d9b40ec.json",
+      "official_label": "pp. [134]-[135]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/a28a3e97-e3d6-4648-8954-a6ce1d9b40ec/full/3000,/0/default.jpg",
+      "image_sha256": "43d8f9424861dea0a445df6533c07b9bf17d46b5b04a2521aeda01067cfd675d",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f070",
+      "index": 70,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/f5340c66-b64d-46d6-9994-4581cd3cdbae.json",
+      "official_label": "pp. [136]-[137]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f5340c66-b64d-46d6-9994-4581cd3cdbae/full/3000,/0/default.jpg",
+      "image_sha256": "fdf2893b2ef57c8d964d2e3f1327bfb786a69874c3e2213fee9832282c72faa3",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f071",
+      "index": 71,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/25311c25-6c0a-459a-8b2a-59f3b80901e3.json",
+      "official_label": "pp. [138]-[139]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25311c25-6c0a-459a-8b2a-59f3b80901e3/full/3000,/0/default.jpg",
+      "image_sha256": "6208699a3d4f1a2da6d380a70f0b552831fe561aec7928acac38f0d482f13e13",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f072",
+      "index": 72,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/c96efc9a-45c1-4232-8be9-08a8ad6d64ee.json",
+      "official_label": "pp. [140]-[141]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/c96efc9a-45c1-4232-8be9-08a8ad6d64ee/full/3000,/0/default.jpg",
+      "image_sha256": "42dc165ada1ec07d1beaf12e371eb7fa6fe293ac19c48926ad959c7ec1fcaecc",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f073",
+      "index": 73,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/6adfe60b-d25f-4f82-bd6a-dab6791be094.json",
+      "official_label": "pp. [142]-[143]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/6adfe60b-d25f-4f82-bd6a-dab6791be094/full/3000,/0/default.jpg",
+      "image_sha256": "d27aa50184ca3e92eb4c75df2145634496b24fc69d426e3ff68883c32f5e06cd",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f074",
+      "index": 74,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/183c2510-906c-42bd-99f9-1aa29a9c40a7.json",
+      "official_label": "pp. [144]-[145]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/183c2510-906c-42bd-99f9-1aa29a9c40a7/full/3000,/0/default.jpg",
+      "image_sha256": "220a147dc264f96d49b0ba4fe0ddc2fa9d515b444ba724251ae2d79bd8bd2893",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f075",
+      "index": 75,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/2f656a40-b5df-4357-8fde-fe5bfa6f687f.json",
+      "official_label": "pp. [146]-[147]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/2f656a40-b5df-4357-8fde-fe5bfa6f687f/full/3000,/0/default.jpg",
+      "image_sha256": "460bad25e066cd385b5db92f55578d7aaf388c3a461d66023d443861aa84f0e9",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f076",
+      "index": 76,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/8ccb5d4a-80d3-4eb8-8e79-24cbcac4ed83.json",
+      "official_label": "pp. [148]-[149]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/8ccb5d4a-80d3-4eb8-8e79-24cbcac4ed83/full/3000,/0/default.jpg",
+      "image_sha256": "405765d7d5a32fffd925813d6fe16d8dbd04de3a560d33ab5bb007ff485f0b09",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f077",
+      "index": 77,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/3238ab74-d759-43e4-95c3-0d83962d69cb.json",
+      "official_label": "pp. [150]-[151]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/3238ab74-d759-43e4-95c3-0d83962d69cb/full/3000,/0/default.jpg",
+      "image_sha256": "6fdbfc2dcb143206d198a23301804c8ad7c5dd4b8ecded8bac5c905a52fb89ac",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f078",
+      "index": 78,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/fe2c5702-6900-4a05-b118-eaa238b0a7fa.json",
+      "official_label": "pp. [152]-[153]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/fe2c5702-6900-4a05-b118-eaa238b0a7fa/full/3000,/0/default.jpg",
+      "image_sha256": "edf34c43b363f37c55aa2f396d9ed8707cd762de0816230ae77cb4e31d6e4bd7",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f079",
+      "index": 79,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/355b36bb-3cb2-4e58-95e6-9566df2ac1d2.json",
+      "official_label": "pp. [154]-[155]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/355b36bb-3cb2-4e58-95e6-9566df2ac1d2/full/3000,/0/default.jpg",
+      "image_sha256": "89f4f21a9a0361f21ee229300cf601b1266db9037a57af4cbde36de2456475d9",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f080",
+      "index": 80,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/c9c7a319-e2d3-4829-af5a-903787c251bf.json",
+      "official_label": "pp. [156]-[157]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/c9c7a319-e2d3-4829-af5a-903787c251bf/full/3000,/0/default.jpg",
+      "image_sha256": "0f8b7235d0618b87369a916f3eeaa8831e14ffe4703a54ca05da13e1b55b4926",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f081",
+      "index": 81,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/2d6353ca-7ed4-4315-870f-92a4105cd39f.json",
+      "official_label": "pp. [158]-[159]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/2d6353ca-7ed4-4315-870f-92a4105cd39f/full/3000,/0/default.jpg",
+      "image_sha256": "792d4d9276d9b813c51d0828df922fa6a577b413e8a347058f2c75e92dd20cee",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f082",
+      "index": 82,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/9344e451-cada-4192-b4ce-711dbf91765c.json",
+      "official_label": "pp. [160]-[161]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/9344e451-cada-4192-b4ce-711dbf91765c/full/3000,/0/default.jpg",
+      "image_sha256": "9e1458665bbc32fa7b180a3ca75642c2cef1417e04f0359eb1c9068aa3772cec",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f083",
+      "index": 83,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/6d94b7c7-0842-4ee4-8282-a79dc7a4bb0a.json",
+      "official_label": "pp. [162]-[163]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/6d94b7c7-0842-4ee4-8282-a79dc7a4bb0a/full/3000,/0/default.jpg",
+      "image_sha256": "bf70cbcc2b62782281ee66c1261c6f9003767dab787697e6858cc7d14f785243",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f084",
+      "index": 84,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/8cd3e971-c439-468a-8233-bc33ead6df3c.json",
+      "official_label": "pp. [164]-[165]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/8cd3e971-c439-468a-8233-bc33ead6df3c/full/3000,/0/default.jpg",
+      "image_sha256": "0d95eca0844fd42c5bc737d7cd2686bee2ed0f8535a45d2bbecc9a4045ddb2f0",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f085",
+      "index": 85,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/450dc3ca-3dce-4bed-b0a3-19724da1ef4a.json",
+      "official_label": "pp. [166]-[167]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/450dc3ca-3dce-4bed-b0a3-19724da1ef4a/full/3000,/0/default.jpg",
+      "image_sha256": "d3026d5456e622f66120566608e6c31c77ab1476a17fba2fddeef3120cb2c31d",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f086",
+      "index": 86,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/725f4386-2092-4ca3-b8e6-2a7118b91ba5.json",
+      "official_label": "pp. [168]-[169]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/725f4386-2092-4ca3-b8e6-2a7118b91ba5/full/3000,/0/default.jpg",
+      "image_sha256": "ebcf2de6022f9614c9790a0f71fd4697f014258a937f339de964debfca29e168",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f087",
+      "index": 87,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/6c5c3224-4c35-47ee-85a5-8d0f2e01ee5c.json",
+      "official_label": "pp. [170]-[171]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/6c5c3224-4c35-47ee-85a5-8d0f2e01ee5c/full/3000,/0/default.jpg",
+      "image_sha256": "b2998b12ce0826b0a2fb1314f90b795db0e50b9512ff0470799d92d2dbcfb372",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f088",
+      "index": 88,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/b25d5834-de14-4435-b7ef-d7cd862ff921.json",
+      "official_label": "pp. [172]-[173]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/b25d5834-de14-4435-b7ef-d7cd862ff921/full/3000,/0/default.jpg",
+      "image_sha256": "fc612a4de3855e3ad817d533afa47851f18e5aabfc2c6fb6bd312c7da275a420",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f089",
+      "index": 89,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/4240f6dc-8982-4809-b9ed-d61d5e2d6c9b.json",
+      "official_label": "pp. [174]-[175]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/4240f6dc-8982-4809-b9ed-d61d5e2d6c9b/full/3000,/0/default.jpg",
+      "image_sha256": "dbc9694ef810d02e78fe9d087e16454277bba3dc0a2dfb7ff9b19d02f7b36c9e",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f090",
+      "index": 90,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/8265f873-b495-45fc-a909-d29d974bb2f8.json",
+      "official_label": "pp. [176]-[177]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/8265f873-b495-45fc-a909-d29d974bb2f8/full/3000,/0/default.jpg",
+      "image_sha256": "9cdcd0c0de5a15db7eb4c487c5d6ed97130287bd86078e636492ec244246bfff",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f091",
+      "index": 91,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/b6b339f6-381f-4571-b9f5-bae010bc526b.json",
+      "official_label": "pp. [178]-[179]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/b6b339f6-381f-4571-b9f5-bae010bc526b/full/3000,/0/default.jpg",
+      "image_sha256": "0df99f93268fb6b91f0db9ccbdd9aef26257bda0377262a3bb679f8fb9d2be3b",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f092",
+      "index": 92,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/c357f602-7747-4daf-a405-8a6263d0efb1.json",
+      "official_label": "pp. [180]-[181]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/c357f602-7747-4daf-a405-8a6263d0efb1/full/3000,/0/default.jpg",
+      "image_sha256": "bdfbd048c28b815e34430111eace36bd8e10d564e4ad21e4e1b1ebd22ba558b2",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f093",
+      "index": 93,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/f623eef6-6a7f-4489-b169-a00b3e6923e9.json",
+      "official_label": "pp. [182]-[183]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f623eef6-6a7f-4489-b169-a00b3e6923e9/full/3000,/0/default.jpg",
+      "image_sha256": "5dac1f15d97d84cad601cf86abf050b2b60451cad58d203fffbeb26a02dd86e2",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f094",
+      "index": 94,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/72e21192-7851-42da-b8ee-add2455cdf91.json",
+      "official_label": "pp. [184]-[185]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "image_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f095",
+      "index": 95,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/018c34b6-606e-42e8-8bcf-f9103f7b27e7.json",
+      "official_label": "pp. [186]-[187]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "image_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f096",
+      "index": 96,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/1e77ffc3-c899-44f2-8e52-8ece1bf53c6a.json",
+      "official_label": "pp. [188]-[189]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/1e77ffc3-c899-44f2-8e52-8ece1bf53c6a/full/3000,/0/default.jpg",
+      "image_sha256": "40c34b7702e8e0acc22f6b2a02cb348c269ba867c3b37dc2f83340aac42e87bf",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f097",
+      "index": 97,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/23664fd2-ee30-4d51-b454-dcb85ee4d4f6.json",
+      "official_label": "pp. [190]-[191]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "image_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f098",
+      "index": 98,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/25b2942a-ab24-4952-a188-fda261c507a7.json",
+      "official_label": "pp. [192]-[193]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "image_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f099",
+      "index": 99,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/0be2c966-ef49-44a2-8c46-880a9b07c8c9.json",
+      "official_label": "pp. [194]-[195]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/0be2c966-ef49-44a2-8c46-880a9b07c8c9/full/3000,/0/default.jpg",
+      "image_sha256": "66f8586aabd2da10018772281025109ab3333258d7f0386396c45540c3bd18a7",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f100",
+      "index": 100,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/35d69710-0e18-43a5-b4ed-2e68c7544383.json",
+      "official_label": "pp. [196]-[197]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "image_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f101",
+      "index": 101,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/c156c49b-308e-4c3e-b731-ad45dfe71c60.json",
+      "official_label": "pp. [198]-[199]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/c156c49b-308e-4c3e-b731-ad45dfe71c60/full/3000,/0/default.jpg",
+      "image_sha256": "308e018d15a46be5edef2d7676129608e64e86e7938e622b2fd279ec7b6586c5",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f102",
+      "index": 102,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/fb200773-5f91-40c9-9f85-699c2ac6bab2.json",
+      "official_label": "pp. [200]-[201]",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/fb200773-5f91-40c9-9f85-699c2ac6bab2/full/3000,/0/default.jpg",
+      "image_sha256": "e6869af06fdf3e57122324390744829b0cc5b356b71304d8a17ee7f50cf045c2",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": [
+        "original-print"
+      ]
+    },
+    {
+      "page_id": "f103",
+      "index": 103,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/92d454f2-373e-4519-8821-4283c88cef44.json",
+      "official_label": "p. [202] and inside lower cover",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/92d454f2-373e-4519-8821-4283c88cef44/full/3000,/0/default.jpg",
+      "image_sha256": "b4b01f268c5310ed08f48e0c335663400185786cee1e1bd2514a81718868fbd0",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": []
+    },
+    {
+      "page_id": "f104",
+      "index": 104,
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/933d5fda-39f6-4232-86b7-3ce97bc127e3.json",
+      "official_label": "Lower cover",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/933d5fda-39f6-4232-86b7-3ce97bc127e3/full/3000,/0/default.jpg",
+      "image_sha256": "541c921541472921d45ea4a9549e2ac9146e31ab9c17676b5aee5aeb660c78aa",
+      "width": 3000,
+      "height": 3473,
+      "manifest_width": 5412,
+      "manifest_height": 6265,
+      "required_layers": []
+    }
+  ],
+  "supplementary_images": [
+    {
+      "page_id": "f023",
+      "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/10bcadca-aae4-42fb-bbd8-1a849d426354/full/full/0/default.jpg",
+      "image_sha256": "a7a574d1a190496d1cf68b19c72af30ac0774fc383a4bd62c9089613046221cf",
+      "width": 3455,
+      "height": 4000,
+      "role": "Same official canvas auxiliary micro-mark inspection; actual served dimensions, not claimed nominal original recovery",
+      "base_canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/10bcadca-aae4-42fb-bbd8-1a849d426354.json",
+      "mapping_note": "Primary image unchanged; ROIs mapped approximately by dimension ratio; no subpixel registration."
+    }
+  ]
+}
