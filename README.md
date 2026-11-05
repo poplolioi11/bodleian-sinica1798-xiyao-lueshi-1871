@@ -7,3 +7,7 @@
 TXT／JSON／TEI主文逐unit等值。source-parts為同來源的平行部件表示，不能接成額外原文。原946筆疑義保留；原544個token位置另列歷史紀錄，本版位置依當前字串重建，與讀字正確率無關。原印頁碼不由影像序補齊。
 
 [方法](METHODS.md)／[品質](QUALITY.md)／[權利](RIGHTS.md)／[修訂](COLLATION.md)／[訂正](CORRECTIONS.md)。
+
+[修訂版 DOI](https://doi.org/10.5281/zenodo.23980206) · [初錄版 DOI](https://doi.org/10.5281/zenodo.23973593) · [所有版本](https://doi.org/10.5281/zenodo.23973592) · [GitHub v0.2.0](https://github.com/poplolioi11/bodleian-sinica1798-xiyao-lueshi-1871/releases/tag/v0.2.0) · [醫學史社群](https://zenodo.org/communities/late-qing-medical-history/)。
+
+本主分支於固定版公開後補入 DOI 與引用連結。SHA256SUMS 驗證固定 release 內容；封存包保留製備時的文件，現行發布狀態以本頁與 DOI 頁為準。
