@@ -20558,6 +20558,104 @@
       "page_id": "f102-R",
       "unit_id": "f102-R-u042",
       "bbox": null
+    },
+    {
+      "page_id": "f005-L",
+      "unit_id": "f005-L-v020-small01",
+      "placement": "parallel small-attachment unit; preserve all existing unit IDs/order; attach at supplied V1 codepoint anchor",
+      "source_part_id": "f005-L-v020-small01-part",
+      "source_sha256": "cb804b05fc8511b09bfeb9e01353ab0862a79c6cbf0489af40b43ca131599132",
+      "source_bbox": [
+        340,
+        700,
+        750,
+        2700
+      ]
+    },
+    {
+      "page_id": "f005-L",
+      "unit_id": "f005-L-v020-small02",
+      "placement": "parallel small-attachment unit; preserve all existing unit IDs/order; attach at supplied V1 codepoint anchor",
+      "source_part_id": "f005-L-v020-small02-part",
+      "source_sha256": "cb804b05fc8511b09bfeb9e01353ab0862a79c6cbf0489af40b43ca131599132",
+      "source_bbox": [
+        340,
+        700,
+        750,
+        2700
+      ]
+    },
+    {
+      "page_id": "f005-L",
+      "unit_id": "f005-L-v020-small03",
+      "placement": "parallel small-attachment unit; preserve all existing unit IDs/order; attach at supplied V1 codepoint anchor",
+      "source_part_id": "f005-L-v020-small03-part",
+      "source_sha256": "cb804b05fc8511b09bfeb9e01353ab0862a79c6cbf0489af40b43ca131599132",
+      "source_bbox": [
+        340,
+        700,
+        750,
+        2700
+      ]
+    },
+    {
+      "page_id": "f005-L",
+      "unit_id": "f005-L-v020-small04",
+      "placement": "parallel small-attachment unit; preserve all existing unit IDs/order; attach at supplied V1 codepoint anchor",
+      "source_part_id": "f005-L-v020-small04-part",
+      "source_sha256": "cb804b05fc8511b09bfeb9e01353ab0862a79c6cbf0489af40b43ca131599132",
+      "source_bbox": [
+        340,
+        700,
+        750,
+        2700
+      ]
+    },
+    {
+      "page_id": "f080-R",
+      "unit_id": "f080-R-adj-v020-u001",
+      "role": "body",
+      "physical_column": 4,
+      "before": "",
+      "after": "服、術大便結應兼服瀉劑、如作瀉應兼服止瀉藥、瘰癧症宜",
+      "minimal_cp_edits": [
+        {
+          "opcode": "insert",
+          "before_cp": [
+            0,
+            0
+          ],
+          "after_cp": [
+            0,
+            26
+          ],
+          "before": "",
+          "after": "服、術大便結應兼服瀉劑、如作瀉應兼服止瀉藥、瘰癧症宜"
+        }
+      ],
+      "original_order_mutated": false,
+      "insert_after_unit_id": "f080-R-u003",
+      "insert_before_unit_id": "f080-R-u004",
+      "source_sha256": "0f8b7235d0618b87369a916f3eeaa8831e14ffe4703a54ca05da13e1b55b4926",
+      "source_part": {
+        "source_sha256": "0f8b7235d0618b87369a916f3eeaa8831e14ffe4703a54ca05da13e1b55b4926",
+        "bbox_source_pixels": [
+          2230,
+          850,
+          2400,
+          2620
+        ],
+        "crop_sha256": "8409cac3b4f3416773ed1bcdf98fd0b688c4099d6b7d3717d2c4f600083f57e5",
+        "pixels": "native-unmodified"
+      },
+      "uncertainty": "術按原印字形保存，不依文意改作他字；原斜點以、近似，歸屬仍未裁定",
+      "source_part_id": "f080-R-adj-v020-u001-sourcepart",
+      "source_bbox": [
+        2230,
+        850,
+        2400,
+        2620
+      ]
     }
   ]
 }

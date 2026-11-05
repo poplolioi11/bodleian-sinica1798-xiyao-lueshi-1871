@@ -1,10 +1,7 @@
 # Methods
 
-AI-assisted image reading in bounded source packages followed by deterministic integration and JSON/TXT/TEI export. Native actual model, effort and token counters are unknown, not zero. Some work contexts were reused; this initial version is not an independent second reading. Unresolved exact glyph encodings, marginal attribution and point origins are preserved with stable tokens and source links. No full human double collation, expert review, peer review or accuracy measurement was performed. Checksums, schema checks and export equivalence test engineering properties, not reading accuracy. Source images, crops, dedicated programs, prompts and full private working records are excluded; a complete image-to-text reproduction method is not provided. Historical-document processing only.
+A separately sealed source-only AI reading was compared with fixed v0.1.0 without Unicode normalization. Source-reference tokens were treated as alignment atoms; differing reference IDs were not reading errors. AI nonblind adjudicators inspected source images for every declared difference and agreed high-risk regions. Only explicit local source-supported proposals were applied; unresolved glyphs, micro marks, point attribution and clipped folios remain. Original unit IDs and relative order are retained. Added small-attachment units are parallel annotations; a missing main column is inserted only at its explicit source-backed location. Native actual model, effort, counters and full native outputs are unknown or unavailable, not zero. No full human double collation, expert review, peer review or accuracy measurement was performed. Engineering checks and DOI do not certify readings. Source images/crops, dedicated code, prompts and complete private working records are excluded; a complete image-to-text reproduction method is not provided.
 
-微小符號先保留可證實的主字、位置、筆形描述與穩定區域，不以現代化學或醫學知識還原；源部件的順序是盤點順序，不宣稱其等於原圖的線性語法。初錄單位字串完整保留；將歷史「編碼未完」轉為現況時實際建立部件／token及定位，不僅改狀態標籤。
+歷史紀錄保留在明示historical_observation欄；current_status指向現行部件／gaiji，並不代表精確讀字已解決。原946筆區域疑義大多沒有精確碼位定位，維持來源區域或未知，不硬綁文字。現行token anchors均重新由0.2.0原字串建立。原刻／後加點號歸屬仍未定；未另造現代句讀或重排式樣。
 
-原圖、裁片、專用程式、提示與完整私人工作紀錄不公開；本包提供格式與定位說明，未提供由影像完整重跑的專用方法。
-
-
-本包保留946筆初錄疑讀觀察於source-regions.json；uncertainties.json另有544筆正文標記字串的位置記錄，兩者互有對應、不是可相加的錯字或缺字數。早期未處理／未編碼觀察保存在明示historical_observation的歷史欄位；頂層record_status與current_status指向當前實存gaiji、來源部件及原有量測位置。已建立來源表示不等於讀字、原字數或精確碼位已解決。
+ Some initial-reading contexts were reused. The separately sealed source-only pass is recorded as not exposed to the initial transcription before sealing; hidden model context is unknown. Adjudicators then saw both drafts and are explicitly nonblind.

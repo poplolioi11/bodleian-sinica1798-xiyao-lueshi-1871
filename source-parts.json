@@ -21023,6 +21023,2593 @@
         "canvas_url": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/450dc3ca-3dce-4bed-b0a3-19724da1ef4a.json",
         "source_sha256": "d3026d5456e622f66120566608e6c31c77ab1476a17fba2fddeef3120cb2c31d"
       }
+    },
+    {
+      "page_id": "f005-L",
+      "id": "f005-L-v020-small01-part",
+      "role": "small-attached-character",
+      "text_or_null": "四",
+      "reading_status": "provisional source-shape reading; exact encoding not human verified",
+      "source_sha256": "cb804b05fc8511b09bfeb9e01353ab0862a79c6cbf0489af40b43ca131599132",
+      "source_bbox": [
+        340,
+        700,
+        750,
+        2700
+      ],
+      "bbox_scope": "actually viewed enclosing columns; not tight glyph segmentation",
+      "attached_to_unit": "f005-L-u008",
+      "attachment_codepoint_position_in_v1": 13,
+      "unit_anchor_before": "鈉磺養",
+      "reading_order": "small character at lower-right of preceding 養; not modern formula interpretation"
+    },
+    {
+      "page_id": "f005-L",
+      "id": "f005-L-v020-small02-part",
+      "role": "small-attached-character",
+      "text_or_null": "四",
+      "reading_status": "provisional source-shape reading; exact encoding not human verified",
+      "source_sha256": "cb804b05fc8511b09bfeb9e01353ab0862a79c6cbf0489af40b43ca131599132",
+      "source_bbox": [
+        340,
+        700,
+        750,
+        2700
+      ],
+      "bbox_scope": "actually viewed enclosing columns; not tight glyph segmentation",
+      "attached_to_unit": "f005-L-u008",
+      "attachment_codepoint_position_in_v1": 22,
+      "unit_anchor_before": "鎂磺養",
+      "reading_order": "small character at lower-right of preceding 養; not modern formula interpretation"
+    },
+    {
+      "page_id": "f005-L",
+      "id": "f005-L-v020-small03-part",
+      "role": "small-attached-character",
+      "text_or_null": "四",
+      "reading_status": "provisional source-shape reading; exact encoding not human verified",
+      "source_sha256": "cb804b05fc8511b09bfeb9e01353ab0862a79c6cbf0489af40b43ca131599132",
+      "source_bbox": [
+        340,
+        700,
+        750,
+        2700
+      ],
+      "bbox_scope": "actually viewed enclosing columns; not tight glyph segmentation",
+      "attached_to_unit": "f005-L-u009",
+      "attachment_codepoint_position_in_v1": 5,
+      "unit_anchor_before": "鐵磺養",
+      "reading_order": "small character at lower-right of preceding 養; not modern formula interpretation"
+    },
+    {
+      "page_id": "f005-L",
+      "id": "f005-L-v020-small04-part",
+      "role": "small-attached-character",
+      "text_or_null": "四",
+      "reading_status": "provisional source-shape reading; exact encoding not human verified",
+      "source_sha256": "cb804b05fc8511b09bfeb9e01353ab0862a79c6cbf0489af40b43ca131599132",
+      "source_bbox": [
+        340,
+        700,
+        750,
+        2700
+      ],
+      "bbox_scope": "actually viewed enclosing columns; not tight glyph segmentation",
+      "attached_to_unit": "f005-L-u009",
+      "attachment_codepoint_position_in_v1": 13,
+      "unit_anchor_before": "銅磺養",
+      "reading_order": "small character at lower-right of preceding 養; not modern formula interpretation"
+    },
+    {
+      "page_id": "f006-R",
+      "id": "g-v020-f006-R-metal-part",
+      "role": "gaiji-source-region",
+      "text_or_null": "⟦g-v020-f006-R-metal⟧",
+      "reading_text_or_null": null,
+      "observed_location": "金旁右部彎撇與斜筆，銻／鉍／欽未能可靠定碼，保留來源區域。",
+      "source_sha256": "ddc95b73df32865074d4745a29b52f63102f6213b04ff4af679f6cf9dd992d63",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ]
+    },
+    {
+      "page_id": "f008-L",
+      "id": "g-v020-f008-L-paired12-part",
+      "role": "paired-small-characters",
+      "text_or_null": "⟦g-v020-f008-L-paired12⟧",
+      "reading_text_or_null": "一\n二",
+      "observed_location": "十字後側一上右、二下左的並置微字；不推成分數。",
+      "source_sha256": "cf14f917e2e62cc72a7764ea3c327ba534e0c55fb499b824867f69b13f1e0fcc",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ]
+    },
+    {
+      "page_id": "f008-L",
+      "id": "f008-L-v020-running-small-four",
+      "role": "running-title-small-character",
+      "text_or_null": "四",
+      "reading_status": "provisional",
+      "attached_to_unit": "f008-L-u009",
+      "unit_anchor_before": "鎂磺養",
+      "attachment_position": "after 養, lower-right",
+      "source_sha256": "cf14f917e2e62cc72a7764ea3c327ba534e0c55fb499b824867f69b13f1e0fcc",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "reason": "版心小四樣字實見，未加到大字正文；不作現代式樣。"
+    },
+    {
+      "page_id": "f012-L",
+      "id": "g-v020-f012-L-clear-part",
+      "role": "unresolved-source-glyph",
+      "text_or_null": "⟦g-v020-f012-L-clear⟧",
+      "shape_description": "之後走之形與內密筆，逼／過等讀碼未定；未用製作語意補字。",
+      "exact_encoding_status": "unknown",
+      "source_sha256": "fc64fb78eb20a4829c65d8cc55a7571bd5fe91c62b477fdf98fb6dbdfef7d6f0",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actually viewed enclosing source-face ROI; not precise glyph segmentation"
+    },
+    {
+      "page_id": "f009-R",
+      "id": "v020-independent-observation-f009-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "bd7a6f25c2322ff2a12264dc17cff18c44f1866c6ddd83f943cc19e6ef81f491",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f009-R",
+      "id": "v020-independent-observation-f009-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "磺強酸一\n唵呢沙一\n清水七",
+      "source_sha256": "bd7a6f25c2322ff2a12264dc17cff18c44f1866c6ddd83f943cc19e6ef81f491",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f009-R",
+      "id": "v020-independent-observation-f009-R-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "鴨心二字乃西國地名也",
+      "source_sha256": "bd7a6f25c2322ff2a12264dc17cff18c44f1866c6ddd83f943cc19e6ef81f491",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f009-R",
+      "id": "v020-independent-observation-f009-R-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "作淡磺強水量磺強一入清水八",
+      "source_sha256": "bd7a6f25c2322ff2a12264dc17cff18c44f1866c6ddd83f943cc19e6ef81f491",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f009-R",
+      "id": "v020-independent-observation-f009-R-s05",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "或白术一錢",
+      "source_sha256": "bd7a6f25c2322ff2a12264dc17cff18c44f1866c6ddd83f943cc19e6ef81f491",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f009-L",
+      "id": "v020-independent-observation-f009-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "bd7a6f25c2322ff2a12264dc17cff18c44f1866c6ddd83f943cc19e6ef81f491",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f009-L",
+      "id": "v020-independent-observation-f009-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "bd7a6f25c2322ff2a12264dc17cff18c44f1866c6ddd83f943cc19e6ef81f491",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f009-L",
+      "id": "v020-independent-observation-f009-L-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "由地取\n鋼養一\n清水十",
+      "source_sha256": "bd7a6f25c2322ff2a12264dc17cff18c44f1866c6ddd83f943cc19e6ef81f491",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f010-R",
+      "id": "v020-independent-observation-f010-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "d2958b71f4443d90e916db564bb2f9f29666ed7781d88374dae686be6094b82a",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f010-R",
+      "id": "v020-independent-observation-f010-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二",
+      "source_sha256": "d2958b71f4443d90e916db564bb2f9f29666ed7781d88374dae686be6094b82a",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f010-R",
+      "id": "v020-independent-observation-f010-R-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "葡酸強散二\n鉀養一\n清水一",
+      "source_sha256": "d2958b71f4443d90e916db564bb2f9f29666ed7781d88374dae686be6094b82a",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f010-L",
+      "id": "v020-independent-observation-f010-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "切碎",
+      "source_sha256": "d2958b71f4443d90e916db564bb2f9f29666ed7781d88374dae686be6094b82a",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f010-L",
+      "id": "v020-independent-observation-f010-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "葡酸強二\n鉀養一\n鈉養一\n清水三",
+      "source_sha256": "d2958b71f4443d90e916db564bb2f9f29666ed7781d88374dae686be6094b82a",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f011-R",
+      "id": "v020-independent-observation-f011-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "此物外國所到及本國由礦採出未經製淨者均溷有信石雜質不可誤服",
+      "source_sha256": "dce6d539014cd950247b25dc2f204f805def6ce05a366f7ecd5c5e23a116f39b",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f011-R",
+      "id": "v020-independent-observation-f011-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "酸",
+      "source_sha256": "dce6d539014cd950247b25dc2f204f805def6ce05a366f7ecd5c5e23a116f39b",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f011-R",
+      "id": "v020-independent-observation-f011-R-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "一",
+      "source_sha256": "dce6d539014cd950247b25dc2f204f805def6ce05a366f7ecd5c5e23a116f39b",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f011-R",
+      "id": "v020-independent-observation-f011-R-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "一",
+      "source_sha256": "dce6d539014cd950247b25dc2f204f805def6ce05a366f7ecd5c5e23a116f39b",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f011-L",
+      "id": "v020-independent-observation-f011-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "dce6d539014cd950247b25dc2f204f805def6ce05a366f7ecd5c5e23a116f39b",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f011-L",
+      "id": "v020-independent-observation-f011-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "dce6d539014cd950247b25dc2f204f805def6ce05a366f7ecd5c5e23a116f39b",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f011-L",
+      "id": "v020-independent-observation-f011-L-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "詳上",
+      "source_sha256": "dce6d539014cd950247b25dc2f204f805def6ce05a366f7ecd5c5e23a116f39b",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f011-L",
+      "id": "v020-independent-observation-f011-L-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "章鉀葡酸散",
+      "source_sha256": "dce6d539014cd950247b25dc2f204f805def6ce05a366f7ecd5c5e23a116f39b",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f011-L",
+      "id": "v020-independent-observation-f011-L-s05",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "鉀磺也",
+      "source_sha256": "dce6d539014cd950247b25dc2f204f805def6ce05a366f7ecd5c5e23a116f39b",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f012-R",
+      "id": "v020-independent-observation-f012-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "即蟻沙",
+      "source_sha256": "fc64fb78eb20a4829c65d8cc55a7571bd5fe91c62b477fdf98fb6dbdfef7d6f0",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f012-R",
+      "id": "v020-independent-observation-f012-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "fc64fb78eb20a4829c65d8cc55a7571bd5fe91c62b477fdf98fb6dbdfef7d6f0",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f013-L",
+      "id": "v020-independent-observation-f013-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "b0f574fd60abe3fa0c7c118d27852ca712de292d27283d59cb52385fa227127b",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f013-L",
+      "id": "v020-independent-observation-f013-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "b0f574fd60abe3fa0c7c118d27852ca712de292d27283d59cb52385fa227127b",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f013-L",
+      "id": "v020-independent-observation-f013-L-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "b0f574fd60abe3fa0c7c118d27852ca712de292d27283d59cb52385fa227127b",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f013-L",
+      "id": "v020-independent-observation-f013-L-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四\n五",
+      "source_sha256": "b0f574fd60abe3fa0c7c118d27852ca712de292d27283d59cb52385fa227127b",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f014-R",
+      "id": "v020-independent-observation-f014-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "必多次和水煎熬欲令蒸時由水食去油內雜質也",
+      "source_sha256": "8c9b17cdaac7ab9c94ba7408c7f5bb668b42fedd5f20971acf763cf949d5f819",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f014-L",
+      "id": "v020-independent-observation-f014-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "8c9b17cdaac7ab9c94ba7408c7f5bb668b42fedd5f20971acf763cf949d5f819",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f014-L",
+      "id": "v020-independent-observation-f014-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "8c9b17cdaac7ab9c94ba7408c7f5bb668b42fedd5f20971acf763cf949d5f819",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-R",
+      "id": "v020-independent-observation-f015-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-R",
+      "id": "v020-independent-observation-f015-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "打",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-R",
+      "id": "v020-independent-observation-f015-R-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "打",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-R",
+      "id": "v020-independent-observation-f015-R-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-R",
+      "id": "v020-independent-observation-f015-R-s05",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-R",
+      "id": "v020-independent-observation-f015-R-s06",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "一",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-R",
+      "id": "v020-independent-observation-f015-R-s07",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "一方大黃末三分半\n鎂養一分七厘",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-R",
+      "id": "v020-independent-observation-f015-R-s08",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "打碎",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-L",
+      "id": "v020-independent-observation-f015-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "打碎",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-L",
+      "id": "v020-independent-observation-f015-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "若尋常之酒則用十八兩五不必加水",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-L",
+      "id": "v020-independent-observation-f015-L-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-L",
+      "id": "v020-independent-observation-f015-L-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "每服用散",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-L",
+      "id": "v020-independent-observation-f015-L-s05",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四分",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-L",
+      "id": "v020-independent-observation-f015-L-s06",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "每服八厘至三厘",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f015-L",
+      "id": "v020-independent-observation-f015-L-s07",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "d2b30bf3f68721eb2a6b92debd30299afe554dfc733db3af2de4a57790e72812",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f016-R",
+      "id": "v020-independent-observation-f016-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "463892f0b9b161785f9c00bb2266f38a8c41e7ce566fdeda454e6f98190281c4",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f016-R",
+      "id": "v020-independent-observation-f016-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四\n五",
+      "source_sha256": "463892f0b9b161785f9c00bb2266f38a8c41e7ce566fdeda454e6f98190281c4",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f016-R",
+      "id": "v020-independent-observation-f016-R-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "463892f0b9b161785f9c00bb2266f38a8c41e7ce566fdeda454e6f98190281c4",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f016-R",
+      "id": "v020-independent-observation-f016-R-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "利大便療臟泛多泡服少作散末",
+      "source_sha256": "463892f0b9b161785f9c00bb2266f38a8c41e7ce566fdeda454e6f98190281c4",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f016-R",
+      "id": "v020-independent-observation-f016-R-s05",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "463892f0b9b161785f9c00bb2266f38a8c41e7ce566fdeda454e6f98190281c4",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f016-R",
+      "id": "v020-independent-observation-f016-R-s06",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "463892f0b9b161785f9c00bb2266f38a8c41e7ce566fdeda454e6f98190281c4",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f016-L",
+      "id": "v020-independent-observation-f016-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "鎂一\n養氣一",
+      "source_sha256": "463892f0b9b161785f9c00bb2266f38a8c41e7ce566fdeda454e6f98190281c4",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f016-L",
+      "id": "v020-independent-observation-f016-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三",
+      "source_sha256": "463892f0b9b161785f9c00bb2266f38a8c41e7ce566fdeda454e6f98190281c4",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f018-R",
+      "id": "v020-independent-observation-f018-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "見渣笠篇",
+      "source_sha256": "7d16d5cb90fec1fad7f0cc6fb21cb96076f6f69f2c27ffc5954702f7a2b0a54e",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f018-R",
+      "id": "v020-independent-observation-f018-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "藥亦可",
+      "source_sha256": "7d16d5cb90fec1fad7f0cc6fb21cb96076f6f69f2c27ffc5954702f7a2b0a54e",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f018-L",
+      "id": "v020-independent-observation-f018-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "或清油",
+      "source_sha256": "7d16d5cb90fec1fad7f0cc6fb21cb96076f6f69f2c27ffc5954702f7a2b0a54e",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f018-L",
+      "id": "v020-independent-observation-f018-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "每服八厘至二分七厘",
+      "source_sha256": "7d16d5cb90fec1fad7f0cc6fb21cb96076f6f69f2c27ffc5954702f7a2b0a54e",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f018-L",
+      "id": "v020-independent-observation-f018-L-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "七\n八",
+      "source_sha256": "7d16d5cb90fec1fad7f0cc6fb21cb96076f6f69f2c27ffc5954702f7a2b0a54e",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f019-R",
+      "id": "v020-independent-observation-f019-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "如牛肉湯類",
+      "source_sha256": "d6cafe2328ef58409e7033b24723a36e5c85d5dad0bf5fce5c983cf4406826ed",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f019-L",
+      "id": "v020-independent-observation-f019-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "或跌打脫較或小腸疝內筋揪痛取吐之後令筋寬鬆可\n將所患納還原位西國未有膠藥之前俱用是法",
+      "source_sha256": "d6cafe2328ef58409e7033b24723a36e5c85d5dad0bf5fce5c983cf4406826ed",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f020-R",
+      "id": "v020-independent-observation-f020-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "761070ec0d3b4fb5c0519c0d05f19c565a4d509041fcd8be69c62aa3aeca2e63",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f020-R",
+      "id": "v020-independent-observation-f020-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "761070ec0d3b4fb5c0519c0d05f19c565a4d509041fcd8be69c62aa3aeca2e63",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f020-L",
+      "id": "v020-independent-observation-f020-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "761070ec0d3b4fb5c0519c0d05f19c565a4d509041fcd8be69c62aa3aeca2e63",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f020-L",
+      "id": "v020-independent-observation-f020-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "761070ec0d3b4fb5c0519c0d05f19c565a4d509041fcd8be69c62aa3aeca2e63",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f021-R",
+      "id": "v020-independent-observation-f021-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "67234f8fe2435b5b0fe05c669df15278b4e8a39c6a320b9c64217d41e1162488",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f021-R",
+      "id": "v020-independent-observation-f021-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "五\n六",
+      "source_sha256": "67234f8fe2435b5b0fe05c669df15278b4e8a39c6a320b9c64217d41e1162488",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f021-R",
+      "id": "v020-independent-observation-f021-R-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "搗爛",
+      "source_sha256": "67234f8fe2435b5b0fe05c669df15278b4e8a39c6a320b9c64217d41e1162488",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f021-R",
+      "id": "v020-independent-observation-f021-R-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n五",
+      "source_sha256": "67234f8fe2435b5b0fe05c669df15278b4e8a39c6a320b9c64217d41e1162488",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f021-R",
+      "id": "v020-independent-observation-f021-R-s05",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "67234f8fe2435b5b0fe05c669df15278b4e8a39c6a320b9c64217d41e1162488",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f021-R",
+      "id": "v020-independent-observation-f021-R-s06",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "一\n兩",
+      "source_sha256": "67234f8fe2435b5b0fe05c669df15278b4e8a39c6a320b9c64217d41e1162488",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f021-R",
+      "id": "v020-independent-observation-f021-R-s07",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "67234f8fe2435b5b0fe05c669df15278b4e8a39c6a320b9c64217d41e1162488",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f021-R",
+      "id": "v020-independent-observation-f021-R-s08",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "67234f8fe2435b5b0fe05c669df15278b4e8a39c6a320b9c64217d41e1162488",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f021-R",
+      "id": "v020-independent-observation-f021-R-s09",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "葉核均可用",
+      "source_sha256": "67234f8fe2435b5b0fe05c669df15278b4e8a39c6a320b9c64217d41e1162488",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f021-L",
+      "id": "v020-independent-observation-f021-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "67234f8fe2435b5b0fe05c669df15278b4e8a39c6a320b9c64217d41e1162488",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f022-R",
+      "id": "v020-independent-observation-f022-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "五\n六",
+      "source_sha256": "18e4b108211e22f955cd8b9dcb8794f3ac89d907b51fc2e24b75a95169e24960",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f022-R",
+      "id": "v020-independent-observation-f022-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "或雨水",
+      "source_sha256": "18e4b108211e22f955cd8b9dcb8794f3ac89d907b51fc2e24b75a95169e24960",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f022-R",
+      "id": "v020-independent-observation-f022-R-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "18e4b108211e22f955cd8b9dcb8794f3ac89d907b51fc2e24b75a95169e24960",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f022-R",
+      "id": "v020-independent-observation-f022-R-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "另研極細",
+      "source_sha256": "18e4b108211e22f955cd8b9dcb8794f3ac89d907b51fc2e24b75a95169e24960",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f022-L",
+      "id": "v020-independent-observation-f022-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "18e4b108211e22f955cd8b9dcb8794f3ac89d907b51fc2e24b75a95169e24960",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f023-R",
+      "id": "v020-independent-observation-f023-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四\n五",
+      "source_sha256": "e7d9185c795db4b9be329ad7b1c7238c7a7be9dcd8f8effc1ca0e2fca6ebd409",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f023-L",
+      "id": "v020-independent-observation-f023-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "原質木○鉀磺炭四輕五養五輕二養一其炭四輕五養五即葡強酸也",
+      "source_sha256": "e7d9185c795db4b9be329ad7b1c7238c7a7be9dcd8f8effc1ca0e2fca6ebd409",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f023-L",
+      "id": "v020-independent-observation-f023-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "e7d9185c795db4b9be329ad7b1c7238c7a7be9dcd8f8effc1ca0e2fca6ebd409",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f023-L",
+      "id": "v020-independent-observation-f023-L-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "e7d9185c795db4b9be329ad7b1c7238c7a7be9dcd8f8effc1ca0e2fca6ebd409",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f023-L",
+      "id": "v020-independent-observation-f023-L-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n四",
+      "source_sha256": "e7d9185c795db4b9be329ad7b1c7238c7a7be9dcd8f8effc1ca0e2fca6ebd409",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f024-R",
+      "id": "v020-independent-observation-f024-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f024-R",
+      "id": "v020-independent-observation-f024-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f024-R",
+      "id": "v020-independent-observation-f024-R-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f024-R",
+      "id": "v020-independent-observation-f024-R-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f024-R",
+      "id": "v020-independent-observation-f024-R-s05",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f024-R",
+      "id": "v020-independent-observation-f024-R-s06",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f024-R",
+      "id": "v020-independent-observation-f024-R-s07",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f024-R",
+      "id": "v020-independent-observation-f024-R-s08",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f024-L",
+      "id": "v020-independent-observation-f024-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "研極細",
+      "source_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f024-L",
+      "id": "v020-independent-observation-f024-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f024-L",
+      "id": "v020-independent-observation-f024-L-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "俗名胆礬",
+      "source_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f024-L",
+      "id": "v020-independent-observation-f024-L-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n五",
+      "source_sha256": "617745630d00d6e0f6840a808fef349b8327150f4ce80daf1541ccd2e3f5e482",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f025-R",
+      "id": "v020-independent-observation-f025-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "f00c040ae7a995f2ce06f5688f0e9cbd3d5118d189f509a158c71c40798c028e",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f025-R",
+      "id": "v020-independent-observation-f025-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "f00c040ae7a995f2ce06f5688f0e9cbd3d5118d189f509a158c71c40798c028e",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f025-R",
+      "id": "v020-independent-observation-f025-R-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "f00c040ae7a995f2ce06f5688f0e9cbd3d5118d189f509a158c71c40798c028e",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f025-R",
+      "id": "v020-independent-observation-f025-R-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "f00c040ae7a995f2ce06f5688f0e9cbd3d5118d189f509a158c71c40798c028e",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f025-R",
+      "id": "v020-independent-observation-f025-R-s05",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "f00c040ae7a995f2ce06f5688f0e9cbd3d5118d189f509a158c71c40798c028e",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f025-R",
+      "id": "v020-independent-observation-f025-R-s06",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三",
+      "source_sha256": "f00c040ae7a995f2ce06f5688f0e9cbd3d5118d189f509a158c71c40798c028e",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f026-R",
+      "id": "v020-independent-observation-f026-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二",
+      "source_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f026-R",
+      "id": "v020-independent-observation-f026-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三",
+      "source_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f026-R",
+      "id": "v020-independent-observation-f026-R-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三",
+      "source_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f026-R",
+      "id": "v020-independent-observation-f026-R-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "一",
+      "source_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f026-R",
+      "id": "v020-independent-observation-f026-R-s05",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "鉀葡酸散也西名忌傾多他他",
+      "source_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f026-R",
+      "id": "v020-independent-observation-f026-R-s06",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "五\n六",
+      "source_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f026-L",
+      "id": "v020-independent-observation-f026-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f026-L",
+      "id": "v020-independent-observation-f026-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二",
+      "source_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f026-L",
+      "id": "v020-independent-observation-f026-L-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三",
+      "source_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f026-L",
+      "id": "v020-independent-observation-f026-L-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三",
+      "source_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f026-L",
+      "id": "v020-independent-observation-f026-L-s05",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三",
+      "source_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f026-L",
+      "id": "v020-independent-observation-f026-L-s06",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "即哈利與醋相敵兩力俱失也",
+      "source_sha256": "bfcf3a47ec65aab42ec967177dc792deba24f19c1fbdf2e927383f70fe3593ee",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f027-R",
+      "id": "v020-independent-observation-f027-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "即連初下之水六分除去煎耗合成十分也",
+      "source_sha256": "1bb34988934ff522fc7a09a7e67d56234b620ed114f1ea5338985bb509f25526",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f027-L",
+      "id": "v020-independent-observation-f027-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "此盤先將各眼塞嚴",
+      "source_sha256": "1bb34988934ff522fc7a09a7e67d56234b620ed114f1ea5338985bb509f25526",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f027-L",
+      "id": "v020-independent-observation-f027-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "此水濾存仍可煎硝",
+      "source_sha256": "1bb34988934ff522fc7a09a7e67d56234b620ed114f1ea5338985bb509f25526",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f027-L",
+      "id": "v020-independent-observation-f027-L-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四\n五",
+      "source_sha256": "1bb34988934ff522fc7a09a7e67d56234b620ed114f1ea5338985bb509f25526",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f027-L",
+      "id": "v020-independent-observation-f027-L-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "即未及半倍",
+      "source_sha256": "1bb34988934ff522fc7a09a7e67d56234b620ed114f1ea5338985bb509f25526",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f028-R",
+      "id": "v020-independent-observation-f028-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "e58ed1f306dc58fabec18e5e1281ef4c2a87a9a8a0af64382ce4775fae1e41d6",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f028-L",
+      "id": "v020-independent-observation-f028-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "e58ed1f306dc58fabec18e5e1281ef4c2a87a9a8a0af64382ce4775fae1e41d6",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f028-L",
+      "id": "v020-independent-observation-f028-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "即五分之二厘",
+      "source_sha256": "e58ed1f306dc58fabec18e5e1281ef4c2a87a9a8a0af64382ce4775fae1e41d6",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f028-L",
+      "id": "v020-independent-observation-f028-L-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "e58ed1f306dc58fabec18e5e1281ef4c2a87a9a8a0af64382ce4775fae1e41d6",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f028-L",
+      "id": "v020-independent-observation-f028-L-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "即礆沙",
+      "source_sha256": "e58ed1f306dc58fabec18e5e1281ef4c2a87a9a8a0af64382ce4775fae1e41d6",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f028-L",
+      "id": "v020-independent-observation-f028-L-s05",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "鉀養一\n炭養一\n輕養五",
+      "source_sha256": "e58ed1f306dc58fabec18e5e1281ef4c2a87a9a8a0af64382ce4775fae1e41d6",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f029-R",
+      "id": "v020-independent-observation-f029-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "或檸檬汁四錢",
+      "source_sha256": "83ba51587361666e95e5de200b74afef8e600307bdfebd38fb73e5fd1486c0ab",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f029-R",
+      "id": "v020-independent-observation-f029-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二",
+      "source_sha256": "83ba51587361666e95e5de200b74afef8e600307bdfebd38fb73e5fd1486c0ab",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f029-L",
+      "id": "v020-independent-observation-f029-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "形狀詳下各痰編",
+      "source_sha256": "83ba51587361666e95e5de200b74afef8e600307bdfebd38fb73e5fd1486c0ab",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f029-L",
+      "id": "v020-independent-observation-f029-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "五\n六",
+      "source_sha256": "83ba51587361666e95e5de200b74afef8e600307bdfebd38fb73e5fd1486c0ab",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f029-L",
+      "id": "v020-independent-observation-f029-L-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "83ba51587361666e95e5de200b74afef8e600307bdfebd38fb73e5fd1486c0ab",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f030-R",
+      "id": "v020-independent-observation-f030-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三",
+      "source_sha256": "8b5cb8de8a539ea4ea13a25cffe8eb05862634a70de760c350a5917749df0163",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f030-L",
+      "id": "v020-independent-observation-f030-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "8b5cb8de8a539ea4ea13a25cffe8eb05862634a70de760c350a5917749df0163",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f030-L",
+      "id": "v020-independent-observation-f030-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "腹中有風俗名氣臌",
+      "source_sha256": "8b5cb8de8a539ea4ea13a25cffe8eb05862634a70de760c350a5917749df0163",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f031-R",
+      "id": "v020-independent-observation-f031-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "或由肛門射入日久血痢舌有苦垢者內服",
+      "source_sha256": "32694816f11f49a2bcb1ba74402d90b6957f60479e88faead027fad71798c6ad",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f031-R",
+      "id": "v020-independent-observation-f031-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "作單膏類",
+      "source_sha256": "32694816f11f49a2bcb1ba74402d90b6957f60479e88faead027fad71798c6ad",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f031-R",
+      "id": "v020-independent-observation-f031-R-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "量",
+      "source_sha256": "32694816f11f49a2bcb1ba74402d90b6957f60479e88faead027fad71798c6ad",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f031-L",
+      "id": "v020-independent-observation-f031-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "玖",
+      "source_sha256": "32694816f11f49a2bcb1ba74402d90b6957f60479e88faead027fad71798c6ad",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f032-R",
+      "id": "v020-independent-observation-f032-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "即松香類",
+      "source_sha256": "d87a819c910edafd9d29f75e110745f9cbd2bb0c840b135f65e5691fb6f029ac",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f032-R",
+      "id": "v020-independent-observation-f032-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "本土甚多其形與西國有別功用則一",
+      "source_sha256": "d87a819c910edafd9d29f75e110745f9cbd2bb0c840b135f65e5691fb6f029ac",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f034-L",
+      "id": "v020-independent-observation-f034-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n四",
+      "source_sha256": "17b899391eed0961cbe303487302e16a82e13f66082776a9d9785851d6781992",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f035-R",
+      "id": "v020-independent-observation-f035-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "苦草藍紙試之可驗",
+      "source_sha256": "4a1dd12fad8776d5ea8f20dc274f27deb4587ca1c972cebc347cd72ebcbe3b3f",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f035-R",
+      "id": "v020-independent-observation-f035-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "4a1dd12fad8776d5ea8f20dc274f27deb4587ca1c972cebc347cd72ebcbe3b3f",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f035-R",
+      "id": "v020-independent-observation-f035-R-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "4a1dd12fad8776d5ea8f20dc274f27deb4587ca1c972cebc347cd72ebcbe3b3f",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f035-R",
+      "id": "v020-independent-observation-f035-R-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "形性詳上章",
+      "source_sha256": "4a1dd12fad8776d5ea8f20dc274f27deb4587ca1c972cebc347cd72ebcbe3b3f",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f035-L",
+      "id": "v020-independent-observation-f035-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "七\n八",
+      "source_sha256": "4a1dd12fad8776d5ea8f20dc274f27deb4587ca1c972cebc347cd72ebcbe3b3f",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f035-L",
+      "id": "v020-independent-observation-f035-L-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n三",
+      "source_sha256": "4a1dd12fad8776d5ea8f20dc274f27deb4587ca1c972cebc347cd72ebcbe3b3f",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f035-L",
+      "id": "v020-independent-observation-f035-L-s03",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "四",
+      "source_sha256": "4a1dd12fad8776d5ea8f20dc274f27deb4587ca1c972cebc347cd72ebcbe3b3f",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f035-L",
+      "id": "v020-independent-observation-f035-L-s04",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "二\n四",
+      "source_sha256": "4a1dd12fad8776d5ea8f20dc274f27deb4587ca1c972cebc347cd72ebcbe3b3f",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f036-R",
+      "id": "v020-independent-observation-f036-R-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "搗爛",
+      "source_sha256": "685f55db2d7836bb2ef080765405107b3e5d0cbbb749b9b40dcd5f97497cc333",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f036-R",
+      "id": "v020-independent-observation-f036-R-s02",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "搗爛",
+      "source_sha256": "685f55db2d7836bb2ef080765405107b3e5d0cbbb749b9b40dcd5f97497cc333",
+      "source_bbox": [
+        1450,
+        600,
+        2910,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f036-L",
+      "id": "v020-independent-observation-f036-L-s01",
+      "role": "parallel-source-part-observation",
+      "text_or_null": "三\n五",
+      "source_sha256": "685f55db2d7836bb2ef080765405107b3e5d0cbbb749b9b40dcd5f97497cc333",
+      "source_bbox": [
+        130,
+        600,
+        1540,
+        2850
+      ],
+      "bbox_scope": "actual enclosing face view; independent rough locators remain labelled rough",
+      "decision_status": "source-area-reviewed; preserve parallel observation and uncertainty; no automatic replacement of initial prose",
+      "original_initial_strings_preserved": true
+    },
+    {
+      "page_id": "f080-R",
+      "id": "f080-R-adj-v020-u001-sourcepart",
+      "role": "source-backed-new-column-parallel-record",
+      "text_or_null": "服、術大便結應兼服瀉劑、如作瀉應兼服止瀉藥、瘰癧症宜",
+      "source_sha256": "0f8b7235d0618b87369a916f3eeaa8831e14ffe4703a54ca05da13e1b55b4926",
+      "source_bbox": [
+        2230,
+        850,
+        2400,
+        2620
+      ],
+      "shape_description": "術按原印字形保存，不依文意改作他字；原斜點以、近似，歸屬仍未裁定",
+      "parallel_not_extra_prose": true
     }
   ]
 }

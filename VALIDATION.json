@@ -18,14 +18,14 @@
   },
   "counts": {
     "images": 104,
-    "units": 3235,
-    "unicode_code_points": 60371,
-    "uncertainties": 544
+    "units": 3240,
+    "unicode_code_points": 59922,
+    "uncertainties": 494
   },
   "schemas": {
     "book": {
       "file": "SCHEMA.json",
-      "sha256": "e8a3c690a85ca9b6a683984a962fe583b8752b531927ae4138b4124e557832f1",
+      "sha256": "330743f0b16797d81a5ffcb2969b0e54810cc12c12c00f2c40bff29fab78be2f",
       "dialect": "https://json-schema.org/draft/2020-12/schema"
     },
     "tei": {
@@ -40,12 +40,15 @@
     }
   },
   "input_sha256": {
-    "book": "a5d1341a3418c467c587bc55a09b72af3e671dcc6febe5bbd09bc07dec01c753",
+    "book": "526f4177a3eb1a254f483bade11f5cba0bb5415ff0fb04ae71c426b522b07816",
     "sources": "a67d42de707c4f01e885fb25e1406da2c7e74635dd794fb0559e74e6df8b9a80"
   },
   "quality": {
-    "status": "AI-initial-transcription-unreviewed",
-    "independent_reading_applied": false,
+    "status": "AI-independent-reading-and-nonblind-source-adjudication",
+    "independent_reading_applied": true,
+    "independent_reading_faces": 197,
+    "source_adjudicated_faces": 197,
+    "pending_source_adjudication_faces": 0,
     "human_double_collation": "not-performed",
     "expert_review": "not-performed",
     "peer_review": "not-performed",

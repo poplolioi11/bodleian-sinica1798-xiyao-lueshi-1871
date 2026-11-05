@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Sinica 1798 fixed initial transcription schema v1",
+  "title": "Sinica1798 source-adjudicated revision schema v2",
   "type": "object",
   "required": [
     "dataset_id",

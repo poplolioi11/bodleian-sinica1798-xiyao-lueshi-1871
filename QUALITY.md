@@ -1,8 +1,7 @@
 # 覆核程度
 
-本版是AI影像初錄，不是獨立二校或人類全文雙校。未經專家審定、同儕審查，亦未量測讀字準確率。疑讀、未知精確碼位、頁邊歸屬與原點來源保留；缺少疑字紀錄不代表字字確定。格式驗證、AI一致、hash與DOI均不證明讀字正確。
+本版完成獨立來源稿與逐面AI非盲原圖裁定；疑讀及未定碼位保留，未經人類全文雙校或專家審定，詳見Methods。
 
-適合來源定位、初步檢索與後續校訂。精確引文、字頻與術語統計應先對原圖覆核；特別是gaiji、微字、表格配對與頁邊文字。
+A separately sealed source-only AI reading was compared with fixed v0.1.0 without Unicode normalization. Source-reference tokens were treated as alignment atoms; differing reference IDs were not reading errors. AI nonblind adjudicators inspected source images for every declared difference and agreed high-risk regions. Only explicit local source-supported proposals were applied; unresolved glyphs, micro marks, point attribution and clipped folios remain. Original unit IDs and relative order are retained. Added small-attachment units are parallel annotations; a missing main column is inserted only at its explicit source-backed location. Native actual model, effort, counters and full native outputs are unknown or unavailable, not zero. No full human double collation, expert review, peer review or accuracy measurement was performed. Engineering checks and DOI do not certify readings. Source images/crops, dedicated code, prompts and complete private working records are excluded; a complete image-to-text reproduction method is not provided.
 
-
-本包保留946筆初錄疑讀觀察於source-regions.json；uncertainties.json另有544筆正文標記字串的位置記錄，兩者互有對應、不是可相加的錯字或缺字數。早期未處理／未編碼觀察保存在明示historical_observation的歷史欄位；頂層record_status與current_status指向當前實存gaiji、來源部件及原有量測位置。已建立來源表示不等於讀字、原字數或精確碼位已解決。
+ Some initial-reading contexts were reused. The separately sealed source-only pass is recorded as not exposed to the initial transcription before sealing; hidden model context is unknown. Adjudicators then saw both drafts and are explicitly nonblind.
