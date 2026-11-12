@@ -1485,7 +1485,7 @@ Sep’ember, 1871.
 論鹽類吐藥
 
 〔unit:f022-R-u003〕
-○銻硝葡吐藥
+○𨦗⟦g-f022-R-review20261112-001⟧葡吐藥
 
 〔unit:f022-R-u004〕
 另硏極細
@@ -1497,7 +1497,7 @@ Sep’ember, 1871.
 用磺養粉三兩七錢一分八⟦g-dose01⟧
 
 〔unit:f022-R-u007〕
-銻葡酸散四兩四錢六分二⟦g-dose01⟧　汽水三十兩、先將
+𨦗葡酸散四兩四錢六分二⟦g-dose01⟧　汽水三十兩、先將
 
 〔unit:f022-R-u008〕
 或雨水
@@ -1554,7 +1554,7 @@ Sep’ember, 1871.
 西藥略釋
 
 〔unit:f022-L-u012〕
-銻硝葡吐藥
+𨦗⟦g-f022-L-review20261112-001⟧葡吐藥
 
 〔unit:f022-L-u013〕
 十六
@@ -1590,7 +1590,7 @@ Sep’ember, 1871.
 嗽擦胸堂亦妙、救誤服鴉片毒服五釐至一分取吐　此藥
 
 〔unit:f023-L-u001〕
-原質木°銻硝炭輕養輕養其°炭輕養卽葡強酸也
+原質木°𨦗⟦g-f023-L-review20261112-001⟧炭輕養輕養其°炭輕養卽葡強酸也
 
 〔unit:f023-L-u002〕
 鋅磺養珠
@@ -1770,7 +1770,7 @@ Sep’ember, 1871.
 西藥略釋
 
 〔unit:f025-L-u012〕
-銻葡酸散
+𨦗葡酸散
 
 〔unit:f025-L-u013〕
 十九
@@ -1782,10 +1782,10 @@ Sep’ember, 1871.
 腫者、應服此利小便之藥、熱症服利水劑甚妙、蓋硝強蘇
 
 〔unit:f026-R-u003〕
-打、銻葡酸皆凉品也、
+打、𨦗葡酸皆凉品也、
 
 〔unit:f026-R-u004〕
-銻養炭輕養加輕養
+𨦗養炭輕養加輕養
 
 〔unit:f026-R-u005〕
 繁葡酸散也西名忌鹽之他他
@@ -1812,10 +1812,10 @@ Sep’ember, 1871.
 冰花糖三兩　新檸檬皮四錢　浸泡分二三日服
 
 〔unit:f026-L-u003〕
-○銻養炭輕養
+○𨦗養炭輕養
 
 〔unit:f026-L-u004〕
-醋強銻也
+醋強𨦗也
 
 〔unit:f026-L-u005〕
 製法
@@ -1866,7 +1866,7 @@ Sep’ember, 1871.
 ⟦g-f027-R-01⟧得由小便酸者宜服
 
 〔unit:f027-R-u004〕
-○銻淡養
+○𨦗淡養
 
 〔unit:f027-R-u005〕
 火硝也、多由地採掘、產印度秘魯埃及等處水化濾煎
@@ -1959,7 +1959,7 @@ Sep’ember, 1871.
 氣喘、以此藥水化、蘸紙、晒乾然而吸氣、一方火硝二錢、
 
 〔unit:f028-R-u007〕
-銻葡吐藥二釐　樟腦鴉片酒一兩二錢　水十兩　和勻每
+𨦗葡吐藥二釐　樟腦鴉片酒一兩二錢　水十兩　和勻每
 
 〔unit:f028-R-u008〕
 點鐘一服、每服二小杯、此方喉証初起肺內皮有熱服之良、
@@ -1974,7 +1974,7 @@ Sep’ember, 1871.
 火硝十七釐　白礬八釐　水化作一服每日三服、一方治
 
 〔unit:f028-L-u002〕
-熱症　火硝十二⟦g-dose01⟧　銻葡吐藥二毫　茄路米半⟦g-dose01⟧
+熱症　火硝十二⟦g-dose01⟧　𨦗葡吐藥二毫　茄路米半⟦g-dose01⟧
 
 〔unit:f028-L-u003〕
 卽五分之二厘
@@ -1983,7 +1983,7 @@ Sep’ember, 1871.
 作一服每隔二三點鐘各一服、以火硝醃肉色鮮而可經久、
 
 〔unit:f028-L-u005〕
-銻養炭養
+𨦗養炭養
 
 〔unit:f028-L-u006〕
 卽鹼沙
@@ -1992,7 +1992,7 @@ Sep’ember, 1871.
 此物本
 
 〔unit:f028-L-u008〕
-銻養一
+𨦗養一
 
 〔unit:f028-L-u009〕
 炭養一
@@ -2013,22 +2013,22 @@ Sep’ember, 1871.
 火頻頻攪之則凝珠而幼、然此不甚淨也、欲製極淨者用雙炭
 
 〔unit:f028-L-u015〕
-強銻養入鍋煵乾加火煅半點鐘久煅至紅色為度取出候冷
+強𨦗養入鍋煵乾加火煅半點鐘久煅至紅色為度取出候冷
 
 〔unit:f028-L-u016〕
-浸濾熬煎、如製礆沙法、卽成單炭強銻養蓋煅時煅去本身之
+浸濾熬煎、如製礆沙法、卽成單炭強𨦗養蓋煅時煅去本身之
 
 〔unit:f028-L-u017〕
-水及炭養各一而成此物、雙炭強銻養原身不函雜物故以製
+水及炭養各一而成此物、雙炭強𨦗養原身不函雜物故以製
 
 〔unit:f028-L-u018〕
-單炭強銻養卽獲純淨、此散色白、味如哈利、用水一卽能化
+單炭強𨦗養卽獲純淨、此散色白、味如哈利、用水一卽能化
 
 〔unit:f028-L-u019〕
 西藥略釋
 
 〔unit:f028-L-u020〕
-火硝　礆沙　雙炭強銻
+火硝　礆沙　雙炭強𨦗
 
 〔unit:f028-L-u021〕
 二十二
@@ -2055,19 +2055,19 @@ Sep’ember, 1871.
 或檸檬汁四錢
 
 〔unit:f029-R-u008〕
-○銻養炭養°
+○𨦗養炭養°
 
 〔unit:f029-R-u009〕
-雙炭強銻也
+雙炭強𨦗也
 
 〔unit:f029-R-u010〕
 製法
 
 〔unit:f029-R-u011〕
-用單炭強銻養三十
+用單炭強𨦗養三十
 
 〔unit:f029-R-u012〕
-八兩四　清水七觔半化之、復由雲石粉取炭養、加入銻炭養
+八兩四　清水七觔半化之、復由雲石粉取炭養、加入𨦗炭養
 
 〔unit:f029-R-u013〕
 水內、至不能食為度、乃濾淨煎使去水、煎時、該熱不得逾寒暑
@@ -2079,7 +2079,7 @@ Sep’ember, 1871.
 去水濕、此珠無色而過光、味略如哈利、露置不潮、水四能化一、
 
 〔unit:f029-L-u002〕
-火酒不能熔、功用略如單炭強銻養、
+火酒不能熔、功用略如單炭強𨦗養、
 
 〔unit:f029-L-u003〕
 土吐盧
@@ -2088,7 +2088,7 @@ Sep’ember, 1871.
 形狀詳下玄科痰編
 
 〔unit:f029-L-u005〕
-此藥利小便每服一釐、一方土吐盧散一錢　銻葡酸散九
+此藥利小便每服一釐、一方土吐盧散一錢　𨦗葡酸散九
 
 〔unit:f029-L-u006〕
 錢和勻、此散每服三分半至五分、
@@ -4053,7 +4053,7 @@ Sep’ember, 1871.
 如無此藥不用亦可
 
 〔unit:f053-R-u013〕
-銻葡酸散一錢、鐵
+𨦗葡酸散一錢、鐵
 
 〔unit:f053-R-u014〕
 磺養⁴五分、共研和作散、分十服、每日早晚各一服、至作瀉為
@@ -7486,7 +7486,7 @@ Styptics.
 Tonics.
 
 〔unit:f093-R-u042〕
-⟦g-f093-R-folio⟧
+一
 
 〔unit:f093-L-u001〕
 俗　名
@@ -7501,7 +7501,7 @@ Tonics.
 ASTRINGENTS.
 
 〔unit:f093-L-u005〕
-炭⟦g-f093-L-001⟧酸
+炭匿酸
 
 〔unit:f093-L-u006〕
 Tannic Acid.
@@ -7630,7 +7630,7 @@ Gentian.
 西藥畧釋
 
 〔unit:f093-L-u048〕
-⟦g-f093-L-folio⟧
+二
 
 〔unit:f094-R-u001〕
 俗　名
@@ -7654,13 +7654,13 @@ Peruvian Bark.
 Sulphate of Quinine.
 
 〔unit:f094-R-u008〕
-桂⟦g-f094-R-002⟧
+桂拏
 
 〔unit:f094-R-u009〕
 Quina.
 
 〔unit:f094-R-u010〕
-先高⟦g-f094-R-003⟧
+先高拏
 
 〔unit:f094-R-u011〕
 Cinchona.
@@ -7696,7 +7696,7 @@ Angostura.
 Cascarilla.
 
 〔unit:f094-R-u022〕
-給⟦g-f094-R-005⟧士
+給爬士
 
 〔unit:f094-R-u023〕
 Coptis (Gold Thread.)
@@ -7720,7 +7720,7 @@ Orange Peel. (Aurantii Cortex.)
 Cinnamon.
 
 〔unit:f094-R-u030〕
-加⟦g-f094-R-004⟧里
+加拏里
 
 〔unit:f094-R-u031〕
 Canella.
@@ -7756,7 +7756,7 @@ Cubebs.
 Allspice.
 
 〔unit:f094-R-u042〕
-⟦g-f094-R-folio⟧
+二
 
 〔unit:f094-L-u001〕
 俗　名
@@ -7771,7 +7771,7 @@ Allspice.
 Lavander.
 
 〔unit:f094-L-u005〕
-⟦g-f094-L-001⟧士狽厘
+咾士狽厘
 
 〔unit:f094-L-u006〕
 Rosemary.
@@ -7852,7 +7852,7 @@ Prec. Carbonate of Iron.
 鐵　酒
 
 〔unit:f094-L-u032〕
-鐵絲酒
+鐵綠酒
 
 〔unit:f094-L-u033〕
 Tincture of Muriate of Iron.
@@ -7870,7 +7870,7 @@ Sulphate of Iron.
 ⟦g-f094-L-004⟧
 
 〔unit:f094-L-u038〕
-雙絲氣鐵水
+雙綠氣鐵水
 
 〔unit:f094-L-u039〕
 Per-Chloride of Iron.
@@ -7903,7 +7903,7 @@ Nitrate of Silver.
 西藥畧釋
 
 〔unit:f094-L-u049〕
-⟦g-f094-L-folio⟧
+三
 
 〔unit:f095-R-u001〕
 俗　名
@@ -7945,7 +7945,7 @@ Aromatic Sulphuric Acid.
 鹽強水
 
 〔unit:f095-R-u014〕
-輕絲酸
+輕綠酸
 
 〔unit:f095-R-u015〕
 Muriatic Acid.
@@ -7966,7 +7966,7 @@ Nitro-muriatic Acid.
 Cod Liver Oil.
 
 〔unit:f095-R-u021〕
-檸酸鐵桂⟦g-f095-R-004⟧
+檸酸鐵桂拏
 
 〔unit:f095-R-u022〕
 Citrate of Iron and Quinine.
@@ -8026,7 +8026,7 @@ Arnica.
 Phosphorus.
 
 〔unit:f095-R-u041〕
-架波⟦g-f095-R-005⟧酸
+架波匿酸
 
 〔unit:f095-R-u042〕
 Carbolic Acid.
@@ -8038,7 +8038,7 @@ Carbolic Acid.
 Electricity.
 
 〔unit:f095-R-u045〕
-⟦g-f095-R-folio⟧
+三
 
 〔unit:f095-L-u001〕
 俗　名
@@ -8101,13 +8101,13 @@ Coffee.
 Camphor.
 
 〔unit:f095-L-u021〕
-⟦g-f095-L-001⟧囉⟦g-f095-L-002⟧
+𠹭囉㕫
 
 〔unit:f095-L-u022〕
 Chloroform.
 
 〔unit:f095-L-u023〕
-甘松⟦g-f095-L-003⟧珠
+甘松鍟珠
 
 〔unit:f095-L-u024〕
 Valerianate of Zinc.
@@ -8164,7 +8164,7 @@ Patna Opium.
 西藥畧釋
 
 〔unit:f095-L-u042〕
-⟦g-f095-L-folio⟧
+四
 
 〔unit:f096-R-u001〕
 俗　名
@@ -8263,7 +8263,7 @@ Thornapple (Datura Stramonium.)
 Belladonna.
 
 〔unit:f096-R-u033〕
-⟦g-f096-R-001⟧刀邊
+丫刀邊
 
 〔unit:f096-R-u034〕
 癲茄冰
@@ -8278,7 +8278,7 @@ Atropin.
 Chloral Hydrate.
 
 〔unit:f096-R-u038〕
-⟦g-f096-R-folio⟧
+四
 
 〔unit:f096-L-u001〕
 俗　名
@@ -8296,7 +8296,7 @@ EXCITO-MOTOR STIMULANTS.
 馬錢子
 
 〔unit:f096-L-u006〕
-番木⟦g-f096-L-001⟧
+番木鼈
 
 〔unit:f096-L-u007〕
 Nux vomica.
@@ -8323,13 +8323,13 @@ Ergot.
 ARTERIAL SEDATIVES.
 
 〔unit:f096-L-u015〕
-⟦g-f096-L-002⟧葡吐藥
+𨦗銻葡吐藥
 
 〔unit:f096-L-u016〕
 Tartar Emetic.
 
 〔unit:f096-L-u017〕
-⟦g-f096-L-003⟧葡吐酒
+𨦗銻葡吐酒
 
 〔unit:f096-L-u018〕
 Wine of Antimony.
@@ -8407,7 +8407,7 @@ Hydrocyanic Acid.
 西藥畧釋
 
 〔unit:f096-L-u043〕
-⟦g-f096-L-folio⟧
+五
 
 〔unit:f097-R-u001〕
 俗　名
@@ -8443,7 +8443,7 @@ Calomel.
 Blue Pill.
 
 〔unit:f097-R-u012〕
-汞⟦g-f097-R-001⟧散
+汞鉐散
 
 〔unit:f097-R-u013〕
 Hydrargyrum Cum Creta.
@@ -8491,7 +8491,7 @@ Yellow Sulphide of Mercury.
 Iodine.
 
 〔unit:f097-R-u028〕
-鉀　碘
+𨦗　碘
 
 〔unit:f097-R-u029〕
 Iodide of Potassium.
@@ -8506,7 +8506,7 @@ Iodide of Potassium.
 Arsenious Acid.
 
 〔unit:f097-R-u033〕
-鉀　溴
+𨦗　溴
 
 〔unit:f097-R-u034〕
 Bromide of Potassium.
@@ -8518,7 +8518,7 @@ Bromide of Potassium.
 Donovan’s Solution.
 
 〔unit:f097-R-u037〕
-鉀⟦g-f097-R-004⟧水
+𨦗⟦g-f097-R-004⟧水
 
 〔unit:f097-R-u038〕
 Fowler’s Solution.
@@ -8530,7 +8530,7 @@ Fowler’s Solution.
 EMETICS.
 
 〔unit:f097-R-u041〕
-⟦g-f097-R-005⟧
+𠮙嗶格
 
 〔unit:f097-R-u042〕
 Ipecac.
@@ -8542,7 +8542,7 @@ Ipecac.
 Lobelia.
 
 〔unit:f097-R-u045〕
-⟦g-f097-R-folio⟧
+五
 
 〔unit:f097-L-u001〕
 俗　名
@@ -8557,13 +8557,13 @@ Lobelia.
 Blood Root (Sarguinaria.)
 
 〔unit:f097-L-u005〕
-鉀⟦g-f097-L-001⟧葡吐藥
+𨦗銻葡吐藥
 
 〔unit:f097-L-u006〕
 Tartar Emetic.
 
 〔unit:f097-L-u007〕
-鋅磺養⟦g-f097-L-002⟧
+鋅磺養四
 
 〔unit:f097-L-u008〕
 Sulphate of Zinc (White vitriol.)
@@ -8572,7 +8572,7 @@ Sulphate of Zinc (White vitriol.)
 膽　礬
 
 〔unit:f097-L-u010〕
-銅磺養⟦g-f097-L-003⟧
+銅磺養四
 
 〔unit:f097-L-u011〕
 Sulphate of Copper (Blue vitriol.)
@@ -8602,7 +8602,7 @@ Rhubarb.
 Aloes.
 
 〔unit:f097-L-u020〕
-辛　⟦g-f097-L-004⟧
+辛　拏
 
 〔unit:f097-L-u021〕
 Senna.
@@ -8656,7 +8656,7 @@ Cathartic Pills.
 Croton oil.
 
 〔unit:f097-L-u038〕
-衣⟦g-f097-L-007⟧哋
+衣拏哋
 
 〔unit:f097-L-u039〕
 Elaterium.
@@ -8671,7 +8671,7 @@ Sulphur.
 西藥畧釋
 
 〔unit:f097-L-u043〕
-⟦g-f097-L-folio⟧
+六
 
 〔unit:f098-R-u001〕
 俗　名
@@ -8695,7 +8695,7 @@ Calomel.
 Magnesia.
 
 〔unit:f098-R-u008〕
-鎂炭養⟦g-f098-R-001⟧
+鎂炭養三
 
 〔unit:f098-R-u009〕
 Carbonate of Magnesia.
@@ -8710,7 +8710,7 @@ Citrate of Magnesia.
 洋朴硝
 
 〔unit:f098-R-u013〕
-鎂磺養⟦g-f098-R-003⟧
+鎂磺養四
 
 〔unit:f098-R-u014〕
 Sulphate of Magnesia (Epsom Salts.)
@@ -8719,40 +8719,40 @@ Sulphate of Magnesia (Epsom Salts.)
 土朴硝
 
 〔unit:f098-R-u016〕
-鈉磺養⟦g-f098-R-004⟧
+鈉磺養四
 
 〔unit:f098-R-u017〕
 Sulphate of Soda (Glauber Salts.)
 
 〔unit:f098-R-u018〕
-鉀磺養⟦g-f098-R-005⟧
+𨦗磺養四
 
 〔unit:f098-R-u019〕
 Sulphate of Potassa.
 
 〔unit:f098-R-u020〕
-鉀養葡鹽
+𨦗養葡鹽
 
 〔unit:f098-R-u021〕
 Tartrate of Potassa.
 
 〔unit:f098-R-u022〕
-鉀葡酸散
+𨦗葡酸散
 
 〔unit:f098-R-u023〕
-鉀養雙葡鹽
+𨦗養雙葡鹽
 
 〔unit:f098-R-u024〕
 Bi-tartrate of Potassa (Cream of Tartar.)
 
 〔unit:f098-R-u025〕
-鉀鈉葡鹽
+𨦗鈉葡鹽
 
 〔unit:f098-R-u026〕
 Tartrate of Potassa & Soda (Rochelle salts.)
 
 〔unit:f098-R-u027〕
-鈉燐養⟦g-f098-R-006⟧
+鈉燐養五
 
 〔unit:f098-R-u028〕
 Phosphate of Soda.
@@ -8776,13 +8776,13 @@ Extract of Rhubarb.
 DIURETICS.
 
 〔unit:f098-R-u035〕
-鉀葡酸散
+𨦗葡酸散
 
 〔unit:f098-R-u036〕
 Cream of Tartar.
 
 〔unit:f098-R-u037〕
-醋強鉀
+醋強𨦗
 
 〔unit:f098-R-u038〕
 Acetate of Potassa.
@@ -8791,7 +8791,7 @@ Acetate of Potassa.
 火　硝
 
 〔unit:f098-R-u040〕
-鉀淡養⟦g-f098-R-007⟧
+𨦗淡養五
 
 〔unit:f098-R-u041〕
 Nitrate of Potassa.
@@ -8800,19 +8800,19 @@ Nitrate of Potassa.
 淨鹼沙
 
 〔unit:f098-R-u043〕
-鉀炭養⟦g-f098-R-008⟧
+𨦗炭養三
 
 〔unit:f098-R-u044〕
 Carbonate of Potassa.
 
 〔unit:f098-R-u045〕
-鉀雙炭養⟦g-f098-R-009⟧
+𨦗雙炭養三
 
 〔unit:f098-R-u046〕
 Bi-carbonate of Potassa.
 
 〔unit:f098-R-u047〕
-⟦g-f098-R-folio⟧
+六
 
 〔unit:f098-L-u001〕
 俗　名
@@ -8827,7 +8827,7 @@ Bi-carbonate of Potassa.
 Squill.
 
 〔unit:f098-L-u005〕
-⟦g-f098-L-001⟧
+𠹭枝噤
 
 〔unit:f098-L-u006〕
 Colchicum.
@@ -8857,7 +8857,7 @@ Trpentine.
 Tar.
 
 〔unit:f098-L-u015〕
-⟦g-f098-L-002⟧拜把
+𠹭拜把
 
 〔unit:f098-L-u016〕
 Copaiba.
@@ -8893,13 +8893,13 @@ Digitalis.
 EXPECTORANTS.
 
 〔unit:f098-L-u027〕
-⟦g-f098-L-003⟧
+𠮙嗶格
 
 〔unit:f098-L-u028〕
 Ipecac.
 
 〔unit:f098-L-u029〕
-鉀⟦g-f098-L-004⟧葡吐藥
+𨦗銻葡吐藥
 
 〔unit:f098-L-u030〕
 Tartar Emetic.
@@ -8938,7 +8938,7 @@ Assafœtida.
 西藥畧釋
 
 〔unit:f098-L-u042〕
-⟦g-f098-L-folio⟧
+七
 
 〔unit:f099-R-u001〕
 俗　名
@@ -8983,19 +8983,19 @@ Balsam Peru.
 DIAPHORETICS.
 
 〔unit:f099-R-u015〕
-鉀⟦g-f099-R-004⟧酸珠
+𨦗⟦g-f099-R-004⟧酸珠
 
 〔unit:f099-R-u016〕
 Citrate of Potassa.
 
 〔unit:f099-R-u017〕
-鉀淡養⟦g-f099-R-005⟧
+𨦗淡養五
 
 〔unit:f099-R-u018〕
 Nitrate of Potassa.
 
 〔unit:f099-R-u019〕
-鉀⟦g-f099-R-006⟧葡吐藥
+𨦗銻葡吐藥
 
 〔unit:f099-R-u020〕
 Tartar Emetic.
@@ -9007,7 +9007,7 @@ Tartar Emetic.
 Spiritus Mindereri.
 
 〔unit:f099-R-u023〕
-⟦g-f099-R-007⟧
+𠮙嗶格
 
 〔unit:f099-R-u024〕
 Ipecac.
@@ -9064,7 +9064,7 @@ Aloes.
 Black Hellebore.
 
 〔unit:f099-R-u042〕
-⟦g-f099-R-folio⟧
+七
 
 〔unit:f099-L-u001〕
 俗　名
@@ -9097,7 +9097,7 @@ Cantharides.
 Per-oxide of Iron.
 
 〔unit:f099-L-u011〕
-⟦g-f099-L-001⟧炎劑
+吊炎劑
 
 〔unit:f099-L-u012〕
 BLISTERS OR EPISPASTICS.
@@ -9190,7 +9190,7 @@ Lunar Caustic.
 西藥畧釋
 
 〔unit:f099-L-u042〕
-⟦g-f099-L-folio⟧
+八
 
 〔unit:f100-R-u001〕
 俗　名
@@ -9199,7 +9199,7 @@ Lunar Caustic.
 書　名
 
 〔unit:f100-R-u003〕
-鉀　丹
+𨦗　丹
 
 〔unit:f100-R-u004〕
 Caustic Potassa.
@@ -9220,7 +9220,7 @@ Dried Sulphate of Zinc.
 膽　礬
 
 〔unit:f100-R-u010〕
-銅磺養⟦g-f100-R-001⟧
+銅磺養四
 
 〔unit:f100-R-u011〕
 Sulphate of Copper.
@@ -9229,7 +9229,7 @@ Sulphate of Copper.
 信　石
 
 〔unit:f100-R-u013〕
-⟦g-f100-R-002⟧養⟦g-f100-R-003⟧
+⟦g-f100-R-002⟧養三
 
 〔unit:f100-R-u014〕
 Arsenic.
@@ -9241,7 +9241,7 @@ Arsenic.
 Corrosive Sublimate.
 
 〔unit:f100-R-u017〕
-汞淡養⟦g-f100-R-005⟧
+汞淡養三
 
 〔unit:f100-R-u018〕
 Nitrate of Mercury.
@@ -9319,7 +9319,7 @@ Tapioca.
 Sago.
 
 〔unit:f100-R-u043〕
-⟦g-f100-R-folio⟧
+八
 
 〔unit:f100-L-u001〕
 俗　名
@@ -9340,25 +9340,25 @@ ANTACIDS.
 Magnesia.
 
 〔unit:f100-L-u007〕
-鈉炭養⟦g-f100-L-001⟧
+鈉炭養三
 
 〔unit:f100-L-u008〕
 Carbonate of Soda.
 
 〔unit:f100-L-u009〕
-鈉炭養⟦g-f100-L-002⟧
+鈉炭養三
 
 〔unit:f100-L-u010〕
 Bi-Carbonate of Soda.
 
 〔unit:f100-L-u011〕
-鉀炭養⟦g-f100-L-003⟧
+𨦗炭養三
 
 〔unit:f100-L-u012〕
 Carbonate of Potassa.
 
 〔unit:f100-L-u013〕
-鉀養水
+𨦗養水
 
 〔unit:f100-L-u014〕
 Liquor Potassa.
@@ -9373,7 +9373,7 @@ Liquor Potassa.
 Lime.
 
 〔unit:f100-L-u018〕
-鈣炭養⟦g-f100-L-004⟧
+鈣炭養三
 
 〔unit:f100-L-u019〕
 Carbonate of Lime.
@@ -9424,7 +9424,7 @@ Pride of China (Melia.)
 Male Fern (Aspidium.)
 
 〔unit:f100-L-u035〕
-妙高⟦g-f100-L-006⟧
+妙高拏
 
 〔unit:f100-L-u036〕
 Cowhage (Mucuna.)
@@ -9451,7 +9451,7 @@ Santonin.
 西藥畧釋
 
 〔unit:f100-L-u044〕
-⟦g-f100-L-folio⟧
+九
 
 〔unit:f101-R-u001〕
 俗　名
@@ -9830,4 +9830,3 @@ Kreosot.
 
 〔unit:f102-R-u042〕
 ⟦g-f102-R-folio⟧
-

@@ -4,3 +4,6 @@
 
 
 本包保留946筆初錄疑讀觀察於source-regions.json；uncertainties.json另有544筆正文標記字串的位置記錄，兩者互有對應、不是可相加的錯字或缺字數。早期未處理／未編碼觀察保存在明示historical_observation的歷史欄位；頂層record_status與current_status指向當前實存gaiji、來源部件及原有量測位置。已建立來源表示不等於讀字、原字數或精確碼位已解決。
+
+
+0.2.1新增：TARGETED-CORRECTIONS.json為固定v0.2.0字串上的局部變更；GAIJI-REVIEW.json記96處表中參照的採改／未解。resolved gaiji保留initial_record及stable ID歷史；3個新石弟字未採確切碼位。unit-layout.json的historical_small_attachments及TEI hi rend="small lower-right"保留18處小字附碼。f098 T/r間的零長文字錨點只是定位，不表示缺字數0或已確定1字。

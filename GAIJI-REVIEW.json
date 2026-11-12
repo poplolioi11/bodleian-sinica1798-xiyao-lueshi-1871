@@ -1,0 +1,2733 @@
+{
+  "version": "0.2.1",
+  "scope": "f093-f100 inclusive:8 images/16 physicalfaces/96 token occurrences",
+  "counts": {
+    "total": 96,
+    "resolved": 62,
+    "retained_unresolved": 34
+  },
+  "items": [
+    {
+      "occurrence_id": "f093-R-u013--g-f093-R-001",
+      "unit_id": "f093-R-u013",
+      "gaiji_id": "g-f093-R-001",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f093-R-001⟧",
+      "after": "⟦g-f093-R-001⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "睡藥前一字，上件有短點與橫折、下為皿；于、宀及其他近形的細部仍未定，不以詞義補字。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f623eef6-6a7f-4489-b169-a00b3e6923e9/full/3000,/0/default.jpg",
+      "source_sha256": "5dac1f15d97d84cad601cf86abf050b2b60451cad58d203fffbeb26a02dd86e2",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "29968e4c0e0847e2dfa06c3dcc8e0a7f7964c99751879e45ecd43a6be522b350",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f093-R-u042--g-f093-R-folio",
+      "unit_id": "f093-R-u042",
+      "gaiji_id": "g-f093-R-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f093-R-folio⟧",
+      "after": "一",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊可見一條長橫，無第二橫或折筆。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f623eef6-6a7f-4489-b169-a00b3e6923e9/full/3000,/0/default.jpg",
+      "source_sha256": "5dac1f15d97d84cad601cf86abf050b2b60451cad58d203fffbeb26a02dd86e2",
+      "bbox": [
+        2775,
+        1850,
+        2860,
+        2230
+      ],
+      "crop_sha256": "f5799a8e40417c4f4519c5ef2b46df9aa162ff82d4aada0f8a9faa7731ff0b6b",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f093-L-u005--g-f093-L-001",
+      "unit_id": "f093-L-u005",
+      "gaiji_id": "g-f093-L-001",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f093-L-001⟧",
+      "after": "匿",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "匚外框內見若的艹與右形；支持匿。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f623eef6-6a7f-4489-b169-a00b3e6923e9/full/3000,/0/default.jpg",
+      "source_sha256": "5dac1f15d97d84cad601cf86abf050b2b60451cad58d203fffbeb26a02dd86e2",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "ee2be531e4bcb8594b1f8b5af226b24dd5edb2244d5ac6e0854b136e9dfc172f",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f093-L-u021--g-f093-L-003",
+      "unit_id": "f093-L-u021",
+      "gaiji_id": "g-f093-L-003",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f093-L-003⟧",
+      "after": "⟦g-f093-L-003⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "可辨鉛與小字養，但養旁附位短碼與字級關係尚未全解；整組保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f623eef6-6a7f-4489-b169-a00b3e6923e9/full/3000,/0/default.jpg",
+      "source_sha256": "5dac1f15d97d84cad601cf86abf050b2b60451cad58d203fffbeb26a02dd86e2",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "ee2be531e4bcb8594b1f8b5af226b24dd5edb2244d5ac6e0854b136e9dfc172f",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f093-L-u027--g-f093-L-002",
+      "unit_id": "f093-L-u027",
+      "gaiji_id": "g-f093-L-002",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f093-L-002⟧",
+      "after": "⟦g-f093-L-002⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "可見兩個金旁字、磺形及養和微碼；前兩字與附位碼未全解，不能僅轉已辨部分後稱整組已解。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f623eef6-6a7f-4489-b169-a00b3e6923e9/full/3000,/0/default.jpg",
+      "source_sha256": "5dac1f15d97d84cad601cf86abf050b2b60451cad58d203fffbeb26a02dd86e2",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "ee2be531e4bcb8594b1f8b5af226b24dd5edb2244d5ac6e0854b136e9dfc172f",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f093-L-u035--g-f093-L-005",
+      "unit_id": "f093-L-u035",
+      "gaiji_id": "g-f093-L-005",
+      "range": [
+        2,
+        16
+      ],
+      "before": "⟦g-f093-L-005⟧",
+      "after": "⟦g-f093-L-005⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "口旁右件有兩條直筆及相連橫折，候選吡／呲；近裁片仍不足選定，保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f623eef6-6a7f-4489-b169-a00b3e6923e9/full/3000,/0/default.jpg",
+      "source_sha256": "5dac1f15d97d84cad601cf86abf050b2b60451cad58d203fffbeb26a02dd86e2",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "ee2be531e4bcb8594b1f8b5af226b24dd5edb2244d5ac6e0854b136e9dfc172f",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f093-L-u043--g-f093-L-004",
+      "unit_id": "f093-L-u043",
+      "gaiji_id": "g-f093-L-004",
+      "range": [
+        2,
+        16
+      ],
+      "before": "⟦g-f093-L-004⟧",
+      "after": "⟦g-f093-L-004⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "竹頭下有多重方框與十形；簟與簞的框內分筆未完全分清，保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f623eef6-6a7f-4489-b169-a00b3e6923e9/full/3000,/0/default.jpg",
+      "source_sha256": "5dac1f15d97d84cad601cf86abf050b2b60451cad58d203fffbeb26a02dd86e2",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "ee2be531e4bcb8594b1f8b5af226b24dd5edb2244d5ac6e0854b136e9dfc172f",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f093-L-u048--g-f093-L-folio",
+      "unit_id": "f093-L-u048",
+      "gaiji_id": "g-f093-L-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f093-L-folio⟧",
+      "after": "二",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊可見上下兩條橫筆；左緣截損，不按頁序推算。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f623eef6-6a7f-4489-b169-a00b3e6923e9/full/3000,/0/default.jpg",
+      "source_sha256": "5dac1f15d97d84cad601cf86abf050b2b60451cad58d203fffbeb26a02dd86e2",
+      "bbox": [
+        165,
+        1950,
+        255,
+        2250
+      ],
+      "crop_sha256": "f926e2b08d24116bef0b00c261b0f3a83a36c581a4d91d5c42efa1b07c628c36",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-R-u006--g-f094-R-001",
+      "unit_id": "f094-R-u006",
+      "gaiji_id": "g-f094-R-001",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f094-R-001⟧",
+      "after": "⟦g-f094-R-001⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "可見桂、拏、磺及養，養右下另有微碼；整組字級與附位碼未完全解，保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "4b611dbc7f9618bd3adc20030bd8b1803db7f51e3f39dc6405eee855d3f25d14",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-R-u008--g-f094-R-002",
+      "unit_id": "f094-R-u008",
+      "gaiji_id": "g-f094-R-002",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f094-R-002⟧",
+      "after": "拏",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "近裁片上件為奴（女＋又），下件為手；不是敬＋手的擎。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "4b611dbc7f9618bd3adc20030bd8b1803db7f51e3f39dc6405eee855d3f25d14",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-R-u010--g-f094-R-003",
+      "unit_id": "f094-R-u010",
+      "gaiji_id": "g-f094-R-003",
+      "range": [
+        2,
+        16
+      ],
+      "before": "⟦g-f094-R-003⟧",
+      "after": "拏",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "上件奴的女、又分筆和下件手可見；本處單獨回圖。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "4b611dbc7f9618bd3adc20030bd8b1803db7f51e3f39dc6405eee855d3f25d14",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-R-u022--g-f094-R-005",
+      "unit_id": "f094-R-u022",
+      "gaiji_id": "g-f094-R-005",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f094-R-005⟧",
+      "after": "爬",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "左為爪的垂撇，右件有巴的框折與下彎鉤，支持爬。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "4b611dbc7f9618bd3adc20030bd8b1803db7f51e3f39dc6405eee855d3f25d14",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-R-u030--g-f094-R-004",
+      "unit_id": "f094-R-u030",
+      "gaiji_id": "g-f094-R-004",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f094-R-004⟧",
+      "after": "拏",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "加、里之間可見奴上手下；不依音譯詞補字。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "4b611dbc7f9618bd3adc20030bd8b1803db7f51e3f39dc6405eee855d3f25d14",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-R-u042--g-f094-R-folio",
+      "unit_id": "f094-R-u042",
+      "gaiji_id": "g-f094-R-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f094-R-folio⟧",
+      "after": "二",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊兩條分立長橫均可見。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        2775,
+        1850,
+        2860,
+        2230
+      ],
+      "crop_sha256": "6ad8d3fefd39bfaca94c74b1abba642228d8f8ddd3298a509d3258e41b53bf51",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-L-u005--g-f094-L-001",
+      "unit_id": "f094-L-u005",
+      "gaiji_id": "g-f094-L-001",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f094-L-001⟧",
+      "after": "咾",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "近裁片口旁右件上為土與撇、下為匕，支持口老咾。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "b9db474bf8d8341bd6627b968e7f93c749ff831a23ceb8f6b82d08c2fbea0104",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-L-u029--g-f094-L-002",
+      "unit_id": "f094-L-u029",
+      "gaiji_id": "g-f094-L-002",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f094-L-002⟧",
+      "after": "⟦g-f094-L-002⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "鐵與養可辨，養旁附位細碼尚未精確分清；整組保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "b9db474bf8d8341bd6627b968e7f93c749ff831a23ceb8f6b82d08c2fbea0104",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-L-u035--g-f094-L-003",
+      "unit_id": "f094-L-u035",
+      "gaiji_id": "g-f094-L-003",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f094-L-003⟧",
+      "after": "⟦g-f094-L-003⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "鐵、磺與養可辨，末附位數碼未完全分清；整組保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "b9db474bf8d8341bd6627b968e7f93c749ff831a23ceb8f6b82d08c2fbea0104",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-L-u037--g-f094-L-004",
+      "unit_id": "f094-L-u037",
+      "gaiji_id": "g-f094-L-004",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f094-L-004⟧",
+      "after": "⟦g-f094-L-004⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "原刻可見鐵、綠、水及兩處字旁微碼；微碼各自對應及精確筆畫待定，整組保留，沒有將絲照錄為已定。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "b9db474bf8d8341bd6627b968e7f93c749ff831a23ceb8f6b82d08c2fbea0104",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-L-u040--g-f094-L-005",
+      "unit_id": "f094-L-u040",
+      "gaiji_id": "g-f094-L-005",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f094-L-005⟧",
+      "after": "⟦g-f094-L-005⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "首字右件星可見，後為磺、養與微碼；整組附位碼未全解。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "b9db474bf8d8341bd6627b968e7f93c749ff831a23ceb8f6b82d08c2fbea0104",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-L-u043--g-f094-L-006",
+      "unit_id": "f094-L-u043",
+      "gaiji_id": "g-f094-L-006",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f094-L-006⟧",
+      "after": "⟦g-f094-L-006⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "銅、磺、養可辨，養右下另有極小附筆，整組保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "b9db474bf8d8341bd6627b968e7f93c749ff831a23ceb8f6b82d08c2fbea0104",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-L-u046--g-f094-L-007",
+      "unit_id": "f094-L-u046",
+      "gaiji_id": "g-f094-L-007",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f094-L-007⟧",
+      "after": "⟦g-f094-L-007⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "銀、淡、養可辨，養右下附位碼尚未全解，整組保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "b9db474bf8d8341bd6627b968e7f93c749ff831a23ceb8f6b82d08c2fbea0104",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f094-L-u049--g-f094-L-folio",
+      "unit_id": "f094-L-u049",
+      "gaiji_id": "g-f094-L-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f094-L-folio⟧",
+      "after": "三",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊三條平行橫筆可見，左邊部分磨損。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/72e21192-7851-42da-b8ee-add2455cdf91/full/3000,/0/default.jpg",
+      "source_sha256": "1755cdc24ae5b24f5eb7951904758efed5107446a8e43503573639c7a954ce0d",
+      "bbox": [
+        165,
+        1950,
+        255,
+        2250
+      ],
+      "crop_sha256": "d4e1b4af25e5e222747c4af3f4384cc0618088f495df3acc07b9b08872baa0d8",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-R-u003--g-f095-R-001",
+      "unit_id": "f095-R-u003",
+      "gaiji_id": "g-f095-R-001",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f095-R-001⟧",
+      "after": "⟦g-f095-R-001⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "首字金旁必形及養可辨，另有弧線括住輕淡養；微碼、括弧及字級關係需保留，未作完整線性解析。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "0b7430da86e0039c7961149910c7746861465b2851eab5ac21e8d2a844ce41d0",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-R-u006--g-f095-R-002",
+      "unit_id": "f095-R-u006",
+      "gaiji_id": "g-f095-R-002",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f095-R-002⟧",
+      "after": "⟦g-f095-R-002⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "輕、磺、養和末端微碼均在原像；微碼仍保留整組。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "0b7430da86e0039c7961149910c7746861465b2851eab5ac21e8d2a844ce41d0",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-R-u009--g-f095-R-003",
+      "unit_id": "f095-R-u009",
+      "gaiji_id": "g-f095-R-003",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f095-R-003⟧",
+      "after": "⟦g-f095-R-003⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "淡與養及右下微碼可見；附位字級未完全解析，整組保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "0b7430da86e0039c7961149910c7746861465b2851eab5ac21e8d2a844ce41d0",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-R-u021--g-f095-R-004",
+      "unit_id": "f095-R-u021",
+      "gaiji_id": "g-f095-R-004",
+      "range": [
+        4,
+        18
+      ],
+      "before": "⟦g-f095-R-004⟧",
+      "after": "拏",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "桂後字上奴下手，與前頁拏同形，本處已逐處看原像。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "0b7430da86e0039c7961149910c7746861465b2851eab5ac21e8d2a844ce41d0",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-R-u033--g-f095-R-007",
+      "unit_id": "f095-R-u033",
+      "gaiji_id": "g-f095-R-007",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f095-R-007⟧",
+      "after": "⟦g-f095-R-007⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "輕淡炭養及養旁微小橫筆可見；整組保留，未改為現代式。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "0b7430da86e0039c7961149910c7746861465b2851eab5ac21e8d2a844ce41d0",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-R-u037--g-f095-R-006",
+      "unit_id": "f095-R-u037",
+      "gaiji_id": "g-f095-R-006",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f095-R-006⟧",
+      "after": "⟦g-f095-R-006⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "上件有雨／虍近形密筆，下有心形點；慮等候選仍不能由原筆完全選定。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "0b7430da86e0039c7961149910c7746861465b2851eab5ac21e8d2a844ce41d0",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-R-u041--g-f095-R-005",
+      "unit_id": "f095-R-u041",
+      "gaiji_id": "g-f095-R-005",
+      "range": [
+        2,
+        16
+      ],
+      "before": "⟦g-f095-R-005⟧",
+      "after": "匿",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "匚內有若的艹與右，支持匿。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "0b7430da86e0039c7961149910c7746861465b2851eab5ac21e8d2a844ce41d0",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-R-u045--g-f095-R-folio",
+      "unit_id": "f095-R-u045",
+      "gaiji_id": "g-f095-R-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f095-R-folio⟧",
+      "after": "三",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊三條平行橫筆可見。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        2775,
+        1850,
+        2860,
+        2230
+      ],
+      "crop_sha256": "06d8763e7a7d77db2da9e0221826fe14bc88528c09d0aa5e2a186879fbd8252d",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-L-u021--g-f095-L-001",
+      "unit_id": "f095-L-u021",
+      "gaiji_id": "g-f095-L-001",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f095-L-001⟧",
+      "after": "𠹭",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "口旁右件為兩個可組成哥，與口曷的喝不同；CHISE IDS 對應 U+20E6D。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "359a5a40cd813591cbf01d30e590b9be8814e7ea887b8830ff63b32aafefb623",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-L-u021--g-f095-L-002",
+      "unit_id": "f095-L-u021",
+      "gaiji_id": "g-f095-L-002",
+      "range": [
+        15,
+        29
+      ],
+      "before": "⟦g-f095-L-002⟧",
+      "after": "㕫",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "口旁右件有方的點、橫、橫折鉤與撇；不是分，CHISE IDS 對應 U+356B。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "359a5a40cd813591cbf01d30e590b9be8814e7ea887b8830ff63b32aafefb623",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-L-u023--g-f095-L-003",
+      "unit_id": "f095-L-u023",
+      "gaiji_id": "g-f095-L-003",
+      "range": [
+        2,
+        16
+      ],
+      "before": "⟦g-f095-L-003⟧",
+      "after": "鍟",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "金旁右件明見日下生，支持金星鍟；不用現代名稱換鋅。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "359a5a40cd813591cbf01d30e590b9be8814e7ea887b8830ff63b32aafefb623",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-L-u033--g-f095-L-004",
+      "unit_id": "f095-L-u033",
+      "gaiji_id": "g-f095-L-004",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f095-L-004⟧",
+      "after": "⟦g-f095-L-004⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "上件有于／宀近形橫折，下皿；未按盂睡等通詞選字。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "359a5a40cd813591cbf01d30e590b9be8814e7ea887b8830ff63b32aafefb623",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f095-L-u042--g-f095-L-folio",
+      "unit_id": "f095-L-u042",
+      "gaiji_id": "g-f095-L-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f095-L-folio⟧",
+      "after": "四",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊框折及內部兩撇樣筆支持四；紙緣部分截損，保留裁片。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/018c34b6-606e-42e8-8bcf-f9103f7b27e7/full/3000,/0/default.jpg",
+      "source_sha256": "bc1c91461fe12600d72c93186455160935fddcfedbc20f99f3b61634992d2c9a",
+      "bbox": [
+        165,
+        1950,
+        255,
+        2250
+      ],
+      "crop_sha256": "a912e09d0e50f99722ae372b1809e8abc364e6d60e649a9777ffee3dfc022deb",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f096-R-u033--g-f096-R-001",
+      "unit_id": "f096-R-u033",
+      "gaiji_id": "g-f096-R-001",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f096-R-001⟧",
+      "after": "丫",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "兩上斜分叉連一條下垂筆；雖末端有印刷小鉤，沒有了的頂橫折，支持丫。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/1e77ffc3-c899-44f2-8e52-8ece1bf53c6a/full/3000,/0/default.jpg",
+      "source_sha256": "40c34b7702e8e0acc22f6b2a02cb348c269ba867c3b37dc2f83340aac42e87bf",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "9d065a17435fadff602f2f4f8089f281c9683ed60a7845e88a91fd1651c0ebd4",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f096-R-u038--g-f096-R-folio",
+      "unit_id": "f096-R-u038",
+      "gaiji_id": "g-f096-R-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f096-R-folio⟧",
+      "after": "四",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊四的外框及內部筆畫可見。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/1e77ffc3-c899-44f2-8e52-8ece1bf53c6a/full/3000,/0/default.jpg",
+      "source_sha256": "40c34b7702e8e0acc22f6b2a02cb348c269ba867c3b37dc2f83340aac42e87bf",
+      "bbox": [
+        2775,
+        1850,
+        2860,
+        2230
+      ],
+      "crop_sha256": "5507510d07e2dbac5575c259873331b41578272c34150804c1ea80822b62cd2d",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f096-L-u006--g-f096-L-001",
+      "unit_id": "f096-L-u006",
+      "gaiji_id": "g-f096-L-001",
+      "range": [
+        2,
+        16
+      ],
+      "before": "⟦g-f096-L-001⟧",
+      "after": "鼈",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "上件敝的左右分筆、下件黽的框格及彎鉤可見；不是魚底鱉。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/1e77ffc3-c899-44f2-8e52-8ece1bf53c6a/full/3000,/0/default.jpg",
+      "source_sha256": "40c34b7702e8e0acc22f6b2a02cb348c269ba867c3b37dc2f83340aac42e87bf",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "45385382ea97938da10f1e3b7c50e4b55e784726d463f4cf84b9bc1d72426261",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f096-L-u015--g-f096-L-002",
+      "unit_id": "f096-L-u015",
+      "gaiji_id": "g-f096-L-002",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f096-L-002⟧",
+      "after": "𨦗銻",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "此 token 實包兩字：金灰，及金弟；本處另有核心複詞近裁片。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/1e77ffc3-c899-44f2-8e52-8ece1bf53c6a/full/3000,/0/default.jpg",
+      "source_sha256": "40c34b7702e8e0acc22f6b2a02cb348c269ba867c3b37dc2f83340aac42e87bf",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "45385382ea97938da10f1e3b7c50e4b55e784726d463f4cf84b9bc1d72426261",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f096-L-u017--g-f096-L-003",
+      "unit_id": "f096-L-u017",
+      "gaiji_id": "g-f096-L-003",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f096-L-003⟧",
+      "after": "𨦗銻",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "葡吐酒前兩字各有金旁，第一右灰、第二右弟，與上一行各自回圖確認。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/1e77ffc3-c899-44f2-8e52-8ece1bf53c6a/full/3000,/0/default.jpg",
+      "source_sha256": "40c34b7702e8e0acc22f6b2a02cb348c269ba867c3b37dc2f83340aac42e87bf",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "45385382ea97938da10f1e3b7c50e4b55e784726d463f4cf84b9bc1d72426261",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f096-L-u026--g-f096-L-004",
+      "unit_id": "f096-L-u026",
+      "gaiji_id": "g-f096-L-004",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f096-L-004⟧",
+      "after": "⟦g-f096-L-004⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "金灰、淡、養及養右下極小數碼可見；整組末附位碼未完整解析，保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/1e77ffc3-c899-44f2-8e52-8ece1bf53c6a/full/3000,/0/default.jpg",
+      "source_sha256": "40c34b7702e8e0acc22f6b2a02cb348c269ba867c3b37dc2f83340aac42e87bf",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "45385382ea97938da10f1e3b7c50e4b55e784726d463f4cf84b9bc1d72426261",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f096-L-u043--g-f096-L-folio",
+      "unit_id": "f096-L-u043",
+      "gaiji_id": "g-f096-L-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f096-L-folio⟧",
+      "after": "五",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊可見上、下橫和中間交折，支持五；左緣截損有記錄。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/1e77ffc3-c899-44f2-8e52-8ece1bf53c6a/full/3000,/0/default.jpg",
+      "source_sha256": "40c34b7702e8e0acc22f6b2a02cb348c269ba867c3b37dc2f83340aac42e87bf",
+      "bbox": [
+        165,
+        1950,
+        255,
+        2250
+      ],
+      "crop_sha256": "a4a3d026131ce353e25f275411ca05bd61c75a2e084abb8a1d3fbff0f26249b1",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-R-u012--g-f097-R-001",
+      "unit_id": "f097-R-u012",
+      "gaiji_id": "g-f097-R-001",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f097-R-001⟧",
+      "after": "鉐",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "金旁右件上橫下撇接口，為石，沒有古的十形，支持鉐。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "57bb8e3981f6ddabdbed73f7cff434541133265db89dc364cab4c7b4d02b1883",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-R-u031--g-f097-R-002",
+      "unit_id": "f097-R-u031",
+      "gaiji_id": "g-f097-R-002",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f097-R-002⟧",
+      "after": "⟦g-f097-R-002⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "可見上部信形與下部金形合成一原字；精確現行編碼未定，不改作砒或砷。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "57bb8e3981f6ddabdbed73f7cff434541133265db89dc364cab4c7b4d02b1883",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-R-u035--g-f097-R-003",
+      "unit_id": "f097-R-u035",
+      "gaiji_id": "g-f097-R-003",
+      "range": [
+        2,
+        16
+      ],
+      "before": "⟦g-f097-R-003⟧",
+      "after": "⟦g-f097-R-003⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "碘汞後原字上信下金樣；本處獨立看過，精確編碼仍未定。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "57bb8e3981f6ddabdbed73f7cff434541133265db89dc364cab4c7b4d02b1883",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-R-u037--g-f097-R-004",
+      "unit_id": "f097-R-u037",
+      "gaiji_id": "g-f097-R-004",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f097-R-004⟧",
+      "after": "⟦g-f097-R-004⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "前字雖現錄鉀，token 本體為上信下金樣原字；只審 token，未對相鄰文字作全域替換。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "57bb8e3981f6ddabdbed73f7cff434541133265db89dc364cab4c7b4d02b1883",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-R-u041--g-f097-R-005",
+      "unit_id": "f097-R-u041",
+      "gaiji_id": "g-f097-R-005",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f097-R-005⟧",
+      "after": "𠮙嗶格",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "近裁片首字口乙（右部一條乙形彎鉤），次字口畢（上田內有中豎，下交橫與長豎），末木各；不是口比或口票。已用 CHISE IDS 確認 U+20B99 及 U+55F6。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "57bb8e3981f6ddabdbed73f7cff434541133265db89dc364cab4c7b4d02b1883",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-R-u045--g-f097-R-folio",
+      "unit_id": "f097-R-u045",
+      "gaiji_id": "g-f097-R-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f097-R-folio⟧",
+      "after": "五",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊上、下橫及中折支持五，保留原截邊證據。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        2775,
+        1850,
+        2860,
+        2230
+      ],
+      "crop_sha256": "bec9b2d421b30903e44989e284a2776885a41bb9078356bbfd8b42aa855410ce",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-L-u005--g-f097-L-001",
+      "unit_id": "f097-L-u005",
+      "gaiji_id": "g-f097-L-001",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f097-L-001⟧",
+      "after": "銻",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "完整金旁及右件弟的弓折、下垂筆均可見。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "2e4b43a5ef25857c34fbe2e77f59bc8c1d95080f7dfdd83130c1f05206d86e2e",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-L-u007--g-f097-L-002",
+      "unit_id": "f097-L-u007",
+      "gaiji_id": "g-f097-L-002",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f097-L-002⟧",
+      "after": "四",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下小字為四的框與內分筆；附位資訊另存，不當正文等字級。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "2e4b43a5ef25857c34fbe2e77f59bc8c1d95080f7dfdd83130c1f05206d86e2e",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-L-u010--g-f097-L-003",
+      "unit_id": "f097-L-u010",
+      "gaiji_id": "g-f097-L-003",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f097-L-003⟧",
+      "after": "四",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下的小框、內分筆支持四，本處各自看過。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "2e4b43a5ef25857c34fbe2e77f59bc8c1d95080f7dfdd83130c1f05206d86e2e",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-L-u020--g-f097-L-004",
+      "unit_id": "f097-L-u020",
+      "gaiji_id": "g-f097-L-004",
+      "range": [
+        2,
+        16
+      ],
+      "before": "⟦g-f097-L-004⟧",
+      "after": "拏",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "辛後原字上奴下手，可辨女、又及手的豎鉤。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "2e4b43a5ef25857c34fbe2e77f59bc8c1d95080f7dfdd83130c1f05206d86e2e",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-L-u028--g-f097-L-005",
+      "unit_id": "f097-L-u028",
+      "gaiji_id": "g-f097-L-005",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f097-L-005⟧",
+      "after": "⟦g-f097-L-005⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "可辨首口哥與次口羅，末口旁右件斬／析近形密筆仍未完全選定；整組保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "2e4b43a5ef25857c34fbe2e77f59bc8c1d95080f7dfdd83130c1f05206d86e2e",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-L-u030--g-f097-L-006",
+      "unit_id": "f097-L-u030",
+      "gaiji_id": "g-f097-L-006",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f097-L-006⟧",
+      "after": "⟦g-f097-L-006⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "與前行相近的三字音譯，末字右件未完全選定；未因上一行相同而整組強補。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "2e4b43a5ef25857c34fbe2e77f59bc8c1d95080f7dfdd83130c1f05206d86e2e",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-L-u038--g-f097-L-007",
+      "unit_id": "f097-L-u038",
+      "gaiji_id": "g-f097-L-007",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f097-L-007⟧",
+      "after": "拏",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "衣後原字的奴、手結構可見；與辛後拏逐處比較。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "2e4b43a5ef25857c34fbe2e77f59bc8c1d95080f7dfdd83130c1f05206d86e2e",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f097-L-u043--g-f097-L-folio",
+      "unit_id": "f097-L-u043",
+      "gaiji_id": "g-f097-L-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f097-L-folio⟧",
+      "after": "六",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊一點、一橫及下方分開兩點／撇支持六，左緣部分截損。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/23664fd2-ee30-4d51-b454-dcb85ee4d4f6/full/3000,/0/default.jpg",
+      "source_sha256": "b11a2865e134f4aefba2ace90c706ffb97921e6c73046f4fa3799406adc77330",
+      "bbox": [
+        165,
+        1950,
+        255,
+        2250
+      ],
+      "crop_sha256": "5a91f1df09df669807ed76f18335b9ff6f7c7f4bc62df53aba68eba67b0747ea",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-R-u008--g-f098-R-001",
+      "unit_id": "f098-R-u008",
+      "gaiji_id": "g-f098-R-001",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f098-R-001⟧",
+      "after": "三",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下小字有三條平行橫筆。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "824b81d1d93d2c2475f3fad694a96ba3c9bcf63343d19b4a7ea3ef4c89bc72e2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-R-u010--g-f098-R-002",
+      "unit_id": "f098-R-u010",
+      "gaiji_id": "g-f098-R-002",
+      "range": [
+        2,
+        16
+      ],
+      "before": "⟦g-f098-R-002⟧",
+      "after": "⟦g-f098-R-002⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "木旁右件有方框與下伸筆，枸／枯等候選均未能由全部筆畫選定，保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "824b81d1d93d2c2475f3fad694a96ba3c9bcf63343d19b4a7ea3ef4c89bc72e2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-R-u013--g-f098-R-003",
+      "unit_id": "f098-R-u013",
+      "gaiji_id": "g-f098-R-003",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f098-R-003⟧",
+      "after": "四",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下可見小四的外框及內分筆。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "824b81d1d93d2c2475f3fad694a96ba3c9bcf63343d19b4a7ea3ef4c89bc72e2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-R-u016--g-f098-R-004",
+      "unit_id": "f098-R-u016",
+      "gaiji_id": "g-f098-R-004",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f098-R-004⟧",
+      "after": "四",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下小框與內分筆可見，不由算式取值。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "824b81d1d93d2c2475f3fad694a96ba3c9bcf63343d19b4a7ea3ef4c89bc72e2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-R-u018--g-f098-R-005",
+      "unit_id": "f098-R-u018",
+      "gaiji_id": "g-f098-R-005",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f098-R-005⟧",
+      "after": "四",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下原刻小四的框筆可見。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "824b81d1d93d2c2475f3fad694a96ba3c9bcf63343d19b4a7ea3ef4c89bc72e2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-R-u027--g-f098-R-006",
+      "unit_id": "f098-R-u027",
+      "gaiji_id": "g-f098-R-006",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f098-R-006⟧",
+      "after": "五",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下小字可見五的上橫、中折與下橫。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "824b81d1d93d2c2475f3fad694a96ba3c9bcf63343d19b4a7ea3ef4c89bc72e2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-R-u040--g-f098-R-007",
+      "unit_id": "f098-R-u040",
+      "gaiji_id": "g-f098-R-007",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f098-R-007⟧",
+      "after": "五",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下小字為五形，保留右下附位和小字級。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "824b81d1d93d2c2475f3fad694a96ba3c9bcf63343d19b4a7ea3ef4c89bc72e2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-R-u043--g-f098-R-008",
+      "unit_id": "f098-R-u043",
+      "gaiji_id": "g-f098-R-008",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f098-R-008⟧",
+      "after": "三",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下三條細橫分立可見。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "824b81d1d93d2c2475f3fad694a96ba3c9bcf63343d19b4a7ea3ef4c89bc72e2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-R-u045--g-f098-R-009",
+      "unit_id": "f098-R-u045",
+      "gaiji_id": "g-f098-R-009",
+      "range": [
+        4,
+        18
+      ],
+      "before": "⟦g-f098-R-009⟧",
+      "after": "三",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下三條細橫可見，此處獨立看圖。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "824b81d1d93d2c2475f3fad694a96ba3c9bcf63343d19b4a7ea3ef4c89bc72e2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-R-u047--g-f098-R-folio",
+      "unit_id": "f098-R-u047",
+      "gaiji_id": "g-f098-R-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f098-R-folio⟧",
+      "after": "六",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊點、橫與下部兩分筆支持六。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        2775,
+        1850,
+        2860,
+        2230
+      ],
+      "crop_sha256": "688878cafe0744db67490553c54180e0ebd7d2537969126b3e139ad191270068",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-L-u005--g-f098-L-001",
+      "unit_id": "f098-L-u005",
+      "gaiji_id": "g-f098-L-001",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f098-L-001⟧",
+      "after": "𠹭枝噤",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "首字口哥，中字木支，末字口禁（雙木下示）；原筆清楚，各字編碼可判。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "d73daa613ae857162b656445148b98a24e254014dcd901178c7103cd22c26ff5",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-L-u015--g-f098-L-002",
+      "unit_id": "f098-L-u015",
+      "gaiji_id": "g-f098-L-002",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f098-L-002⟧",
+      "after": "𠹭",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "口旁右件為哥，與可、曷分開，不按音譯常用字改。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "d73daa613ae857162b656445148b98a24e254014dcd901178c7103cd22c26ff5",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-L-u027--g-f098-L-003",
+      "unit_id": "f098-L-u027",
+      "gaiji_id": "g-f098-L-003",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f098-L-003⟧",
+      "after": "𠮙嗶格",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "本處近裁片可見口乙、口畢及木各，逐字回圖；沒有按前頁初看候選吡嘌補入。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "d73daa613ae857162b656445148b98a24e254014dcd901178c7103cd22c26ff5",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-L-u029--g-f098-L-004",
+      "unit_id": "f098-L-u029",
+      "gaiji_id": "g-f098-L-004",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f098-L-004⟧",
+      "after": "銻",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "金旁與弟的弓折、下垂筆可見；核心複詞近裁片也已看。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "d73daa613ae857162b656445148b98a24e254014dcd901178c7103cd22c26ff5",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-L-u035--g-f098-L-005",
+      "unit_id": "f098-L-u035",
+      "gaiji_id": "g-f098-L-005",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f098-L-005⟧",
+      "after": "⟦g-f098-L-005⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "口旁右件呈三橫與方框近形，末端筆畫不全，未選定精確字碼。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "d73daa613ae857162b656445148b98a24e254014dcd901178c7103cd22c26ff5",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f098-L-u042--g-f098-L-folio",
+      "unit_id": "f098-L-u042",
+      "gaiji_id": "g-f098-L-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f098-L-folio⟧",
+      "after": "七",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊一橫與向下彎鉤可見，支持七。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+      "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+      "bbox": [
+        165,
+        1950,
+        255,
+        2250
+      ],
+      "crop_sha256": "9e3e91d679787c20ed97c481073711598ce0f8d60530eb1ae783c881059767bb",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f099-R-u003--g-f099-R-001",
+      "unit_id": "f099-R-u003",
+      "gaiji_id": "g-f099-R-001",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f099-R-001⟧",
+      "after": "⟦g-f099-R-001⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "阿後兩原字上部麻／磨樣、末字心形密筆，精確碼位仍未定；不以音譯對照強補。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/0be2c966-ef49-44a2-8c46-880a9b07c8c9/full/3000,/0/default.jpg",
+      "source_sha256": "66f8586aabd2da10018772281025109ab3333258d7f0386396c45540c3bd18a7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "c9f81e07c370166f1e448ccb9f76afc0256883e4fda9eb3b27d82874e1303ea2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f099-R-u009--g-f099-R-002",
+      "unit_id": "f099-R-u009",
+      "gaiji_id": "g-f099-R-002",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f099-R-002⟧",
+      "after": "⟦g-f099-R-002⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "樹後字艹頭下有中部密橫與皿形底；藍、藎等候選未全分清，保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/0be2c966-ef49-44a2-8c46-880a9b07c8c9/full/3000,/0/default.jpg",
+      "source_sha256": "66f8586aabd2da10018772281025109ab3333258d7f0386396c45540c3bd18a7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "c9f81e07c370166f1e448ccb9f76afc0256883e4fda9eb3b27d82874e1303ea2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f099-R-u011--g-f099-R-003",
+      "unit_id": "f099-R-u011",
+      "gaiji_id": "g-f099-R-003",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f099-R-003⟧",
+      "after": "⟦g-f099-R-003⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "同形艹頭字本處亦看過，但下部臣、聿近形未全判，不按上一行補。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/0be2c966-ef49-44a2-8c46-880a9b07c8c9/full/3000,/0/default.jpg",
+      "source_sha256": "66f8586aabd2da10018772281025109ab3333258d7f0386396c45540c3bd18a7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "c9f81e07c370166f1e448ccb9f76afc0256883e4fda9eb3b27d82874e1303ea2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f099-R-u015--g-f099-R-004",
+      "unit_id": "f099-R-u015",
+      "gaiji_id": "g-f099-R-004",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f099-R-004⟧",
+      "after": "⟦g-f099-R-004⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "木旁右件窄而多框，近裁片仍未能選定枸、枯等碼位。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/0be2c966-ef49-44a2-8c46-880a9b07c8c9/full/3000,/0/default.jpg",
+      "source_sha256": "66f8586aabd2da10018772281025109ab3333258d7f0386396c45540c3bd18a7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "c9f81e07c370166f1e448ccb9f76afc0256883e4fda9eb3b27d82874e1303ea2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f099-R-u017--g-f099-R-005",
+      "unit_id": "f099-R-u017",
+      "gaiji_id": "g-f099-R-005",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f099-R-005⟧",
+      "after": "五",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下小字可見五的上橫、中折與下橫。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/0be2c966-ef49-44a2-8c46-880a9b07c8c9/full/3000,/0/default.jpg",
+      "source_sha256": "66f8586aabd2da10018772281025109ab3333258d7f0386396c45540c3bd18a7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "c9f81e07c370166f1e448ccb9f76afc0256883e4fda9eb3b27d82874e1303ea2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f099-R-u019--g-f099-R-006",
+      "unit_id": "f099-R-u019",
+      "gaiji_id": "g-f099-R-006",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f099-R-006⟧",
+      "after": "銻",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "金旁右件弟可見，與正文石旁字的左件確有別。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/0be2c966-ef49-44a2-8c46-880a9b07c8c9/full/3000,/0/default.jpg",
+      "source_sha256": "66f8586aabd2da10018772281025109ab3333258d7f0386396c45540c3bd18a7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "c9f81e07c370166f1e448ccb9f76afc0256883e4fda9eb3b27d82874e1303ea2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f099-R-u023--g-f099-R-007",
+      "unit_id": "f099-R-u023",
+      "gaiji_id": "g-f099-R-007",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f099-R-007⟧",
+      "after": "𠮙嗶格",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "本處近裁片首字口乙、次字口畢及末格可見；與前兩處各自核圖。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/0be2c966-ef49-44a2-8c46-880a9b07c8c9/full/3000,/0/default.jpg",
+      "source_sha256": "66f8586aabd2da10018772281025109ab3333258d7f0386396c45540c3bd18a7",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "c9f81e07c370166f1e448ccb9f76afc0256883e4fda9eb3b27d82874e1303ea2",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f099-R-u042--g-f099-R-folio",
+      "unit_id": "f099-R-u042",
+      "gaiji_id": "g-f099-R-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f099-R-folio⟧",
+      "after": "七",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊橫、下垂彎鉤支持七；部分紙緣有截損。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/0be2c966-ef49-44a2-8c46-880a9b07c8c9/full/3000,/0/default.jpg",
+      "source_sha256": "66f8586aabd2da10018772281025109ab3333258d7f0386396c45540c3bd18a7",
+      "bbox": [
+        2775,
+        1850,
+        2860,
+        2230
+      ],
+      "crop_sha256": "4f05ca2189b6fe760c910232bd13984ec06d50bf2c4f3bd42c066ebab7f85903",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f099-L-u011--g-f099-L-001",
+      "unit_id": "f099-L-u011",
+      "gaiji_id": "g-f099-L-001",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f099-L-001⟧",
+      "after": "吊",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "上口下巾，巾的兩側短豎及中長豎可見；不是單純甲字下伸。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/0be2c966-ef49-44a2-8c46-880a9b07c8c9/full/3000,/0/default.jpg",
+      "source_sha256": "66f8586aabd2da10018772281025109ab3333258d7f0386396c45540c3bd18a7",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "20e6317d97cde87166807c047c00cc2a7ee363ac858ae1dd99725f6758f73e3a",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f099-L-u042--g-f099-L-folio",
+      "unit_id": "f099-L-u042",
+      "gaiji_id": "g-f099-L-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f099-L-folio⟧",
+      "after": "八",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊兩條分開的斜筆可見，支持八。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/0be2c966-ef49-44a2-8c46-880a9b07c8c9/full/3000,/0/default.jpg",
+      "source_sha256": "66f8586aabd2da10018772281025109ab3333258d7f0386396c45540c3bd18a7",
+      "bbox": [
+        165,
+        1950,
+        255,
+        2250
+      ],
+      "crop_sha256": "699bdae76bcb7cc6b5f29ce4224883c372d4c259b3a28cc04acdaac3e9921f6a",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-R-u010--g-f100-R-001",
+      "unit_id": "f100-R-u010",
+      "gaiji_id": "g-f100-R-001",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f100-R-001⟧",
+      "after": "四",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下小字有四的外框與內分筆。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "654be3c120da852203e7855f392ead8d140e474eeff3d1387611ba5fb6e8a319",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-R-u013--g-f100-R-002",
+      "unit_id": "f100-R-u013",
+      "gaiji_id": "g-f100-R-002",
+      "range": [
+        0,
+        14
+      ],
+      "before": "⟦g-f100-R-002⟧",
+      "after": "⟦g-f100-R-002⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "上信下金樣原字可見；精確編碼尚未確認，保留 stable ID。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "654be3c120da852203e7855f392ead8d140e474eeff3d1387611ba5fb6e8a319",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-R-u013--g-f100-R-003",
+      "unit_id": "f100-R-u013",
+      "gaiji_id": "g-f100-R-003",
+      "range": [
+        15,
+        29
+      ],
+      "before": "⟦g-f100-R-003⟧",
+      "after": "三",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下三條細橫可辨，附位另存。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "654be3c120da852203e7855f392ead8d140e474eeff3d1387611ba5fb6e8a319",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-R-u015--g-f100-R-004",
+      "unit_id": "f100-R-u015",
+      "gaiji_id": "g-f100-R-004",
+      "range": [
+        2,
+        16
+      ],
+      "before": "⟦g-f100-R-004⟧",
+      "after": "⟦g-f100-R-004⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "綠旁被既有紀錄標成小三；本輪原像未見足以選定其完整筆形，保留 ID 並明報未解。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "654be3c120da852203e7855f392ead8d140e474eeff3d1387611ba5fb6e8a319",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-R-u017--g-f100-R-005",
+      "unit_id": "f100-R-u017",
+      "gaiji_id": "g-f100-R-005",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f100-R-005⟧",
+      "after": "三",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下三條細橫分立可見。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "654be3c120da852203e7855f392ead8d140e474eeff3d1387611ba5fb6e8a319",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-R-u019--g-f100-R-006",
+      "unit_id": "f100-R-u019",
+      "gaiji_id": "g-f100-R-006",
+      "range": [
+        1,
+        15
+      ],
+      "before": "⟦g-f100-R-006⟧",
+      "after": "⟦g-f100-R-006⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "原弧括內有淡養與小字，括外右下另有小碼；群組層次未完全解析，整組保留，不改成現代式。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        2230,
+        650,
+        2840,
+        2940
+      ],
+      "crop_sha256": "654be3c120da852203e7855f392ead8d140e474eeff3d1387611ba5fb6e8a319",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-R-u043--g-f100-R-folio",
+      "unit_id": "f100-R-u043",
+      "gaiji_id": "g-f100-R-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f100-R-folio⟧",
+      "after": "八",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊兩條張開斜筆支持八。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        2775,
+        1850,
+        2860,
+        2230
+      ],
+      "crop_sha256": "c97eeb354b97af435a1d7d66cf4f67a3197843347d043c4196d93df1c5c87a78",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-L-u007--g-f100-L-001",
+      "unit_id": "f100-L-u007",
+      "gaiji_id": "g-f100-L-001",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f100-L-001⟧",
+      "after": "三",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下原刻三條短橫可見。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "700d38b80325e72ec4898c07a24818541177bc1380a6831d157cec962bce8464",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-L-u009--g-f100-L-002",
+      "unit_id": "f100-L-u009",
+      "gaiji_id": "g-f100-L-002",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f100-L-002⟧",
+      "after": "三",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "本行養右下三條短橫可見，與前行分別看過。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "700d38b80325e72ec4898c07a24818541177bc1380a6831d157cec962bce8464",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-L-u011--g-f100-L-003",
+      "unit_id": "f100-L-u011",
+      "gaiji_id": "g-f100-L-003",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f100-L-003⟧",
+      "after": "三",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下三條短橫可見。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "700d38b80325e72ec4898c07a24818541177bc1380a6831d157cec962bce8464",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-L-u018--g-f100-L-004",
+      "unit_id": "f100-L-u018",
+      "gaiji_id": "g-f100-L-004",
+      "range": [
+        3,
+        17
+      ],
+      "before": "⟦g-f100-L-004⟧",
+      "after": "三",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "養右下三條短橫可見，保留小字級和右下附位。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "700d38b80325e72ec4898c07a24818541177bc1380a6831d157cec962bce8464",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-L-u029--g-f100-L-005",
+      "unit_id": "f100-L-u029",
+      "gaiji_id": "g-f100-L-005",
+      "range": [
+        2,
+        16
+      ],
+      "before": "⟦g-f100-L-005⟧",
+      "after": "⟦g-f100-L-005⟧",
+      "result": "unresolved-retain-stable-id",
+      "visible_strokes_reason": "人旁右件有框、內部密筆及下撇捺，偃／僂等候選未由原筆全解，保留。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "700d38b80325e72ec4898c07a24818541177bc1380a6831d157cec962bce8464",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon",
+        "unresolved"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-L-u035--g-f100-L-006",
+      "unit_id": "f100-L-u035",
+      "gaiji_id": "g-f100-L-006",
+      "range": [
+        2,
+        16
+      ],
+      "before": "⟦g-f100-L-006⟧",
+      "after": "拏",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "妙高後字上奴下手；近裁片可見又形和手的橫、豎鉤。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        930,
+        650,
+        1500,
+        2940
+      ],
+      "crop_sha256": "700d38b80325e72ec4898c07a24818541177bc1380a6831d157cec962bce8464",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    },
+    {
+      "occurrence_id": "f100-L-u044--g-f100-L-folio",
+      "unit_id": "f100-L-u044",
+      "gaiji_id": "g-f100-L-folio",
+      "range": [
+        0,
+        16
+      ],
+      "before": "⟦g-f100-L-folio⟧",
+      "after": "九",
+      "result": "source-supported-encoding-resolution",
+      "visible_strokes_reason": "頁邊撇及橫折彎鉤支持九，左緣部分截損。",
+      "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/35d69710-0e18-43a5-b4ed-2e68c7544383/full/3000,/0/default.jpg",
+      "source_sha256": "5e99adaf4405dac8796c5a63dd38428277204a4e46ea135d7a1ad95cec7c4ed5",
+      "bbox": [
+        165,
+        1950,
+        255,
+        2250
+      ],
+      "crop_sha256": "70ad4d9a10635779995b6a7b41c8ce48d8eb5e51e392c47c87fb06af2dbf8bd1",
+      "influence_codes": [
+        "image",
+        "internal-consistency",
+        "lexicon"
+      ],
+      "retain_historical_gaiji_id": true
+    }
+  ]
+}

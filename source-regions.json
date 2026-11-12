@@ -189776,6 +189776,78 @@
         }
       ],
       "current_position_status": "mapped-current-string"
+    },
+    {
+      "page_id": "f098-L",
+      "record_type": "current-targeted-reading-uncertainty",
+      "id": "f098-L-u012-source-trace-20261112",
+      "unit_id_or_null": "f098-L-u012",
+      "kind": "original-print-residual-unresolved",
+      "target": "",
+      "reason": "T 與 r 之間的文字間定位錨點；原像有殘筆未定。此零長錨點不代表缺字數0，也不證明恰有1個缺字。完整 u 只作編者候選，未入原文。",
+      "extent": "unknown",
+      "original_glyph_count": "unknown",
+      "text_anchor": {
+        "start": 1,
+        "end": 1,
+        "kind": "between-character-locator"
+      },
+      "source_locator": {
+        "sourceframe": "f098",
+        "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+        "bbox_source_px": [
+          310,
+          1135,
+          700,
+          1230
+        ],
+        "crop_sha256": "60a54f15bdde65b068e459fc6161b9fdb8acd6521bb7ff11944bab6b0ed91b2d"
+      },
+      "official_source": {
+        "sourceframe": "f098",
+        "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+        "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7"
+      },
+      "candidates": [
+        "u"
+      ],
+      "resolution_status": "unresolved-original-text-retained"
+    },
+    {
+      "page_id": "f098-L",
+      "record_type": "current-targeted-reading-uncertainty",
+      "id": "f098-L-u022-source-blank-20261112",
+      "unit_id_or_null": "f098-L-u022",
+      "kind": "original-print-blank-unresolved",
+      "target": " ",
+      "reason": "Sw 與 et 間原刻留白／印缺，保留現錄空白；缺失原字數未知，Sweet 僅作編者提示，未入原文。",
+      "extent": "unknown",
+      "original_glyph_count": "unknown",
+      "text_anchor": {
+        "start": 2,
+        "end": 3,
+        "kind": "visible-blank-locator"
+      },
+      "source_locator": {
+        "sourceframe": "f098",
+        "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7",
+        "bbox_source_px": [
+          310,
+          1575,
+          820,
+          1670
+        ],
+        "crop_sha256": "c71ff11fb1c5e5809d4cfd71b16c91fb7569ee39f67f60fc0fd3110f1ff8c230"
+      },
+      "official_source": {
+        "sourceframe": "f098",
+        "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/25b2942a-ab24-4952-a188-fda261c507a7/full/3000,/0/default.jpg",
+        "source_sha256": "c977c5265660e1f30d02310d512da6d4b6bd22df753595e6f0eb225e95585af7"
+      },
+      "candidates": [
+        "Sweet Spirits of Nitre."
+      ],
+      "resolution_status": "unresolved-original-text-retained"
     }
   ]
 }

@@ -65,9 +65,9 @@
       "order": 3,
       "layer": "faithful",
       "role": "text",
-      "text_or_null": "銻硝炭輕養輕養其",
+      "text_or_null": "𨦗⟦g-f023-L-review20261112-001⟧炭輕養輕養其",
       "observed_location": "圈下主字沿細欄向下；原印字形照暫讀，不解釋化學含義",
-      "encoding_status": "provisional-unicode",
+      "encoding_status": "source-glyph-reviewed-exact-second-encoding-not-adopted",
       "source_locator": {
         "sourceframe": "f023",
         "source_sha256": "e7d9185c795db4b9be329ad7b1c7238c7a7be9dcd8f8effc1ca0e2fca6ebd409",
@@ -86,7 +86,9 @@
         "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/10bcadca-aae4-42fb-bbd8-1a849d426354/full/3000,/0/default.jpg",
         "canvas_url": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/10bcadca-aae4-42fb-bbd8-1a849d426354.json",
         "source_sha256": "e7d9185c795db4b9be329ad7b1c7238c7a7be9dcd8f8effc1ca0e2fca6ebd409"
-      }
+      },
+      "historical_v020_text_or_null": "銻硝炭輕養輕養其",
+      "targeted_revision": "0.2.1: first gold+grey, second stone+弟; no modern formula interpretation."
     },
     {
       "page_id": "f023-L",
@@ -23610,6 +23612,90 @@
       ],
       "shape_description": "術按原印字形保存，不依文意改作他字；原斜點以、近似，歸屬仍未裁定",
       "parallel_not_extra_prose": true
+    },
+    {
+      "page_id": "f022-R",
+      "id": "g-f022-R-review20261112-001-sourcepart",
+      "order": null,
+      "layer": "faithful",
+      "role": "unresolved-original-glyph",
+      "text_or_null": "⟦g-f022-R-review20261112-001⟧",
+      "shape_description": "⿰石弟；未採確切碼位",
+      "encoding_status": "exact-encoding-unresolved",
+      "source_locator": {
+        "sourceframe": "f022",
+        "source_sha256": "18e4b108211e22f955cd8b9dcb8794f3ac89d907b51fc2e24b75a95169e24960",
+        "bbox_source_px": [
+          2340,
+          810,
+          2470,
+          1260
+        ],
+        "bbox_scope": "native word enclosure, not tight glyph segmentation",
+        "crop_sha256": "1ab8c6e94e3310ca90f24baa5d1280ae6d3b3d712b53978f496568be3cbd9aea"
+      },
+      "official_source": {
+        "sourceframe": "f022",
+        "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/2f3fbc38-dfd0-446e-a428-c61dfa831536/full/3000,/0/default.jpg",
+        "source_sha256": "18e4b108211e22f955cd8b9dcb8794f3ac89d907b51fc2e24b75a95169e24960"
+      },
+      "not_a_modern_formula": true
+    },
+    {
+      "page_id": "f022-L",
+      "id": "g-f022-L-review20261112-001-sourcepart",
+      "order": null,
+      "layer": "faithful",
+      "role": "unresolved-original-glyph",
+      "text_or_null": "⟦g-f022-L-review20261112-001⟧",
+      "shape_description": "⿰石弟；未採確切碼位",
+      "encoding_status": "exact-encoding-unresolved",
+      "source_locator": {
+        "sourceframe": "f022",
+        "source_sha256": "18e4b108211e22f955cd8b9dcb8794f3ac89d907b51fc2e24b75a95169e24960",
+        "bbox_source_px": [
+          260,
+          1400,
+          345,
+          1730
+        ],
+        "bbox_scope": "native word enclosure, not tight glyph segmentation",
+        "crop_sha256": "68918662dd5811f161de1ef6c7f18cab0ead2a332cc825adda57f220b2bd0284"
+      },
+      "official_source": {
+        "sourceframe": "f022",
+        "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/2f3fbc38-dfd0-446e-a428-c61dfa831536/full/3000,/0/default.jpg",
+        "source_sha256": "18e4b108211e22f955cd8b9dcb8794f3ac89d907b51fc2e24b75a95169e24960"
+      },
+      "not_a_modern_formula": true
+    },
+    {
+      "page_id": "f023-L",
+      "id": "g-f023-L-review20261112-001-sourcepart",
+      "order": null,
+      "layer": "faithful",
+      "role": "unresolved-original-glyph",
+      "text_or_null": "⟦g-f023-L-review20261112-001⟧",
+      "shape_description": "⿰石弟；未採確切碼位",
+      "encoding_status": "exact-encoding-unresolved",
+      "source_locator": {
+        "sourceframe": "f023",
+        "source_sha256": "e7d9185c795db4b9be329ad7b1c7238c7a7be9dcd8f8effc1ca0e2fca6ebd409",
+        "bbox_source_px": [
+          1420,
+          810,
+          1560,
+          1520
+        ],
+        "bbox_scope": "native word enclosure, not tight glyph segmentation",
+        "crop_sha256": "41122d55829e70fd3b3d8cb86f62f174a88623caad408bfb9e05d495fad41311"
+      },
+      "official_source": {
+        "sourceframe": "f023",
+        "source_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/10bcadca-aae4-42fb-bbd8-1a849d426354/full/3000,/0/default.jpg",
+        "source_sha256": "e7d9185c795db4b9be329ad7b1c7238c7a7be9dcd8f8effc1ca0e2fca6ebd409"
+      },
+      "not_a_modern_formula": true
     }
   ]
 }

@@ -1,67 +1,50 @@
 {
   "status": "passed",
-  "scope": "format, fixed-data equivalence and source linkage only; not reading accuracy",
+  "scope": "local source-delta replay, fixed source linkage, JSON/TXT/TEI projections and schemas; not accuracy or human review",
   "checks": {
     "book-json-schema": "passed",
-    "fixed-book-full-readback": "passed",
-    "source-full-readback": "passed",
+    "cff-full-schema": "passed",
+    "tei-p5-relaxng": "passed",
     "txt-exact-text-order": "passed",
     "tei-exact-text-order": "passed",
     "uncertainty-codepoint-positions": "passed",
-    "unique-ids": "passed",
-    "source-hash-dimensions-urls": "passed",
-    "xml-dtd-entity-prohibition": "passed",
-    "tei-p5-relaxng": "passed",
-    "cff-full-schema": "passed",
-    "supplementary-images-json-tei-mapping": "passed",
-    "public-whitelist-and-file-checksums": "passed"
+    "all112-patches-exact-replay": "passed",
+    "unaffected-units-unchanged": "passed",
+    "RIGHTS-unchanged": "passed",
+    "current-main-subjects18-preserved": "passed"
   },
   "counts": {
     "images": 104,
     "units": 3240,
-    "unicode_code_points": 59922,
-    "uncertainties": 494
-  },
-  "schemas": {
-    "book": {
-      "file": "SCHEMA.json",
-      "sha256": "330743f0b16797d81a5ffcb2969b0e54810cc12c12c00f2c40bff29fab78be2f",
-      "dialect": "https://json-schema.org/draft/2020-12/schema"
-    },
-    "tei": {
-      "url": "https://www.tei-c.org/Vault/P5/4.12.0/xml/tei/custom/schema/relaxng/tei_all.rng",
-      "version": "4.12.0",
-      "sha256": "b0f115095ead2ccc6933aa3365c6f4a82cba3b2ec7eee7f76bb616d7a63b7e48"
-    },
-    "cff": {
-      "url": "https://citation-file-format.github.io/1.2.0/schema.json",
-      "version": "1.2.0",
-      "sha256": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b"
-    }
+    "unicode_code_points": 59178,
+    "uncertainties": 437,
+    "reference_marker_anchors": 435,
+    "applied_local_patches": 112,
+    "changed_units": 102,
+    "gaiji_records": 512,
+    "new_gaiji": 3,
+    "table_gaiji_occurrences": 96,
+    "resolved_table_gaiji": 62,
+    "unresolved_table_gaiji": 34,
+    "attached_small_numerals": 18
   },
   "input_sha256": {
-    "book": "526f4177a3eb1a254f483bade11f5cba0bb5415ff0fb04ae71c426b522b07816",
-    "sources": "a67d42de707c4f01e885fb25e1406da2c7e74635dd794fb0559e74e6df8b9a80"
+    "base_book": "526f4177a3eb1a254f483bade11f5cba0bb5415ff0fb04ae71c426b522b07816",
+    "book": "6a1ad7d00dc9333585c322a21f8aca3d0b73e3ee4e70bd465efb4fbe2afb89c0",
+    "source_pages": "a67d42de707c4f01e885fb25e1406da2c7e74635dd794fb0559e74e6df8b9a80"
   },
-  "quality": {
-    "status": "AI-independent-reading-and-nonblind-source-adjudication",
-    "independent_reading_applied": true,
-    "independent_reading_faces": 197,
-    "source_adjudicated_faces": 197,
-    "pending_source_adjudication_faces": 0,
-    "human_double_collation": "not-performed",
-    "expert_review": "not-performed",
-    "peer_review": "not-performed",
-    "accuracy_measured": false,
-    "known_native_model_effort_counters": false
+  "schemas": {
+    "book": "330743f0b16797d81a5ffcb2969b0e54810cc12c12c00f2c40bff29fab78be2f",
+    "tei": "b0f115095ead2ccc6933aa3365c6f4a82cba3b2ec7eee7f76bb616d7a63b7e48",
+    "cff": "0b8d22140da702d766df318dcff3a91af2f39521298dcf36d76315fd99cc169b"
   },
-  "human_double_proofreading": "not-performed",
-  "expert_certification": "not-performed",
-  "peer_review": "not-performed",
-  "doi_status_at_build": "not-assigned",
-  "runtime": {
-    "lxml": "6.1.3",
-    "PyYAML": "6.0.3",
-    "jsonschema": "4.26.0"
-  }
+  "actual_model": null,
+  "effort": null,
+  "tokens": {
+    "input": null,
+    "output": null,
+    "reasoning": null
+  },
+  "future_DOI": "not-assigned; omitted from CFF",
+  "source_scope_frozen": true
 }

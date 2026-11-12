@@ -17273,7 +17273,25 @@
       "bbox": null,
       "table_row": 3,
       "table_column": "Chinese/book-right",
-      "pair_id": "f097-L-row-03"
+      "pair_id": "f097-L-row-03",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "四",
+          "original_gaiji_id": "g-f097-L-002",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            930,
+            650,
+            1500,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f097-L",
@@ -17297,7 +17315,25 @@
       "bbox": null,
       "table_row": 4,
       "table_column": "Chinese/book-right",
-      "pair_id": "f097-L-row-04"
+      "pair_id": "f097-L-row-04",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "四",
+          "original_gaiji_id": "g-f097-L-003",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            930,
+            650,
+            1500,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f097-L",
@@ -17615,7 +17651,25 @@
       "bbox": null,
       "table_row": 3,
       "table_column": "Chinese/book-right",
-      "pair_id": "f098-R-row-03"
+      "pair_id": "f098-R-row-03",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "三",
+          "original_gaiji_id": "g-f098-R-001",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            2230,
+            650,
+            2840,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f098-R",
@@ -17655,7 +17709,25 @@
       "bbox": null,
       "table_row": 5,
       "table_column": "Chinese/book-right",
-      "pair_id": "f098-R-row-05"
+      "pair_id": "f098-R-row-05",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "四",
+          "original_gaiji_id": "g-f098-R-003",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            2230,
+            650,
+            2840,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f098-R",
@@ -17679,7 +17751,25 @@
       "bbox": null,
       "table_row": 6,
       "table_column": "Chinese/book-right",
-      "pair_id": "f098-R-row-06"
+      "pair_id": "f098-R-row-06",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "四",
+          "original_gaiji_id": "g-f098-R-004",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            2230,
+            650,
+            2840,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f098-R",
@@ -17695,7 +17785,25 @@
       "bbox": null,
       "table_row": 7,
       "table_column": "Chinese/book-right",
-      "pair_id": "f098-R-row-07"
+      "pair_id": "f098-R-row-07",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "四",
+          "original_gaiji_id": "g-f098-R-005",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            2230,
+            650,
+            2840,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f098-R",
@@ -17767,7 +17875,25 @@
       "bbox": null,
       "table_row": 11,
       "table_column": "Chinese/book-right",
-      "pair_id": "f098-R-row-11"
+      "pair_id": "f098-R-row-11",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "五",
+          "original_gaiji_id": "g-f098-R-006",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            2230,
+            650,
+            2840,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f098-R",
@@ -17869,7 +17995,25 @@
       "bbox": null,
       "table_row": 17,
       "table_column": "Chinese/book-right",
-      "pair_id": "f098-R-row-17"
+      "pair_id": "f098-R-row-17",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "五",
+          "original_gaiji_id": "g-f098-R-007",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            2230,
+            650,
+            2840,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f098-R",
@@ -17893,7 +18037,25 @@
       "bbox": null,
       "table_row": 18,
       "table_column": "Chinese/book-right",
-      "pair_id": "f098-R-row-18"
+      "pair_id": "f098-R-row-18",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "三",
+          "original_gaiji_id": "g-f098-R-008",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            2230,
+            650,
+            2840,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f098-R",
@@ -17909,7 +18071,25 @@
       "bbox": null,
       "table_row": 19,
       "table_column": "Chinese/book-right",
-      "pair_id": "f098-R-row-19"
+      "pair_id": "f098-R-row-19",
+      "historical_small_attachments": [
+        {
+          "range": [
+            4,
+            5
+          ],
+          "text": "三",
+          "original_gaiji_id": "g-f098-R-009",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            2230,
+            650,
+            2840,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f098-R",
@@ -18380,7 +18560,25 @@
       "bbox": null,
       "table_row": 8,
       "table_column": "Chinese/book-right",
-      "pair_id": "f099-R-row-08"
+      "pair_id": "f099-R-row-08",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "五",
+          "original_gaiji_id": "g-f099-R-005",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            2230,
+            650,
+            2840,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f099-R",
@@ -18975,7 +19173,25 @@
       "bbox": null,
       "table_row": 4,
       "table_column": "Chinese/book-right",
-      "pair_id": "f100-R-row-04"
+      "pair_id": "f100-R-row-04",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "四",
+          "original_gaiji_id": "g-f100-R-001",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            2230,
+            650,
+            2840,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f100-R",
@@ -18999,7 +19215,25 @@
       "bbox": null,
       "table_row": 5,
       "table_column": "Chinese/book-right",
-      "pair_id": "f100-R-row-05"
+      "pair_id": "f100-R-row-05",
+      "historical_small_attachments": [
+        {
+          "range": [
+            15,
+            16
+          ],
+          "text": "三",
+          "original_gaiji_id": "g-f100-R-003",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            2230,
+            650,
+            2840,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f100-R",
@@ -19031,7 +19265,25 @@
       "bbox": null,
       "table_row": 7,
       "table_column": "Chinese/book-right",
-      "pair_id": "f100-R-row-07"
+      "pair_id": "f100-R-row-07",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "三",
+          "original_gaiji_id": "g-f100-R-005",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            2230,
+            650,
+            2840,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f100-R",
@@ -19286,7 +19538,25 @@
       "bbox": null,
       "table_row": 3,
       "table_column": "Chinese/book-right",
-      "pair_id": "f100-L-row-03"
+      "pair_id": "f100-L-row-03",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "三",
+          "original_gaiji_id": "g-f100-L-001",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            930,
+            650,
+            1500,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f100-L",
@@ -19302,7 +19572,25 @@
       "bbox": null,
       "table_row": 4,
       "table_column": "Chinese/book-right",
-      "pair_id": "f100-L-row-04"
+      "pair_id": "f100-L-row-04",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "三",
+          "original_gaiji_id": "g-f100-L-002",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            930,
+            650,
+            1500,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f100-L",
@@ -19318,7 +19606,25 @@
       "bbox": null,
       "table_row": 5,
       "table_column": "Chinese/book-right",
-      "pair_id": "f100-L-row-05"
+      "pair_id": "f100-L-row-05",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "三",
+          "original_gaiji_id": "g-f100-L-003",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            930,
+            650,
+            1500,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f100-L",
@@ -19374,7 +19680,25 @@
       "bbox": null,
       "table_row": 8,
       "table_column": "Chinese/book-right",
-      "pair_id": "f100-L-row-08"
+      "pair_id": "f100-L-row-08",
+      "historical_small_attachments": [
+        {
+          "range": [
+            3,
+            4
+          ],
+          "text": "三",
+          "original_gaiji_id": "g-f100-L-004",
+          "placement": "small glyph to lower right of preceding character",
+          "kind": "historical attached small numeral, not modern scientific annotation",
+          "source_bbox": [
+            930,
+            650,
+            1500,
+            2940
+          ]
+        }
+      ]
     },
     {
       "page_id": "f100-L",

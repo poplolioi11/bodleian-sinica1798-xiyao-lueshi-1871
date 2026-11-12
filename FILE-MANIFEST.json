@@ -1,0 +1,126 @@
+{
+  "version": "0.2.1",
+  "files": {
+    "CHANGELOG.md": {
+      "sha256": "7176960a2251598ffd3c26b52345e2081c8f5f978946bc1a9dff4ab50ee4959c",
+      "bytes": 887
+    },
+    "CITATION.cff": {
+      "sha256": "c8058ad0e07c417fee98551601ab91334e9269e173746f5ce41ac22c1c7559b5",
+      "bytes": 1693
+    },
+    "COLLATION.md": {
+      "sha256": "2ae907793a7ee0695a17aedce853443e235543d45e968e276a29f23a7ad67573",
+      "bytes": 2340
+    },
+    "CORRECTIONS.md": {
+      "sha256": "15dff6356ff7592879246b784d4e9231f7170b7d7698967c39b169f78970ab7d",
+      "bytes": 1090
+    },
+    "DATA-DICTIONARY.md": {
+      "sha256": "9f89117dd4d409b083156e49a1cff4ada5fea6d045041ba930d8c2e3ff7f6269",
+      "bytes": 1691
+    },
+    "GAIJI-REVIEW.json": {
+      "sha256": "402a2ee64705a510b125d8b6d1f457b0078543c6eed718d4ad6068ad6cef5637",
+      "bytes": 91104
+    },
+    "LICENSE.md": {
+      "sha256": "77c695ce27926360c5463e64f0e65c155e763e94c28963f174a707e6585b4ccc",
+      "bytes": 397
+    },
+    "METADATA-PROPOSAL.json": {
+      "sha256": "17099652995c29c8e5852a4e62ac750dd7d36946e0e91afff9c9ce5ad1cb6ab5",
+      "bytes": 6183
+    },
+    "METHODS.md": {
+      "sha256": "c9c069f86cc375502d28655092f88b313c30e4ae6594b608e3439b4325c074f5",
+      "bytes": 3228
+    },
+    "PROVENANCE.md": {
+      "sha256": "baa5c4457bb971e526c964e9232a452c8d97260126e870e2f5e6cdfab19e530a",
+      "bytes": 2918
+    },
+    "PUBLIC-FILES.txt": {
+      "sha256": "07eaec9c5087baea56c69afb8c350dff9fd6cc9e3469acc4168c5242c056c386",
+      "bytes": 493
+    },
+    "QUALITY.md": {
+      "sha256": "710edd9c8e50510742c136a8d367562251da7186c54375586f7c7f927c7932aa",
+      "bytes": 3674
+    },
+    "README.en.md": {
+      "sha256": "474cf284629a7aeb62069a16ebae5b14d5e68751eebb2f26b2904acb8f4f7166",
+      "bytes": 3958
+    },
+    "README.md": {
+      "sha256": "81429acca8ef5a598909f968d152719004adf62669952108f18acd2d6dcfb749",
+      "bytes": 4448
+    },
+    "REVISION-CHANGES.json": {
+      "sha256": "72fa3499019a24a40ab5ba53dc3f2c07ed007d6eb3619b27fa1f460d7c52fcc8",
+      "bytes": 589471
+    },
+    "RIGHTS.md": {
+      "sha256": "e656cbae58f628cb7dec662a86adb539c422cecf32c3828e9cee955fa3e8fb45",
+      "bytes": 440
+    },
+    "SCHEMA.json": {
+      "sha256": "330743f0b16797d81a5ffcb2969b0e54810cc12c12c00f2c40bff29fab78be2f",
+      "bytes": 7654
+    },
+    "TARGETED-CORRECTIONS.json": {
+      "sha256": "4ab48af7ec0d696407131e0dc92c70295694bd134740ccc173b0f11c9c540f29",
+      "bytes": 113048
+    },
+    "TRANSCRIPTION-POLICY.md": {
+      "sha256": "43b98f8b5f07eae9af04c7bcc617c05bbb537944bfca519e9c76d28f96887892",
+      "bytes": 530
+    },
+    "VALIDATION.json": {
+      "sha256": "218827ea30dfd5a148aa1f3e116514fc8d494674474f2f6a0cbf357f00de74aa",
+      "bytes": 1703
+    },
+    "book.json": {
+      "sha256": "6a1ad7d00dc9333585c322a21f8aca3d0b73e3ee4e70bd465efb4fbe2afb89c0",
+      "bytes": 11065145
+    },
+    "book.tei.xml": {
+      "sha256": "6b5f5878daeea6784e7b0a6c2d8abe7e247e1d091220420177d207bba9d40cfa",
+      "bytes": 7769376
+    },
+    "book.txt": {
+      "sha256": "2a1998786cf22705b56ae9dfb2db8d3baabfe5ec799929b728d9751677267260",
+      "bytes": 230046
+    },
+    "gaiji.json": {
+      "sha256": "94ef215919578649fb6dad072e8c4b9c42e97aa8d9bc4372d58349cdf0e00ae6",
+      "bytes": 1043453
+    },
+    "source-pages.json": {
+      "sha256": "a67d42de707c4f01e885fb25e1406da2c7e74635dd794fb0559e74e6df8b9a80",
+      "bytes": 62055
+    },
+    "source-parts.json": {
+      "sha256": "155e5dae5ff32ff64656a46f776e4df58b4f7313a154acb3dbbc5554bc4444f3",
+      "bytes": 956142
+    },
+    "source-parts.txt": {
+      "sha256": "1c256e24689f8cedcc65d5dd1a8c67950771ba304b815866e307e4b12857815e",
+      "bytes": 31935
+    },
+    "source-regions.json": {
+      "sha256": "e2b69e56ebbdaf12c02c35da1588d1c6b2505d68ebace072a71fe6659598e362",
+      "bytes": 6570700
+    },
+    "uncertainties.json": {
+      "sha256": "69b832f26bc23ded3ba97d43d23eecb196326a42b1457d17b3abea2253e12369",
+      "bytes": 204468
+    },
+    "unit-layout.json": {
+      "sha256": "bc265c7981a5742649527bb4a34bd02b04c276c8b0d6d9e854c16092263ed49e",
+      "bytes": 463699
+    }
+  },
+  "excludes_self_and_SHA256SUMS_to_avoid_hash_cycle": true
+}

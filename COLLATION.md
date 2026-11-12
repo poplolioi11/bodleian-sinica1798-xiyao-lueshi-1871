@@ -7,3 +7,10 @@ A separately sealed source-only AI reading was compared with fixed v0.1.0 withou
 逐項採用的原字串／修訂字串、碼位範圍及來源SHA見REVISION-CHANGES.json。原稿、獨立稿與裁定角色分開；未解保留於source-regions.json，並非全部字形已定讀。
 
  Some initial-reading contexts were reused. The separately sealed source-only pass is recorded as not exposed to the initial transcription before sealing; hidden model context is unknown. Adjudicators then saw both drafts and are explicitly nonblind.
+
+
+## 0.2.1 局部覆核
+
+本版只核對本次讀者提案及 f093–f100 表中字形。逐處依可見筆畫採改、保留或留疑，不以現代藥名／英文對照替換原刻。112 個局部替換涉及102個單元；96處表中gaiji有62處採有據字碼、34處保留ID，3個石弟來源字未採確切碼位。
+
+已知讀者候選、英文對照與同書字形提示後回圖，因此是非盲原圖覆核。CHISE IDS 僅作字形編碼參照，未作化學推理或現代式重建。實際模型、推理強度與token計數未取得，保持unknown。舊版獨立讀稿及逐面裁定狀態屬歷史紀錄，不能當成本輪全文二校。

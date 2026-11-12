@@ -16,3 +16,12 @@ IIIF：https://iiif.bodleian.ox.ac.uk/iiif/manifest/e170f96f-116e-4d20-84f9-33d9
 
 同一固定底本與104幅來源影像沿用；source-only獨立稿封存後逐面比對，AI非盲原圖裁定採用有來源支持的局部修訂，並保留原0.1.0版。原946筆疑義與舊token位置另列歷史；本版現行字串位置重新建立，不把影像序補作原頁碼。本包製備於DOI封存前；現行DOI與發布狀態見儲存庫主頁／版本頁。
  Some initial-reading contexts were reused. The separately sealed source-only pass is recorded as not exposed to the initial transcription before sealing; hidden model context is unknown. Adjudicators then saw both drafts and are explicitly nonblind.
+
+
+## 0.2.1 局部覆核
+
+本版只核對本次讀者提案及 f093–f100 表中字形。逐處依可見筆畫採改、保留或留疑，不以現代藥名／英文對照替換原刻。112 個局部替換涉及102個單元；96處表中gaiji有62處採有據字碼、34處保留ID，3個石弟來源字未採確切碼位。
+
+已知讀者候選、英文對照與同書字形提示後回圖，因此是非盲原圖覆核。CHISE IDS 僅作字形編碼參照，未作化學推理或現代式重建。實際模型、推理強度與token計數未取得，保持unknown。舊版獨立讀稿及逐面裁定狀態屬歷史紀錄，不能當成本輪全文二校。
+
+2026-11-12 起點封存讀回附記：root 以匿名方式讀回 GitHub 與 Zenodo23980206 的前版ZIP，兩份均1495670 bytes、SHA-256 15d7f94e869e5d7069e165eb577cf74e080a65940ea3fc32c9a7456ba95713ec、MD5 cc328367addbef97a382da37bb156233；其book.json SHA-256為526f4177a3eb1a254f483bade11f5cba0bb5415ff0fb04ae71c426b522b07816。此證明起點檔案一致，不證明讀字正確。
