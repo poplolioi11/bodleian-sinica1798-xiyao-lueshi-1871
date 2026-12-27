@@ -1,0 +1,111 @@
+{
+  "type": "dataset",
+  "title": "西藥略釋（1871；Bodleian Sinica 1798） / Xi yao lue shi [Brief explanation of Western medicines]: Transcription dataset",
+  "version": "0.2.0",
+  "publication_date_proposal": "2026-11-05",
+  "creators": [
+    {
+      "family_name": "Chu",
+      "given_name": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "description": "《西藥略釋》（Xi yao lue shi）是嘉約翰（John Glasgow Kerr）編寫、1871年由羊城博濟醫局刊行的西藥學漢文著作；本底本為牛津Bodleian Libraries館藏Sinica 1798。全書含中英文序、藥物條目及中英藥名對照表，可供晚清醫學翻譯、藥名形成、傳教醫療與印刷史研究。本資料集以館方104幅影像的197個宣告範圍物理面為底本，提供逐面可定位的TXT、JSON、TEI XML、疑讀與版面部件資料。這是AI輔助轉錄修訂版，經獨立AI讀稿、逐面比對與回看原圖修訂；疑讀及未定碼位保留，未經人類全文雙校或專家審定，詳見Methods。\n\nXi yao lue shi [Brief explanation of Western medicines] is an 1871 Chinese materia medica by John Glasgow Kerr (嘉約翰), published by the Canton Hospital (博濟醫局) in Canton. This dataset transcribes the Bodleian Libraries copy, Sinica 1798, including Chinese and English prefaces, medicine entries and bilingual name tables, for research on late-Qing medical translation, pharmaceutical terminology, medical missions and print. It covers 197 targeted physical faces in 104 digital captures, with source-linked TXT, JSON, TEI XML, uncertainty and layout-part records. This AI-assisted revision follows a separate source-image reading, page-by-page comparison and checking against the source images. Unresolved readings and exact encodings remain marked. Full human double collation and expert review have not been performed; see Methods.",
+  "methods": "A separately sealed source-only AI reading was compared with fixed v0.1.0 without Unicode normalization. Source-reference tokens were treated as alignment atoms; differing reference IDs were not reading errors. AI nonblind adjudicators inspected source images for every declared difference and agreed high-risk regions. Only explicit local source-supported proposals were applied; unresolved glyphs, micro marks, point attribution and clipped folios remain. Original unit IDs and relative order are retained. Added small-attachment units are parallel annotations; a missing main column is inserted only at its explicit source-backed location. Native actual model, effort, counters and full native outputs are unknown or unavailable, not zero. No full human double collation, expert review, peer review or accuracy measurement was performed. Engineering checks and DOI do not certify readings. Source images/crops, dedicated code, prompts and complete private working records are excluded; a complete image-to-text reproduction method is not provided. Some initial-reading contexts were reused. The separately sealed source-only pass is recorded as not exposed to the initial transcription before sealing; hidden model context is unknown. Adjudicators then saw both drafts and are explicitly nonblind.",
+  "keywords": [
+    "西藥略釋",
+    "Xi yao lue shi",
+    "嘉約翰",
+    "John Glasgow Kerr",
+    "博濟醫局",
+    "Canton Hospital",
+    "Medical Missionary Society",
+    "廣州",
+    "Canton",
+    "1871",
+    "晚清醫學翻譯",
+    "late-Qing medical translation",
+    "藥名翻譯史",
+    "history of pharmaceutical terminology",
+    "中英對照表",
+    "Chinese-English name tables",
+    "Sinica 1798",
+    "TEI XML"
+  ],
+  "languages": [
+    "lzh",
+    "eng"
+  ],
+  "source_publication": {
+    "year": "1871",
+    "place": "羊城[Canton]",
+    "publisher": "博濟醫局"
+  },
+  "related_identifiers": [
+    {
+      "identifier": "https://digital.bodleian.ox.ac.uk/objects/e170f96f-116e-4d20-84f9-33d9eb0e7325/",
+      "relation": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/e170f96f-116e-4d20-84f9-33d9eb0e7325.json",
+      "relation": "References"
+    },
+    {
+      "identifier": "https://github.com/bodleian/east-asian-mss/blob/c177d5a6db8585168b744d38a6bff02186d1968f/collections/chinese/Sinica%201798.xml",
+      "relation": "References"
+    },
+    {
+      "identifier": "https://github.com/poplolioi11/bodleian-sinica1798-xiyao-lueshi-1871",
+      "relation": "IsSupplementTo"
+    },
+    {
+      "identifier": "https://github.com/poplolioi11/bodleian-sinica1798-xiyao-lueshi-1871/releases/tag/v0.2.0",
+      "relation": "IsSupplementTo"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.23973593",
+      "relation": "IsNewVersionOf"
+    }
+  ],
+  "rights_layers": [
+    {
+      "scope": "historical text and faithful mechanical transcription",
+      "statement": "No new exclusive restriction"
+    },
+    {
+      "scope": "original copyrightable documentation and arrangement",
+      "id": "cc-by-4.0"
+    },
+    {
+      "scope": "source images excluded",
+      "statement": "Bodleian source image terms apply separately; CC BY-NC 4.0 is not a licence on this text-only package."
+    }
+  ],
+  "doi": null,
+  "concept_doi": "10.5281/zenodo.23973592",
+  "counts": {
+    "canvases": 104,
+    "target_physical_faces": 197,
+    "excluded_physical_faces": 9,
+    "body_blank_faces": 1,
+    "primary_units": 3240,
+    "codepoints_with_anchor_tokens": 59922,
+    "source_part_records": 639,
+    "gaiji_records_scoped_by_page": 509,
+    "initial_uncertainty_records": 946,
+    "layout_and_uncertainty_records": 5974,
+    "unprocessed_target_faces": 0,
+    "independent_second_reading_faces": 197,
+    "human_review_faces": 0,
+    "marker_anchored_uncertainty_records": 544,
+    "historical_state_records_with_current_representation": 11,
+    "current_processing_pending_records": 0,
+    "source_adjudication_faces": 197,
+    "unsealed_revision_faces": 0,
+    "current_primary_marker_anchors": 494,
+    "historical_initial_primary_marker_anchors": 544,
+    "literal_changed_original_units": 444,
+    "minimum_cp_edits": 521,
+    "new_source_supported_units": 5
+  }
+}

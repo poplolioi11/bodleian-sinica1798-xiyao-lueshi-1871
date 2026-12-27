@@ -1,0 +1,134 @@
+{
+  "version": "0.2.2",
+  "base_version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24157446",
+  "base_archive_sha256": "4be0b99ed271345285462b97abd3f654373241615fa8a55e656c2c3696fceaeb",
+  "concept_doi": "10.5281/zenodo.23973592",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Non-blind, targeted AI reinspection of the listed image regions with earlier proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in each JSON text string, end excluded. JSON arrays are zero-based. Each bbox is an approximate area [left,top,right,bottom] in pixels from the top left of the cited source at image_size.",
+  "entries": [
+    {
+      "id": "E01",
+      "unit": "f017-L-u007",
+      "json_path": "pages[16].units[16].text",
+      "start": 11,
+      "end": 12,
+      "before": "礆",
+      "after": "鹼",
+      "candidate": "鹼",
+      "decision": "採改",
+      "reason": "「番」下字左側上為卜，下有方框與交叉筆，取鹵旁的「鹼」。",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/657ed84f-f436-4c40-a5bb-f591b9ce686e/full/3000,/0/default.jpg",
+      "image_sha256": "b4dd9d877c5d55696a806feb26ec3e47b5fbe14fa952c32fded8836209da7034",
+      "image_size": [
+        3000,
+        3473
+      ],
+      "bbox": [
+        666,
+        835,
+        778,
+        2538
+      ]
+    },
+    {
+      "id": "E02",
+      "unit": "f041-L-u003",
+      "json_path": "pages[40].units[15].text",
+      "start": 15,
+      "end": 16,
+      "before": "脈",
+      "after": "脉",
+      "candidate": "脉",
+      "decision": "採改",
+      "reason": "「管」上字右側見永形、左側見月旁，依印字存「脉」。",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/078f3791-ed4f-4366-b396-b9ebbdfe0ac9/full/3000,/0/default.jpg",
+      "image_sha256": "d619e044a63760dded6db063bc6d40fe40e2244fb9593410a461733ae23593fd",
+      "image_size": [
+        3000,
+        3473
+      ],
+      "bbox": [
+        1153,
+        846,
+        1265,
+        2577
+      ]
+    },
+    {
+      "id": "E04",
+      "unit": "f041-L-u014",
+      "json_path": "pages[40].units[19].text",
+      "start": 1,
+      "end": 2,
+      "before": "痔",
+      "after": "胎",
+      "candidate": "胎",
+      "decision": "採改",
+      "reason": "「如」下字月旁右見厶與口，取「胎」。",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/078f3791-ed4f-4366-b396-b9ebbdfe0ac9/full/3000,/0/default.jpg",
+      "image_sha256": "d619e044a63760dded6db063bc6d40fe40e2244fb9593410a461733ae23593fd",
+      "image_size": [
+        3000,
+        3473
+      ],
+      "bbox": [
+        912,
+        840,
+        1025,
+        991
+      ]
+    }
+  ],
+  "retained": [
+    {
+      "id": "E03",
+      "unit": "f041-L-u003",
+      "json_path": "pages[40].units[15].text",
+      "start": 17,
+      "end": 18,
+      "before": "苐",
+      "after": "苐",
+      "candidate": "弗",
+      "decision": "保留",
+      "reason": "「作」上一字頂部有橫貫兩豎，下面另見弓形，原錄「苐」有據。",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/078f3791-ed4f-4366-b396-b9ebbdfe0ac9/full/3000,/0/default.jpg",
+      "image_sha256": "d619e044a63760dded6db063bc6d40fe40e2244fb9593410a461733ae23593fd",
+      "image_size": [
+        3000,
+        3473
+      ],
+      "bbox": [
+        1153,
+        846,
+        1265,
+        2577
+      ]
+    },
+    {
+      "id": "E05",
+      "unit": "f041-L-u015",
+      "json_path": "pages[40].units[20].text",
+      "start": 5,
+      "end": 6,
+      "before": "痔",
+      "after": "痔",
+      "candidate": "等",
+      "decision": "待判",
+      "reason": "「症」上字下部為寺，未見完整疒，上方兩短豎與橫畫相交，尚難判作竹頭。「等」可疑，暫留舊錄待核。",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/078f3791-ed4f-4366-b396-b9ebbdfe0ac9/full/3000,/0/default.jpg",
+      "image_sha256": "d619e044a63760dded6db063bc6d40fe40e2244fb9593410a461733ae23593fd",
+      "image_size": [
+        3000,
+        3473
+      ],
+      "bbox": [
+        912,
+        1344,
+        1025,
+        1490
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "version": "0.2.2",
+  "files": {
+    "CHANGELOG.md": {
+      "sha256": "99dfa207c379bfee051590e37a4b87c3321a1ac2f9935cc1e9ab51c695107c37",
+      "bytes": 1486
+    },
+    "CITATION.cff": {
+      "sha256": "67957070a32f1da82a121f6a6bd4860ad47b9f4a90d88859bd6ebd60ac2a1871",
+      "bytes": 2113
+    },
+    "COLLATION.md": {
+      "sha256": "cbdc105ad428e049bd15350086572abcb03a82365750b4566e27b114885259f6",
+      "bytes": 2939
+    },
+    "CORRECTIONS.md": {
+      "sha256": "b5d7281a3fefeddda9a065f5aad593b1d9416127245730dad0ae76ce2dd23c31",
+      "bytes": 1689
+    },
+    "DATA-DICTIONARY.md": {
+      "sha256": "f1f788a58f3f2a8cd92acee01d2b108800eb851d5bfbff5a0ab4e66832b95723",
+      "bytes": 2290
+    },
+    "ERRATA.md": {
+      "sha256": "7335e5abd41c628b379ac9ccd2d7a0a7bbda5721d2b0385ecd2b91b4dea5f44a",
+      "bytes": 3022
+    },
+    "GAIJI-REVIEW.json": {
+      "sha256": "402a2ee64705a510b125d8b6d1f457b0078543c6eed718d4ad6068ad6cef5637",
+      "bytes": 91104
+    },
+    "LICENSE.md": {
+      "sha256": "77c695ce27926360c5463e64f0e65c155e763e94c28963f174a707e6585b4ccc",
+      "bytes": 397
+    },
+    "METADATA-PROPOSAL.json": {
+      "sha256": "17099652995c29c8e5852a4e62ac750dd7d36946e0e91afff9c9ce5ad1cb6ab5",
+      "bytes": 6183
+    },
+    "METHODS.md": {
+      "sha256": "0d9b4072d0d86018079d4b10963abe84643c00e36ecdff2e94493f6bf280a0e9",
+      "bytes": 3827
+    },
+    "PROVENANCE.md": {
+      "sha256": "cac127fb2117d4c7eeea6532d4dd1ad0034fc1d0678d494b72f84ffa322a20f7",
+      "bytes": 3517
+    },
+    "PUBLIC-FILES.txt": {
+      "sha256": "03337534a964e96d7a95083a5dd33c94d32bb32a7c2299c8a9b69224a01f454f",
+      "bytes": 515
+    },
+    "QUALITY.md": {
+      "sha256": "cd207217f020b6663ea85c36d967b46f4244db3a264dc97bd9bd7ef4b11ae58f",
+      "bytes": 4273
+    },
+    "README.en.md": {
+      "sha256": "eed3ef39c0d78f7fa6d92b03055d65b4c217b7a27c603bdf60fd19f69fbff1ca",
+      "bytes": 4729
+    },
+    "README.md": {
+      "sha256": "08823c8aedfed75288b11888a18a2192b43557d989dc0ed3f2777fa69a06adb8",
+      "bytes": 5409
+    },
+    "REVISION-CHANGES.json": {
+      "sha256": "72fa3499019a24a40ab5ba53dc3f2c07ed007d6eb3619b27fa1f460d7c52fcc8",
+      "bytes": 589471
+    },
+    "RIGHTS.md": {
+      "sha256": "e656cbae58f628cb7dec662a86adb539c422cecf32c3828e9cee955fa3e8fb45",
+      "bytes": 440
+    },
+    "SCHEMA.json": {
+      "sha256": "330743f0b16797d81a5ffcb2969b0e54810cc12c12c00f2c40bff29fab78be2f",
+      "bytes": 7654
+    },
+    "TARGETED-CORRECTIONS.json": {
+      "sha256": "4ab48af7ec0d696407131e0dc92c70295694bd134740ccc173b0f11c9c540f29",
+      "bytes": 113048
+    },
+    "TRANSCRIPTION-POLICY.md": {
+      "sha256": "43b98f8b5f07eae9af04c7bcc617c05bbb537944bfca519e9c76d28f96887892",
+      "bytes": 530
+    },
+    "VALIDATION.json": {
+      "sha256": "9bbe05d03d640f3538d5ddda28111db719501f2018256398f2b5072a5e873e27",
+      "bytes": 1377
+    },
+    "book.json": {
+      "sha256": "3e57f88cd82ca938fb66ab1111e7d529edfcd726f492c8f66f172a8a74dbe367",
+      "bytes": 11065560
+    },
+    "book.tei.xml": {
+      "sha256": "933dd7d01e2d051e2cba1512be7ede870413af2977ba12c24a7b1b1b7c49c4b8",
+      "bytes": 7735760
+    },
+    "book.txt": {
+      "sha256": "dcbb18be81a4f05efaba1632c759eb32838c38165929a8bbcad95c25afb12e64",
+      "bytes": 230046
+    },
+    "errata.json": {
+      "sha256": "555a01072a2e5acef9b0fc4feed46cd8048344afaae4add5f837bec09fec22d3",
+      "bytes": 4254
+    },
+    "gaiji.json": {
+      "sha256": "94ef215919578649fb6dad072e8c4b9c42e97aa8d9bc4372d58349cdf0e00ae6",
+      "bytes": 1043453
+    },
+    "source-pages.json": {
+      "sha256": "a67d42de707c4f01e885fb25e1406da2c7e74635dd794fb0559e74e6df8b9a80",
+      "bytes": 62055
+    },
+    "source-parts.json": {
+      "sha256": "155e5dae5ff32ff64656a46f776e4df58b4f7313a154acb3dbbc5554bc4444f3",
+      "bytes": 956142
+    },
+    "source-parts.txt": {
+      "sha256": "1c256e24689f8cedcc65d5dd1a8c67950771ba304b815866e307e4b12857815e",
+      "bytes": 31935
+    },
+    "source-regions.json": {
+      "sha256": "e2b69e56ebbdaf12c02c35da1588d1c6b2505d68ebace072a71fe6659598e362",
+      "bytes": 6570700
+    },
+    "uncertainties.json": {
+      "sha256": "afa27fb8f2e0375c960c26a9db7920d86ac52013316e17c57ae348497f854207",
+      "bytes": 204468
+    },
+    "unit-layout.json": {
+      "sha256": "bc265c7981a5742649527bb4a34bd02b04c276c8b0d6d9e854c16092263ed49e",
+      "bytes": 463699
+    }
+  }
+}

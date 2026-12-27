@@ -1,0 +1,52 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the fixed version and check quotations against the source images.",
+  "type": "dataset",
+  "title": "西藥略釋(1871;Bodleian Sinica 1798) / Xi yao lue shi [Brief explanation of Western medicines]: Transcription dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "version": "0.2.2",
+  "url": "https://github.com/poplolioi11/bodleian-sinica1798-xiyao-lueshi-1871/releases/tag/v0.2.2",
+  "abstract": "Xi yao lue shi [Brief explanation of Western medicines] is an 1871 Chinese materia medica by John Glasgow Kerr (嘉約翰), published by the Canton Hospital (博濟醫局) in Canton. The Bodleian Libraries witness, Sinica 1798, includes Chinese and English prefaces, medicine entries and bilingual name tables, supporting research on late-Qing medical translation, pharmaceutical terminology, medical missions and print culture. The dataset provides source-linked TXT, JSON, TEI XML, uncertainties and layout parts for 197 declared physical faces across 104 images. This is a provisional AI transcription; version 0.2.2 updates three readings in images 17 and 41. Full human double collation and expert review have not been performed.",
+  "keywords": [
+    "西藥略釋",
+    "Xi yao lue shi",
+    "嘉約翰",
+    "John Glasgow Kerr",
+    "博濟醫局",
+    "Canton Hospital",
+    "Medical Missionary Society",
+    "廣州",
+    "Canton",
+    "1871",
+    "晚清醫學翻譯",
+    "late-Qing medical translation",
+    "藥名翻譯史",
+    "history of pharmaceutical terminology",
+    "中英對照表",
+    "Chinese-English name tables",
+    "Sinica 1798",
+    "TEI XML",
+    "藥學",
+    "Pharmacy",
+    "History of Medicine",
+    "醫學史",
+    "Medicine",
+    "醫學",
+    "Medical history of China",
+    "中國醫學史",
+    "Medical translation",
+    "醫學翻譯",
+    "History of pharmacy",
+    "藥學史",
+    "Medical terminology",
+    "醫學術語"
+  ],
+  "license": "CC-BY-4.0"
+}
